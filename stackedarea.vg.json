@@ -1,0 +1,133 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+
+  "width": 800,
+  "height": 420,
+  "autosize": {"type": "pad", "contains": "padding"},
+  "padding": {"left": 60, "right": 20, "top": 20, "bottom": 35},
+
+  "data": {"url": "118.csv"},
+  "transform": [
+    {"filter": "datum.Stream != 'Partner' && datum.Stream != 'All other Family Stream'"}
+  ],
+
+  "layer": [
+    {
+      "mark": {"type": "area", "opacity": 0.95, "stroke": "white", "strokeWidth": 0.6},
+      "encoding": {
+        "x": {
+          "field": "Year",
+          "type": "ordinal",
+          "title": "Year",
+          "axis": {"labelAngle": 0, "labelPadding": 6}
+        },
+        "y": {
+          "field": "Value",
+          "type": "quantitative",
+          "title": "Visas granted",
+          "stack": "zero"
+        },
+        "color": {
+          "field": "Stream",
+          "type": "nominal",
+          "title": "Visa category",
+          "scale": {
+            "range": [
+              "#1f77b4",
+              "#ff7f0e",
+              "#9467bd",
+              "#8c564b",
+              "#17becf",
+              "#e377c2",
+              "#7f7f7f",
+              "#b38f00"
+            ]
+          },
+          "legend": {
+            "orient": "right",
+            "titleLimit": 260,
+            "labelLimit": 260,
+            "symbolType": "circle",
+            "columns": 1
+          }
+        },
+        "tooltip": [
+          {"field": "Year", "type": "ordinal"},
+          {"field": "Stream", "type": "nominal"},
+          {"field": "Value", "type": "quantitative"}
+        ]
+      }
+    },
+
+    {
+      "transform": [
+        {"aggregate": [{"op": "sum", "field": "Value", "as": "Total"}], "groupby": ["Year"]},
+        {"filter": "datum.Year == '2021' || datum.Year == '2023'"},
+        {"calculate": "datum.Year == '2021' ? 'lowest' : 'highest'", "as": "extreme"},
+        {
+          "calculate": "format(datum.Total, ',')",
+          "as": "label"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {"type": "point", "size": 60, "filled": true, "color": "black"},
+          "encoding": {
+            "x": {"field": "Year", "type": "ordinal"},
+            "y": {"field": "Total", "type": "quantitative"}
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "fontSize": 12,
+            "fontWeight": "bold",
+            "align": "center",
+            "dy": -10,
+            "color": "black"
+          },
+          "encoding": {
+            "x": {"field": "Year", "type": "ordinal"},
+            "y": {"field": "Total", "type": "quantitative"},
+            "text": {"field": "label", "type": "nominal"}
+          }
+        }
+      ]
+    },
+
+    {
+      "data": {"values": [{"Year": "2022"}]},
+      "mark": {"type": "rule", "color": "black", "strokeDash": [4, 2], "strokeWidth": 2},
+      "encoding": { "x": {"field": "Year", "type": "ordinal"} }
+    },
+    {
+      "data": {"values": [{"Year": "2022", "yAnn": 23500}]},
+      "mark": {
+        "type": "text",
+        "text": "Borders reopen to students & skilled migrants",
+        "align": "left",
+        "baseline": "bottom",
+        "dx": 6,
+        "dy": 5,
+        "fontSize": 13,
+        "fontStyle": "italic",
+        "color": "black"
+      },
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "yAnn", "type": "quantitative"}
+      }
+    }
+  ],
+
+  "config": {
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "grid": true,
+      "tickSize": 4
+    },
+    "legend": {"labelFontSize": 12, "titleFontSize": 12},
+    "view": {"stroke": null}
+  }
+}

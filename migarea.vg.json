@@ -1,0 +1,92 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Australia's annual net overseas migration rebound after border reopening in 2021"
+  },
+  "width": 700,
+  "height": 380,
+  "autosize": { "type": "fit", "contains": "padding", "resize": true },
+  "data": {"url": "5051.csv"},
+  "transform": [
+    {
+      "aggregate": [{"op": "sum", "field": "NetMigration", "as": "NetMigration"}],
+      "groupby": ["Year"]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "interpolate": "monotone",
+        "opacity": 0.9,
+        "color": "#19a5ba"
+      },
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal", "axis": {"title": "Year", "labelAngle": 0}},
+        "y": {
+          "field": "NetMigration",
+          "type": "quantitative",
+          "axis": {"title": "Net Migration ('000 persons)"},
+          "scale": {"zero": true}
+        }
+      }
+    },
+    {
+      "mark": {"type": "line", "interpolate": "monotone", "strokeWidth": 3, "color": "#222"},
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "NetMigration", "type": "quantitative"}
+      }
+    },
+    {
+      "mark": {"type": "point", "size": 80, "color": "#ffa200"},
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "NetMigration", "type": "quantitative"},
+        "tooltip": [
+          {"field": "Year"},
+          {"field": "NetMigration", "type": "quantitative", "format": ",.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": -10, "dy": -15, "fontSize": 12, "color": "#333"},
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "NetMigration", "type": "quantitative"},
+        "text": {"field": "NetMigration", "type": "quantitative", "format": ",.0f"}
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#04007c",
+        "strokeDash": [4, 4],
+        "size": 1
+      },
+      "encoding": {"x": {"datum": "2021"}}
+    },
+    {
+      "mark": {
+        "type": "text",
+        "text": "Border reopening",
+        "color": "#04007c",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "dx": 5,
+        "dy": -220
+      },
+      "encoding": {"x": {"datum": "2021"}, "y": {"datum": 0}}
+    },
+
+    {
+      "transform": [{"filter": "datum.Year == 2020"}],
+      "mark": {"type": "text", "dx": 5, "dy": -30, "fontSize": 12, "color": "#333"},
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "NetMigration", "type": "quantitative"},
+        "text": {"value": "Net migration < 0"}
+      }
+    }
+  ]
+}

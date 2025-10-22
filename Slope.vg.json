@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Permanent Visa Streams",
+  "data": { "url": "1050.csv" },
+  "width": 600,
+  "height": 500,
+  "autosize": { "type": "fit-x", "contains": "padding" },
+
+  "transform": [
+    { "filter": "datum.StreamType == 'Permanent'" },
+    { "filter": "datum.Year == 2021 || datum.Year == 2023" },
+    {
+      "aggregate": [{"op": "sum", "field": "Value", "as": "Value"}],
+      "groupby": ["Stream", "Year"]
+    },
+    { "calculate": "toString(datum.Year)", "as": "YearStr" }
+  ],
+
+  "layer": [
+    {
+      "mark": { "type": "line", "point": true, "strokeWidth": 3 },
+      "encoding": {
+        "x": { "field": "YearStr", "type": "ordinal", "axis": { "title": "Year" } },
+        "y": { "field": "Value", "type": "quantitative", "title": "People" },
+        "color": {
+          "field": "Stream",
+          "type": "nominal",
+          "legend": { "title": "Visa Stream" },
+          "scale": {
+            "domain": ["Skill", "Family", "Humanitarian & Special Eligibility", "Other Permanent"],
+            "range": ["#009E73", "#CC79A7", "#F0E442", "#7F7F7F"]
+          }
+        },
+        "tooltip": [
+          {"field": "Stream", "type": "nominal", "title": "Stream"},
+          {"field": "Year", "type": "quantitative"},
+          {"field": "Value", "type": "quantitative", "format": ",", "title": "People"}
+        ]
+      }
+    },
+
+  {
+
+    "layer": [
+        {
+        "mark": {
+            "type": "text", 
+            "text": "Skill stream had the greatest increase,", 
+            "align": "left",
+            "baseline": "top",
+            "fontSize": 12,
+            "color": "#000000",
+            "strokeWidth": 0.6},
+        
+        "encoding": {
+          "x": { "value": 18 },
+          "y": { "value": 18 }
+        }
+            },
+        {
+          "mark": {
+            "type": "text", 
+            "text": "whilst only Family decreased.", 
+            "align": "left",
+            "baseline": "top",
+            "fontSize": 12,
+            "color": "#000000",
+            "strokeWidth": 0.6},
+        
+        "encoding": {
+          "x": { "value": 18 },
+          "y": { "value": 35 }
+        }
+        }
+
+      ]
+      
+  }
+],
+
+  "config": { "axis": { "labelFontSize": 11, "titleFontSize": 12 } }
+}

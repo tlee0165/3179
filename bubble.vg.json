@@ -1,0 +1,102 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {"url": "SkillCountriesNetChange.csv"},
+  "transform": [
+    { "filter": "datum.Year >= 2019 && datum.Year <= 2024" },
+    { "filter": "datum.Stream == 'Skilled Independent' || datum.Stream == 'Employer Sponsored' || datum.Stream == 'State/Territory Nominated'" },
+    { "calculate": "isValid(datum.ChangeFrom2019) ? datum.ChangeFrom2019 : 0", "as": "Δsafe" },
+    {
+      "aggregate": [
+        { "op": "sum", "field": "Δsafe", "as": "DeltaSum" },
+        { "op": "sum", "field": "CountryValue", "as": "CountSum" }
+      ],
+      "groupby": ["Year", "Stream"]
+    },
+    { "calculate": "abs(datum.DeltaSum)", "as": "DeltaAbs" }
+  ],
+
+  "layer": [
+    {
+      "mark": {"type": "circle", "opacity": 0.75, "stroke": "#333", "strokeWidth": 0.5},
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal", "axis": {"labelAngle": 0}},
+        "y": {"field": "Stream", "type": "nominal", "title": "Visa Stream"},
+        "size": {
+          "field": "DeltaAbs",
+          "type": "quantitative",
+          "title": "Absolute Change",
+          "scale": {"range": [50, 1800]}
+        },
+        "color": {
+          "field": "DeltaSum",
+          "type": "quantitative",
+          "title": "Annual Change",
+          "scale": {"scheme": "viridis", "domainMid": 0}
+        },
+        "tooltip": [
+          {"field": "Year", "type": "ordinal"},
+          {"field": "Stream", "type": "nominal"},
+          {"field": "CountSum", "type": "quantitative", "title": "Total visas", "format": ",d"},
+          {"field": "DeltaSum", "type": "quantitative", "title": "Change vs 2019", "format": ",d"}
+        ]
+      }
+    },
+
+    {
+      "transform": [
+        {"filter": "datum.Year != 2019"},
+        {
+          "window": [{"op": "rank", "as": "rHigh"}],
+          "sort": [{"field": "DeltaSum", "order": "descending"}, {"field": "Year", "order": "ascending"}],
+          "groupby": ["Stream"]
+        },
+        {"filter": "datum.rHigh == 1"},
+        {"calculate": "format(datum.DeltaSum, ',d')", "as": "label"}
+      ],
+      "mark": {
+        "type": "text",
+        "dx": -2,
+        "dy": -28,
+        "fontSize": 12,
+        "stroke": "black",
+        "strokeWidth": 0.7
+      },
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "Stream", "type": "nominal"},
+        "text": {"field": "label"}
+      }
+    },
+
+    {
+      "transform": [
+        {"filter": "datum.Year != 2019"},
+        {
+          "window": [{"op": "rank", "as": "rLow"}],
+          "sort": [{"field": "DeltaSum", "order": "ascending"}, {"field": "Year", "order": "ascending"}],
+          "groupby": ["Stream"]
+        },
+        {"filter": "datum.rLow == 1"},
+        {"calculate": "format(datum.DeltaSum, ',d')", "as": "label"}
+      ],
+      "mark": {
+        "type": "text",
+        "dx": -2,
+        "dy": -28,
+        "fontSize": 12,
+        "stroke": "black",
+        "strokeWidth": 0.7
+      },
+      "encoding": {
+        "x": {"field": "Year", "type": "ordinal"},
+        "y": {"field": "Stream", "type": "nominal"},
+        "text": {"field": "label"}
+      }
+    }
+  ],
+
+  "width": 800,
+  "height": 460,
+  "autosize": { "type": "fit", "contains": "padding", "resize": true },
+  "config": {"view": {"stroke": null}}
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+
+  "width": 900,
+  "height": 380,
+
+  "data": { "url": "ArrivalsQtr.csv" },
+  "params": [
+    { "name": "DisplayQuarters", "value": 16, "bind": { "input": "range", "min": 2, "max": 16, "step": 1, "name": "Quarters to display: " } },
+    { "name": "Countries", "value": 10, "bind": { "input": "range", "min": 1, "max": 10, "step": 1, "name": "Top N countries: " } },
+    { "name": "Australia", "value": true, "bind": { "input": "checkbox", "name": "Include Australia? " } },
+    { "name": "Percent", "value": false, "bind": { "input": "checkbox", "name": "Show share (%) " } },
+    { "name": "hl", "select": { "type": "point", "fields": ["Country"] }, "bind": "legend" }
+  ],
+  "transform": [
+    { "calculate": "toNumber(datum.ArrivalsQ)", "as": "ArrivalsNum" },
+    { "filter": "Australia || datum.Country != 'Australia'" },
+    { "filter": "!test(/\\s(nfd|nec)$/i, datum.Country)" },
+    { "filter": "indexof(['Aust (incl E T) nfd','Aust E T, nec'], datum.Country) == -1" },
+
+    { "aggregate": [{ "op": "sum", "field": "ArrivalsNum", "as": "ArrivalsQSum" }], "groupby": ["Country", "CountryQuarterKey"] },
+
+    { "window": [{ "op": "dense_rank", "as": "QuarterIndex" }], "sort": [{ "field": "CountryQuarterKey", "order": "ascending" }] },
+    { "joinaggregate": [{ "op": "min", "field": "QuarterIndex", "as": "GlobalMinIndex" }] },
+    { "filter": "datum.QuarterIndex <= datum.GlobalMinIndex + (DisplayQuarters - 1)" },
+
+    { "joinaggregate": [{ "op": "sum", "field": "ArrivalsQSum", "as": "TotalByCountryInWindow" }], "groupby": ["Country"] },
+    { "window": [{ "op": "dense_rank", "as": "CountryRank" }], "sort": [{ "field": "TotalByCountryInWindow", "order": "descending" }, { "field": "Country", "order": "ascending" }] },
+    { "filter": "datum.CountryRank <= Countries" },
+
+    { "joinaggregate": [{ "op": "sum", "field": "ArrivalsQSum", "as": "QuarterTotal" }], "groupby": ["CountryQuarterKey", "QuarterIndex"] },
+    { "calculate": "datum.QuarterTotal > 0 ? datum.ArrivalsQSum / datum.QuarterTotal : 0", "as": "Share" },
+
+    { "calculate": "Percent ? datum.Share : datum.ArrivalsQSum", "as": "YVal" }
+  ],
+  "mark": { "type": "area", "interpolate": "monotone", "stroke": "#1b1f24", "strokeWidth": 0.4 },
+  "encoding": {
+    "x": {
+      "field": "CountryQuarterKey",
+      "type": "ordinal",
+      "title": "Quarter",
+      "sort": [{ "field": "QuarterIndex", "order": "ascending" }],
+      "axis": { "labelAngle": 0 }
+    },
+    "y": {
+      "field": "YVal",
+      "type": "quantitative",
+      "title": { "expr": "Percent ? 'Share of arrivals' : 'Arrivals'" },
+      "stack": { "expr": "Percent ? 'normalize' : 'zero'" },
+      "axis": { "format": { "expr": "Percent ? '.0%' : ',d'" } }
+    },
+    "color": {
+      "field": "Country",
+      "type": "nominal",
+      "title": "Country",
+      "legend": { "columns": 1 },
+      "scale": { "range": ["#0072B2","#E69F00","#009E73","#56B4E9","#F0E442","#D55E00","#CC79A7","#999999","#9467BD","#17BECF"] }
+    },
+    "opacity": { "condition": { "param": "hl", "value": 1 }, "value": 0.35 },
+    "tooltip": [
+      { "field": "Country", "type": "nominal" },
+      { "field": "CountryQuarterKey", "type": "ordinal", "title": "Quarter" },
+      { "field": "YVal", "type": "quantitative", "title": { "expr": "Percent ? 'Share' : 'Arrivals'" }, "format": { "expr": "Percent ? '.1%' : ','" } },
+      { "field": "ArrivalsQSum", "type": "quantitative", "title": "Arrivals", "format": "," }
+    ]
+  },
+  "config": { "axis": { "labelFontSize": 12, "titleFontSize": 12 }, "legend": { "labelFontSize": 12, "titleFontSize": 12 } }
+}

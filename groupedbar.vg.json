@@ -1,0 +1,57 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": { "url": "1050.csv" },
+  "autosize": { "type": "fit", "contains": "padding", "resize": true },
+
+  "params": [{
+    "name": "ptype",
+    "value": "Permanent",
+    "bind": {
+      "input": "select",
+      "options": ["Permanent", "Temporary"],
+      "labels": ["Permanent", "Temporary"],
+      "name": "Show: "
+    }
+  }],
+
+  "transform": [
+    { "filter": "datum.StreamType != 'Other'" },
+    { "filter": "datum.StreamType == ptype" },
+    { "filter": "datum.Year >= 2019 && datum.Year <= 2023" },
+    { "calculate": "toString(datum.Year)", "as": "YearStr" }
+  ],
+
+  "mark": "bar",
+
+  "encoding": {
+    "x": {
+      "field": "YearStr",
+      "type": "ordinal",
+      "axis": { "title": "Year", "labelAngle": 0 }
+    },
+    "xOffset": { "field": "Stream" },
+    "y": {
+      "aggregate": "sum",
+      "field": "Value",
+      "type": "quantitative",
+      "title": "People (thousands)"
+    },
+    "color": {
+      "field": "Stream",
+      "type": "nominal",
+      "legend": { "title": "Visa Stream" },
+      "scale": {"scheme": "tableau20"}
+    },
+    "tooltip": [
+      { "field": "Stream", "title": "Stream" },
+      { "field": "YearStr", "title": "Year" },
+      { "aggregate": "sum", "field": "Value",
+        "title": "People (thousands)", "format": ".3f" }
+    ]
+  },
+
+  "config": {
+    "axis": { "labelFontSize": 11, "titleFontSize": 12 },
+    "bar": { "cornerRadiusEnd": 2 }
+  }
+}

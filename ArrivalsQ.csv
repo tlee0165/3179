@@ -1,0 +1,4529 @@
+﻿Year,Quarter,CountryQuarterKey,Country,ArrivalsQ
+2021,1,2021-Q1,Oceania nfd,0
+2021,1,2021-Q1,Aust (incl E T) nfd,0
+2021,1,2021-Q1,Australia,39190
+2021,1,2021-Q1,Norfolk Island,0
+2021,1,2021-Q1,"Aust E T, nec",0
+2021,1,2021-Q1,New Zealand,13500
+2021,1,2021-Q1,Melanesia nfd,0
+2021,1,2021-Q1,New Caledonia,0
+2021,1,2021-Q1,PNG,260
+2021,1,2021-Q1,Solomon Islands,190
+2021,1,2021-Q1,Vanuatu,750
+2021,1,2021-Q1,Micronesia nfd,0
+2021,1,2021-Q1,Guam,0
+2021,1,2021-Q1,Kiribati,10
+2021,1,2021-Q1,Marshall Is,0
+2021,1,2021-Q1,"Micronesia, F S",0
+2021,1,2021-Q1,Nauru,40
+2021,1,2021-Q1,N Mariana Is,0
+2021,1,2021-Q1,Palau,0
+2021,1,2021-Q1,Polynesia nfd,0
+2021,1,2021-Q1,Cook Islands,0
+2021,1,2021-Q1,Fiji,550
+2021,1,2021-Q1,French Poly,0
+2021,1,2021-Q1,Niue,0
+2021,1,2021-Q1,Samoa,0
+2021,1,2021-Q1,Samoa American,0
+2021,1,2021-Q1,Tokelau,0
+2021,1,2021-Q1,Tonga,700
+2021,1,2021-Q1,Tuvalu,10
+2021,1,2021-Q1,Wallis/Futuna,0
+2021,1,2021-Q1,Pitcairn Is,0
+2021,1,2021-Q1,"Polynesia, nec",0
+2021,1,2021-Q1,Antarctica nfd,0
+2021,1,2021-Q1,Adelie Land,0
+2021,1,2021-Q1,Argentinian A T,0
+2021,1,2021-Q1,Australian A T,0
+2021,1,2021-Q1,British A T,0
+2021,1,2021-Q1,Chilean A T,0
+2021,1,2021-Q1,Queen Maud Land,0
+2021,1,2021-Q1,Ross Dependency,0
+2021,1,2021-Q1,NW Europe nfd,0
+2021,1,2021-Q1,"UK, CIs & IOM",3090
+2021,1,2021-Q1,Ireland,460
+2021,1,2021-Q1,Western Europe nfd,0
+2021,1,2021-Q1,Austria,110
+2021,1,2021-Q1,Belgium,80
+2021,1,2021-Q1,France,750
+2021,1,2021-Q1,Germany,610
+2021,1,2021-Q1,Liechtenstein,0
+2021,1,2021-Q1,Luxembourg,0
+2021,1,2021-Q1,Monaco,0
+2021,1,2021-Q1,Netherlands,350
+2021,1,2021-Q1,Switzerland,100
+2021,1,2021-Q1,Northern Europe nfd,0
+2021,1,2021-Q1,Denmark,100
+2021,1,2021-Q1,Faroe Islands,0
+2021,1,2021-Q1,Finland,50
+2021,1,2021-Q1,Greenland,0
+2021,1,2021-Q1,Iceland,0
+2021,1,2021-Q1,Norway,70
+2021,1,2021-Q1,Sweden,130
+2021,1,2021-Q1,Aland Islands,0
+2021,1,2021-Q1,S & E Europe nfd,0
+2021,1,2021-Q1,Southern Europe nfd,0
+2021,1,2021-Q1,Andorra,0
+2021,1,2021-Q1,Gibraltar,0
+2021,1,2021-Q1,Holy See,0
+2021,1,2021-Q1,Italy,380
+2021,1,2021-Q1,Malta,0
+2021,1,2021-Q1,Portugal,110
+2021,1,2021-Q1,San Marino,0
+2021,1,2021-Q1,Spain,240
+2021,1,2021-Q1,SE Europe nfd,0
+2021,1,2021-Q1,Albania,10
+2021,1,2021-Q1,Bosnia/Herzegov,30
+2021,1,2021-Q1,Bulgaria,40
+2021,1,2021-Q1,Croatia,90
+2021,1,2021-Q1,Cyprus,0
+2021,1,2021-Q1,North Macedonia,30
+2021,1,2021-Q1,Greece,80
+2021,1,2021-Q1,Moldova,0
+2021,1,2021-Q1,Romania,110
+2021,1,2021-Q1,Slovenia,30
+2021,1,2021-Q1,Montenegro,10
+2021,1,2021-Q1,Serbia,50
+2021,1,2021-Q1,Kosovo,0
+2021,1,2021-Q1,Eastern Europe nfd,0
+2021,1,2021-Q1,Belarus,20
+2021,1,2021-Q1,Czechia,70
+2021,1,2021-Q1,Estonia,30
+2021,1,2021-Q1,Hungary,30
+2021,1,2021-Q1,Latvia,20
+2021,1,2021-Q1,Lithuania,30
+2021,1,2021-Q1,Poland,180
+2021,1,2021-Q1,Russia,210
+2021,1,2021-Q1,Slovakia,30
+2021,1,2021-Q1,Ukraine,190
+2021,1,2021-Q1,N Afr & Middl E nfd,0
+2021,1,2021-Q1,North Africa nfd,0
+2021,1,2021-Q1,Algeria,0
+2021,1,2021-Q1,Egypt,180
+2021,1,2021-Q1,Libya,0
+2021,1,2021-Q1,Morocco,0
+2021,1,2021-Q1,Sudan,40
+2021,1,2021-Q1,Tunisia,0
+2021,1,2021-Q1,Western Sahara,0
+2021,1,2021-Q1,Sp North Africa,0
+2021,1,2021-Q1,South Sudan,10
+2021,1,2021-Q1,Middle East nfd,0
+2021,1,2021-Q1,Bahrain,0
+2021,1,2021-Q1,Occ Palestinian T,0
+2021,1,2021-Q1,Iran,410
+2021,1,2021-Q1,Iraq,100
+2021,1,2021-Q1,Israel,80
+2021,1,2021-Q1,Jordan,60
+2021,1,2021-Q1,Kuwait,10
+2021,1,2021-Q1,Lebanon,160
+2021,1,2021-Q1,Oman,20
+2021,1,2021-Q1,Qatar,0
+2021,1,2021-Q1,Saudi Arabia,100
+2021,1,2021-Q1,Syria,60
+2021,1,2021-Q1,Türkiye,130
+2021,1,2021-Q1,Unit Arab Emir,20
+2021,1,2021-Q1,Yemen,0
+2021,1,2021-Q1,South-East Asia nfd,0
+2021,1,2021-Q1,Mainld SE Asia nfd,0
+2021,1,2021-Q1,Myanmar,120
+2021,1,2021-Q1,Cambodia,110
+2021,1,2021-Q1,Laos,0
+2021,1,2021-Q1,Thailand,390
+2021,1,2021-Q1,Vietnam,830
+2021,1,2021-Q1,M'time SE Asia nfd,0
+2021,1,2021-Q1,Brunei,20
+2021,1,2021-Q1,Indonesia,690
+2021,1,2021-Q1,Malaysia,980
+2021,1,2021-Q1,Philippines,1310
+2021,1,2021-Q1,Singapore,810
+2021,1,2021-Q1,Timor-Leste,20
+2021,1,2021-Q1,North-East Asia nfd,0
+2021,1,2021-Q1,Chinese Asia nfd,0
+2021,1,2021-Q1,China,3830
+2021,1,2021-Q1,Hong Kong,530
+2021,1,2021-Q1,Macau,0
+2021,1,2021-Q1,Mongolia,10
+2021,1,2021-Q1,Taiwan,210
+2021,1,2021-Q1,Japan & Koreas nfd,0
+2021,1,2021-Q1,Japan,710
+2021,1,2021-Q1,"Korea, North",0
+2021,1,2021-Q1,"Korea, South",590
+2021,1,2021-Q1,S & C Asia nfd,0
+2021,1,2021-Q1,Southern Asia nfd,0
+2021,1,2021-Q1,Bangladesh,280
+2021,1,2021-Q1,Bhutan,10
+2021,1,2021-Q1,India,4950
+2021,1,2021-Q1,Maldives,0
+2021,1,2021-Q1,Nepal,310
+2021,1,2021-Q1,Pakistan,890
+2021,1,2021-Q1,Sri Lanka,490
+2021,1,2021-Q1,Central Asia nfd,0
+2021,1,2021-Q1,Afghanistan,640
+2021,1,2021-Q1,Armenia,0
+2021,1,2021-Q1,Azerbaijan,0
+2021,1,2021-Q1,Georgia,20
+2021,1,2021-Q1,Kazakhstan,20
+2021,1,2021-Q1,Kyrgyzstan,0
+2021,1,2021-Q1,Tajikistan,0
+2021,1,2021-Q1,Turkmenistan,0
+2021,1,2021-Q1,Uzbekistan,0
+2021,1,2021-Q1,Americas nfd,0
+2021,1,2021-Q1,N'thern America nfd,0
+2021,1,2021-Q1,Bermuda,0
+2021,1,2021-Q1,Canada,640
+2021,1,2021-Q1,St Pierre/Mique,0
+2021,1,2021-Q1,USA,2550
+2021,1,2021-Q1,South America nfd,0
+2021,1,2021-Q1,Argentina,100
+2021,1,2021-Q1,Bolivia,0
+2021,1,2021-Q1,Brazil,210
+2021,1,2021-Q1,Chile,70
+2021,1,2021-Q1,Colombia,70
+2021,1,2021-Q1,Ecuador,0
+2021,1,2021-Q1,Falkland Is,0
+2021,1,2021-Q1,French Guiana,0
+2021,1,2021-Q1,Guyana,0
+2021,1,2021-Q1,Paraguay,0
+2021,1,2021-Q1,Peru,30
+2021,1,2021-Q1,Suriname,0
+2021,1,2021-Q1,Uruguay,0
+2021,1,2021-Q1,Venezuela,10
+2021,1,2021-Q1,"S America, nec",0
+2021,1,2021-Q1,Central America nfd,0
+2021,1,2021-Q1,Belize,0
+2021,1,2021-Q1,Costa Rica,10
+2021,1,2021-Q1,El Salvador,10
+2021,1,2021-Q1,Guatemala,10
+2021,1,2021-Q1,Honduras,0
+2021,1,2021-Q1,Mexico,60
+2021,1,2021-Q1,Nicaragua,0
+2021,1,2021-Q1,Panama,0
+2021,1,2021-Q1,Caribbean nfd,0
+2021,1,2021-Q1,Anguilla,0
+2021,1,2021-Q1,Antigua/Barbuda,0
+2021,1,2021-Q1,Aruba,0
+2021,1,2021-Q1,Bahamas,0
+2021,1,2021-Q1,Barbados,0
+2021,1,2021-Q1,Cayman Islands,0
+2021,1,2021-Q1,Cuba,0
+2021,1,2021-Q1,Dominica,0
+2021,1,2021-Q1,Dominican Rep,0
+2021,1,2021-Q1,Grenada,0
+2021,1,2021-Q1,Guadeloupe,0
+2021,1,2021-Q1,Haiti,0
+2021,1,2021-Q1,Jamaica,10
+2021,1,2021-Q1,Martinique,0
+2021,1,2021-Q1,Montserrat,0
+2021,1,2021-Q1,Puerto Rico,0
+2021,1,2021-Q1,St Kitts/Nevis,0
+2021,1,2021-Q1,St Lucia,0
+2021,1,2021-Q1,St Vinc/Grenad,0
+2021,1,2021-Q1,Trinidad/Tobago,0
+2021,1,2021-Q1,Turks/Caicos Is,0
+2021,1,2021-Q1,"Virgin Is, Brit",0
+2021,1,2021-Q1,"Virgin Is, US",0
+2021,1,2021-Q1,St Barthelemy,0
+2021,1,2021-Q1,St Martin (Fr),0
+2021,1,2021-Q1,Bonaire/SE/Saba,0
+2021,1,2021-Q1,Curacao,0
+2021,1,2021-Q1,Sint Maarten Dp,0
+2021,1,2021-Q1,Sub-Saha Africa nfd,0
+2021,1,2021-Q1,Cent & W Africa nfd,0
+2021,1,2021-Q1,Benin,0
+2021,1,2021-Q1,Burkina Faso,0
+2021,1,2021-Q1,Cameroon,0
+2021,1,2021-Q1,Cabo Verde,0
+2021,1,2021-Q1,Cent Africa Rep,0
+2021,1,2021-Q1,Chad,0
+2021,1,2021-Q1,"Congo, Rep",0
+2021,1,2021-Q1,"Congo, Dem Rep",10
+2021,1,2021-Q1,Cote d'Ivoire,0
+2021,1,2021-Q1,Equator Guinea,0
+2021,1,2021-Q1,Gabon,0
+2021,1,2021-Q1,Gambia,0
+2021,1,2021-Q1,Ghana,20
+2021,1,2021-Q1,Guinea,0
+2021,1,2021-Q1,Guinea-Bissau,0
+2021,1,2021-Q1,Liberia,0
+2021,1,2021-Q1,Mali,0
+2021,1,2021-Q1,Mauritania,0
+2021,1,2021-Q1,Niger,0
+2021,1,2021-Q1,Nigeria,110
+2021,1,2021-Q1,Sao Tome/Princ,0
+2021,1,2021-Q1,Senegal,0
+2021,1,2021-Q1,Sierra Leone,0
+2021,1,2021-Q1,Togo,0
+2021,1,2021-Q1,S & E Africa nfd,0
+2021,1,2021-Q1,Angola,0
+2021,1,2021-Q1,Botswana,0
+2021,1,2021-Q1,Burundi,20
+2021,1,2021-Q1,Comoros,0
+2021,1,2021-Q1,Djibouti,0
+2021,1,2021-Q1,Eritrea,10
+2021,1,2021-Q1,Ethiopia,40
+2021,1,2021-Q1,Kenya,50
+2021,1,2021-Q1,Lesotho,0
+2021,1,2021-Q1,Madagascar,0
+2021,1,2021-Q1,Malawi,0
+2021,1,2021-Q1,Mauritius,20
+2021,1,2021-Q1,Mayotte,0
+2021,1,2021-Q1,Mozambique,10
+2021,1,2021-Q1,Namibia,0
+2021,1,2021-Q1,Reunion,0
+2021,1,2021-Q1,Rwanda,0
+2021,1,2021-Q1,St Helena,0
+2021,1,2021-Q1,Seychelles,0
+2021,1,2021-Q1,Somalia,20
+2021,1,2021-Q1,South Africa,760
+2021,1,2021-Q1,Eswatini,0
+2021,1,2021-Q1,Tanzania,0
+2021,1,2021-Q1,Uganda,10
+2021,1,2021-Q1,Zambia,20
+2021,1,2021-Q1,Zimbabwe,130
+2021,1,2021-Q1,"S & E Afr, nec",0
+2021,1,2021-Q1,Inadequately Described,0
+2021,2,2021-Q2,Oceania nfd,0
+2021,2,2021-Q2,Aust (incl E T) nfd,0
+2021,2,2021-Q2,Australia,103860
+2021,2,2021-Q2,Norfolk Island,0
+2021,2,2021-Q2,"Aust E T, nec",0
+2021,2,2021-Q2,New Zealand,116300
+2021,2,2021-Q2,Melanesia nfd,0
+2021,2,2021-Q2,New Caledonia,0
+2021,2,2021-Q2,PNG,190
+2021,2,2021-Q2,Solomon Islands,870
+2021,2,2021-Q2,Vanuatu,1880
+2021,2,2021-Q2,Micronesia nfd,0
+2021,2,2021-Q2,Guam,0
+2021,2,2021-Q2,Kiribati,200
+2021,2,2021-Q2,Marshall Is,0
+2021,2,2021-Q2,"Micronesia, F S",0
+2021,2,2021-Q2,Nauru,30
+2021,2,2021-Q2,N Mariana Is,0
+2021,2,2021-Q2,Palau,0
+2021,2,2021-Q2,Polynesia nfd,0
+2021,2,2021-Q2,Cook Islands,0
+2021,2,2021-Q2,Fiji,450
+2021,2,2021-Q2,French Poly,0
+2021,2,2021-Q2,Niue,0
+2021,2,2021-Q2,Samoa,1060
+2021,2,2021-Q2,Samoa American,0
+2021,2,2021-Q2,Tokelau,0
+2021,2,2021-Q2,Tonga,1150
+2021,2,2021-Q2,Tuvalu,0
+2021,2,2021-Q2,Wallis/Futuna,0
+2021,2,2021-Q2,Pitcairn Is,0
+2021,2,2021-Q2,"Polynesia, nec",0
+2021,2,2021-Q2,Antarctica nfd,0
+2021,2,2021-Q2,Adelie Land,0
+2021,2,2021-Q2,Argentinian A T,0
+2021,2,2021-Q2,Australian A T,0
+2021,2,2021-Q2,British A T,0
+2021,2,2021-Q2,Chilean A T,0
+2021,2,2021-Q2,Queen Maud Land,0
+2021,2,2021-Q2,Ross Dependency,0
+2021,2,2021-Q2,NW Europe nfd,0
+2021,2,2021-Q2,"UK, CIs & IOM",5890
+2021,2,2021-Q2,Ireland,700
+2021,2,2021-Q2,Western Europe nfd,0
+2021,2,2021-Q2,Austria,110
+2021,2,2021-Q2,Belgium,130
+2021,2,2021-Q2,France,960
+2021,2,2021-Q2,Germany,830
+2021,2,2021-Q2,Liechtenstein,0
+2021,2,2021-Q2,Luxembourg,0
+2021,2,2021-Q2,Monaco,0
+2021,2,2021-Q2,Netherlands,580
+2021,2,2021-Q2,Switzerland,100
+2021,2,2021-Q2,Northern Europe nfd,0
+2021,2,2021-Q2,Denmark,130
+2021,2,2021-Q2,Faroe Islands,0
+2021,2,2021-Q2,Finland,90
+2021,2,2021-Q2,Greenland,0
+2021,2,2021-Q2,Iceland,0
+2021,2,2021-Q2,Norway,110
+2021,2,2021-Q2,Sweden,180
+2021,2,2021-Q2,Aland Islands,0
+2021,2,2021-Q2,S & E Europe nfd,0
+2021,2,2021-Q2,Southern Europe nfd,0
+2021,2,2021-Q2,Andorra,0
+2021,2,2021-Q2,Gibraltar,0
+2021,2,2021-Q2,Holy See,0
+2021,2,2021-Q2,Italy,510
+2021,2,2021-Q2,Malta,20
+2021,2,2021-Q2,Portugal,140
+2021,2,2021-Q2,San Marino,0
+2021,2,2021-Q2,Spain,280
+2021,2,2021-Q2,SE Europe nfd,0
+2021,2,2021-Q2,Albania,20
+2021,2,2021-Q2,Bosnia/Herzegov,20
+2021,2,2021-Q2,Bulgaria,40
+2021,2,2021-Q2,Croatia,90
+2021,2,2021-Q2,Cyprus,0
+2021,2,2021-Q2,North Macedonia,30
+2021,2,2021-Q2,Greece,80
+2021,2,2021-Q2,Moldova,0
+2021,2,2021-Q2,Romania,90
+2021,2,2021-Q2,Slovenia,30
+2021,2,2021-Q2,Montenegro,0
+2021,2,2021-Q2,Serbia,40
+2021,2,2021-Q2,Kosovo,0
+2021,2,2021-Q2,Eastern Europe nfd,0
+2021,2,2021-Q2,Belarus,20
+2021,2,2021-Q2,Czechia,110
+2021,2,2021-Q2,Estonia,20
+2021,2,2021-Q2,Hungary,50
+2021,2,2021-Q2,Latvia,40
+2021,2,2021-Q2,Lithuania,30
+2021,2,2021-Q2,Poland,180
+2021,2,2021-Q2,Russia,260
+2021,2,2021-Q2,Slovakia,40
+2021,2,2021-Q2,Ukraine,250
+2021,2,2021-Q2,N Afr & Middl E nfd,0
+2021,2,2021-Q2,North Africa nfd,0
+2021,2,2021-Q2,Algeria,0
+2021,2,2021-Q2,Egypt,260
+2021,2,2021-Q2,Libya,0
+2021,2,2021-Q2,Morocco,20
+2021,2,2021-Q2,Sudan,50
+2021,2,2021-Q2,Tunisia,0
+2021,2,2021-Q2,Western Sahara,0
+2021,2,2021-Q2,Sp North Africa,0
+2021,2,2021-Q2,South Sudan,30
+2021,2,2021-Q2,Middle East nfd,0
+2021,2,2021-Q2,Bahrain,0
+2021,2,2021-Q2,Occ Palestinian T,0
+2021,2,2021-Q2,Iran,560
+2021,2,2021-Q2,Iraq,210
+2021,2,2021-Q2,Israel,100
+2021,2,2021-Q2,Jordan,90
+2021,2,2021-Q2,Kuwait,0
+2021,2,2021-Q2,Lebanon,230
+2021,2,2021-Q2,Oman,10
+2021,2,2021-Q2,Qatar,10
+2021,2,2021-Q2,Saudi Arabia,60
+2021,2,2021-Q2,Syria,100
+2021,2,2021-Q2,Türkiye,150
+2021,2,2021-Q2,Unit Arab Emir,40
+2021,2,2021-Q2,Yemen,10
+2021,2,2021-Q2,South-East Asia nfd,0
+2021,2,2021-Q2,Mainld SE Asia nfd,0
+2021,2,2021-Q2,Myanmar,150
+2021,2,2021-Q2,Cambodia,120
+2021,2,2021-Q2,Laos,0
+2021,2,2021-Q2,Thailand,500
+2021,2,2021-Q2,Vietnam,1000
+2021,2,2021-Q2,M'time SE Asia nfd,0
+2021,2,2021-Q2,Brunei,40
+2021,2,2021-Q2,Indonesia,880
+2021,2,2021-Q2,Malaysia,1080
+2021,2,2021-Q2,Philippines,2300
+2021,2,2021-Q2,Singapore,760
+2021,2,2021-Q2,Timor-Leste,40
+2021,2,2021-Q2,North-East Asia nfd,0
+2021,2,2021-Q2,Chinese Asia nfd,0
+2021,2,2021-Q2,China,5330
+2021,2,2021-Q2,Hong Kong,760
+2021,2,2021-Q2,Macau,0
+2021,2,2021-Q2,Mongolia,20
+2021,2,2021-Q2,Taiwan,180
+2021,2,2021-Q2,Japan & Koreas nfd,0
+2021,2,2021-Q2,Japan,1040
+2021,2,2021-Q2,"Korea, North",0
+2021,2,2021-Q2,"Korea, South",690
+2021,2,2021-Q2,S & C Asia nfd,0
+2021,2,2021-Q2,Southern Asia nfd,0
+2021,2,2021-Q2,Bangladesh,380
+2021,2,2021-Q2,Bhutan,0
+2021,2,2021-Q2,India,5010
+2021,2,2021-Q2,Maldives,20
+2021,2,2021-Q2,Nepal,330
+2021,2,2021-Q2,Pakistan,1090
+2021,2,2021-Q2,Sri Lanka,670
+2021,2,2021-Q2,Central Asia nfd,0
+2021,2,2021-Q2,Afghanistan,1030
+2021,2,2021-Q2,Armenia,10
+2021,2,2021-Q2,Azerbaijan,10
+2021,2,2021-Q2,Georgia,20
+2021,2,2021-Q2,Kazakhstan,30
+2021,2,2021-Q2,Kyrgyzstan,0
+2021,2,2021-Q2,Tajikistan,0
+2021,2,2021-Q2,Turkmenistan,0
+2021,2,2021-Q2,Uzbekistan,10
+2021,2,2021-Q2,Americas nfd,0
+2021,2,2021-Q2,N'thern America nfd,0
+2021,2,2021-Q2,Bermuda,0
+2021,2,2021-Q2,Canada,870
+2021,2,2021-Q2,St Pierre/Mique,0
+2021,2,2021-Q2,USA,3550
+2021,2,2021-Q2,South America nfd,0
+2021,2,2021-Q2,Argentina,90
+2021,2,2021-Q2,Bolivia,0
+2021,2,2021-Q2,Brazil,330
+2021,2,2021-Q2,Chile,90
+2021,2,2021-Q2,Colombia,90
+2021,2,2021-Q2,Ecuador,10
+2021,2,2021-Q2,Falkland Is,0
+2021,2,2021-Q2,French Guiana,0
+2021,2,2021-Q2,Guyana,0
+2021,2,2021-Q2,Paraguay,0
+2021,2,2021-Q2,Peru,30
+2021,2,2021-Q2,Suriname,0
+2021,2,2021-Q2,Uruguay,20
+2021,2,2021-Q2,Venezuela,40
+2021,2,2021-Q2,"S America, nec",0
+2021,2,2021-Q2,Central America nfd,0
+2021,2,2021-Q2,Belize,0
+2021,2,2021-Q2,Costa Rica,0
+2021,2,2021-Q2,El Salvador,0
+2021,2,2021-Q2,Guatemala,0
+2021,2,2021-Q2,Honduras,10
+2021,2,2021-Q2,Mexico,90
+2021,2,2021-Q2,Nicaragua,0
+2021,2,2021-Q2,Panama,0
+2021,2,2021-Q2,Caribbean nfd,0
+2021,2,2021-Q2,Anguilla,0
+2021,2,2021-Q2,Antigua/Barbuda,0
+2021,2,2021-Q2,Aruba,0
+2021,2,2021-Q2,Bahamas,0
+2021,2,2021-Q2,Barbados,0
+2021,2,2021-Q2,Cayman Islands,0
+2021,2,2021-Q2,Cuba,0
+2021,2,2021-Q2,Dominica,0
+2021,2,2021-Q2,Dominican Rep,0
+2021,2,2021-Q2,Grenada,0
+2021,2,2021-Q2,Guadeloupe,0
+2021,2,2021-Q2,Haiti,0
+2021,2,2021-Q2,Jamaica,10
+2021,2,2021-Q2,Martinique,0
+2021,2,2021-Q2,Montserrat,0
+2021,2,2021-Q2,Puerto Rico,0
+2021,2,2021-Q2,St Kitts/Nevis,0
+2021,2,2021-Q2,St Lucia,0
+2021,2,2021-Q2,St Vinc/Grenad,0
+2021,2,2021-Q2,Trinidad/Tobago,0
+2021,2,2021-Q2,Turks/Caicos Is,0
+2021,2,2021-Q2,"Virgin Is, Brit",0
+2021,2,2021-Q2,"Virgin Is, US",0
+2021,2,2021-Q2,St Barthelemy,0
+2021,2,2021-Q2,St Martin (Fr),0
+2021,2,2021-Q2,Bonaire/SE/Saba,0
+2021,2,2021-Q2,Curacao,0
+2021,2,2021-Q2,Sint Maarten Dp,0
+2021,2,2021-Q2,Sub-Saha Africa nfd,0
+2021,2,2021-Q2,Cent & W Africa nfd,0
+2021,2,2021-Q2,Benin,0
+2021,2,2021-Q2,Burkina Faso,0
+2021,2,2021-Q2,Cameroon,0
+2021,2,2021-Q2,Cabo Verde,0
+2021,2,2021-Q2,Cent Africa Rep,0
+2021,2,2021-Q2,Chad,0
+2021,2,2021-Q2,"Congo, Rep",0
+2021,2,2021-Q2,"Congo, Dem Rep",30
+2021,2,2021-Q2,Cote d'Ivoire,0
+2021,2,2021-Q2,Equator Guinea,0
+2021,2,2021-Q2,Gabon,0
+2021,2,2021-Q2,Gambia,0
+2021,2,2021-Q2,Ghana,70
+2021,2,2021-Q2,Guinea,10
+2021,2,2021-Q2,Guinea-Bissau,0
+2021,2,2021-Q2,Liberia,30
+2021,2,2021-Q2,Mali,0
+2021,2,2021-Q2,Mauritania,0
+2021,2,2021-Q2,Niger,0
+2021,2,2021-Q2,Nigeria,200
+2021,2,2021-Q2,Sao Tome/Princ,0
+2021,2,2021-Q2,Senegal,0
+2021,2,2021-Q2,Sierra Leone,10
+2021,2,2021-Q2,Togo,0
+2021,2,2021-Q2,S & E Africa nfd,0
+2021,2,2021-Q2,Angola,0
+2021,2,2021-Q2,Botswana,0
+2021,2,2021-Q2,Burundi,10
+2021,2,2021-Q2,Comoros,0
+2021,2,2021-Q2,Djibouti,0
+2021,2,2021-Q2,Eritrea,20
+2021,2,2021-Q2,Ethiopia,90
+2021,2,2021-Q2,Kenya,80
+2021,2,2021-Q2,Lesotho,0
+2021,2,2021-Q2,Madagascar,0
+2021,2,2021-Q2,Malawi,0
+2021,2,2021-Q2,Mauritius,40
+2021,2,2021-Q2,Mayotte,0
+2021,2,2021-Q2,Mozambique,0
+2021,2,2021-Q2,Namibia,0
+2021,2,2021-Q2,Reunion,0
+2021,2,2021-Q2,Rwanda,10
+2021,2,2021-Q2,St Helena,0
+2021,2,2021-Q2,Seychelles,0
+2021,2,2021-Q2,Somalia,30
+2021,2,2021-Q2,South Africa,1170
+2021,2,2021-Q2,Eswatini,0
+2021,2,2021-Q2,Tanzania,10
+2021,2,2021-Q2,Uganda,10
+2021,2,2021-Q2,Zambia,50
+2021,2,2021-Q2,Zimbabwe,130
+2021,2,2021-Q2,"S & E Afr, nec",0
+2021,2,2021-Q2,Inadequately Described,20
+2021,3,2021-Q3,Oceania nfd,0
+2021,3,2021-Q3,Aust (incl E T) nfd,0
+2021,3,2021-Q3,Australia,53330
+2021,3,2021-Q3,Norfolk Island,0
+2021,3,2021-Q3,"Aust E T, nec",0
+2021,3,2021-Q3,New Zealand,31600
+2021,3,2021-Q3,Melanesia nfd,0
+2021,3,2021-Q3,New Caledonia,0
+2021,3,2021-Q3,PNG,170
+2021,3,2021-Q3,Solomon Islands,580
+2021,3,2021-Q3,Vanuatu,1630
+2021,3,2021-Q3,Micronesia nfd,0
+2021,3,2021-Q3,Guam,0
+2021,3,2021-Q3,Kiribati,100
+2021,3,2021-Q3,Marshall Is,0
+2021,3,2021-Q3,"Micronesia, F S",0
+2021,3,2021-Q3,Nauru,10
+2021,3,2021-Q3,N Mariana Is,0
+2021,3,2021-Q3,Palau,0
+2021,3,2021-Q3,Polynesia nfd,0
+2021,3,2021-Q3,Cook Islands,0
+2021,3,2021-Q3,Fiji,160
+2021,3,2021-Q3,French Poly,0
+2021,3,2021-Q3,Niue,0
+2021,3,2021-Q3,Samoa,920
+2021,3,2021-Q3,Samoa American,0
+2021,3,2021-Q3,Tokelau,0
+2021,3,2021-Q3,Tonga,490
+2021,3,2021-Q3,Tuvalu,0
+2021,3,2021-Q3,Wallis/Futuna,0
+2021,3,2021-Q3,Pitcairn Is,0
+2021,3,2021-Q3,"Polynesia, nec",0
+2021,3,2021-Q3,Antarctica nfd,0
+2021,3,2021-Q3,Adelie Land,0
+2021,3,2021-Q3,Argentinian A T,0
+2021,3,2021-Q3,Australian A T,0
+2021,3,2021-Q3,British A T,0
+2021,3,2021-Q3,Chilean A T,0
+2021,3,2021-Q3,Queen Maud Land,0
+2021,3,2021-Q3,Ross Dependency,0
+2021,3,2021-Q3,NW Europe nfd,0
+2021,3,2021-Q3,"UK, CIs & IOM",3800
+2021,3,2021-Q3,Ireland,760
+2021,3,2021-Q3,Western Europe nfd,0
+2021,3,2021-Q3,Austria,80
+2021,3,2021-Q3,Belgium,100
+2021,3,2021-Q3,France,700
+2021,3,2021-Q3,Germany,590
+2021,3,2021-Q3,Liechtenstein,0
+2021,3,2021-Q3,Luxembourg,0
+2021,3,2021-Q3,Monaco,0
+2021,3,2021-Q3,Netherlands,300
+2021,3,2021-Q3,Switzerland,80
+2021,3,2021-Q3,Northern Europe nfd,0
+2021,3,2021-Q3,Denmark,60
+2021,3,2021-Q3,Faroe Islands,0
+2021,3,2021-Q3,Finland,60
+2021,3,2021-Q3,Greenland,0
+2021,3,2021-Q3,Iceland,0
+2021,3,2021-Q3,Norway,80
+2021,3,2021-Q3,Sweden,120
+2021,3,2021-Q3,Aland Islands,0
+2021,3,2021-Q3,S & E Europe nfd,0
+2021,3,2021-Q3,Southern Europe nfd,0
+2021,3,2021-Q3,Andorra,0
+2021,3,2021-Q3,Gibraltar,0
+2021,3,2021-Q3,Holy See,0
+2021,3,2021-Q3,Italy,270
+2021,3,2021-Q3,Malta,10
+2021,3,2021-Q3,Portugal,70
+2021,3,2021-Q3,San Marino,0
+2021,3,2021-Q3,Spain,170
+2021,3,2021-Q3,SE Europe nfd,0
+2021,3,2021-Q3,Albania,0
+2021,3,2021-Q3,Bosnia/Herzegov,10
+2021,3,2021-Q3,Bulgaria,30
+2021,3,2021-Q3,Croatia,50
+2021,3,2021-Q3,Cyprus,10
+2021,3,2021-Q3,North Macedonia,30
+2021,3,2021-Q3,Greece,50
+2021,3,2021-Q3,Moldova,0
+2021,3,2021-Q3,Romania,40
+2021,3,2021-Q3,Slovenia,10
+2021,3,2021-Q3,Montenegro,10
+2021,3,2021-Q3,Serbia,20
+2021,3,2021-Q3,Kosovo,0
+2021,3,2021-Q3,Eastern Europe nfd,0
+2021,3,2021-Q3,Belarus,0
+2021,3,2021-Q3,Czechia,40
+2021,3,2021-Q3,Estonia,10
+2021,3,2021-Q3,Hungary,30
+2021,3,2021-Q3,Latvia,20
+2021,3,2021-Q3,Lithuania,30
+2021,3,2021-Q3,Poland,100
+2021,3,2021-Q3,Russia,150
+2021,3,2021-Q3,Slovakia,30
+2021,3,2021-Q3,Ukraine,170
+2021,3,2021-Q3,N Afr & Middl E nfd,0
+2021,3,2021-Q3,North Africa nfd,0
+2021,3,2021-Q3,Algeria,10
+2021,3,2021-Q3,Egypt,170
+2021,3,2021-Q3,Libya,10
+2021,3,2021-Q3,Morocco,20
+2021,3,2021-Q3,Sudan,10
+2021,3,2021-Q3,Tunisia,10
+2021,3,2021-Q3,Western Sahara,0
+2021,3,2021-Q3,Sp North Africa,0
+2021,3,2021-Q3,South Sudan,0
+2021,3,2021-Q3,Middle East nfd,0
+2021,3,2021-Q3,Bahrain,0
+2021,3,2021-Q3,Occ Palestinian T,0
+2021,3,2021-Q3,Iran,400
+2021,3,2021-Q3,Iraq,130
+2021,3,2021-Q3,Israel,80
+2021,3,2021-Q3,Jordan,40
+2021,3,2021-Q3,Kuwait,0
+2021,3,2021-Q3,Lebanon,160
+2021,3,2021-Q3,Oman,10
+2021,3,2021-Q3,Qatar,0
+2021,3,2021-Q3,Saudi Arabia,60
+2021,3,2021-Q3,Syria,80
+2021,3,2021-Q3,Türkiye,90
+2021,3,2021-Q3,Unit Arab Emir,30
+2021,3,2021-Q3,Yemen,10
+2021,3,2021-Q3,South-East Asia nfd,0
+2021,3,2021-Q3,Mainld SE Asia nfd,0
+2021,3,2021-Q3,Myanmar,60
+2021,3,2021-Q3,Cambodia,80
+2021,3,2021-Q3,Laos,20
+2021,3,2021-Q3,Thailand,310
+2021,3,2021-Q3,Vietnam,660
+2021,3,2021-Q3,M'time SE Asia nfd,0
+2021,3,2021-Q3,Brunei,10
+2021,3,2021-Q3,Indonesia,790
+2021,3,2021-Q3,Malaysia,750
+2021,3,2021-Q3,Philippines,1580
+2021,3,2021-Q3,Singapore,850
+2021,3,2021-Q3,Timor-Leste,10
+2021,3,2021-Q3,North-East Asia nfd,0
+2021,3,2021-Q3,Chinese Asia nfd,0
+2021,3,2021-Q3,China,3550
+2021,3,2021-Q3,Hong Kong,700
+2021,3,2021-Q3,Macau,0
+2021,3,2021-Q3,Mongolia,10
+2021,3,2021-Q3,Taiwan,240
+2021,3,2021-Q3,Japan & Koreas nfd,0
+2021,3,2021-Q3,Japan,470
+2021,3,2021-Q3,"Korea, North",0
+2021,3,2021-Q3,"Korea, South",390
+2021,3,2021-Q3,S & C Asia nfd,0
+2021,3,2021-Q3,Southern Asia nfd,0
+2021,3,2021-Q3,Bangladesh,140
+2021,3,2021-Q3,Bhutan,20
+2021,3,2021-Q3,India,4240
+2021,3,2021-Q3,Maldives,0
+2021,3,2021-Q3,Nepal,170
+2021,3,2021-Q3,Pakistan,610
+2021,3,2021-Q3,Sri Lanka,430
+2021,3,2021-Q3,Central Asia nfd,0
+2021,3,2021-Q3,Afghanistan,2140
+2021,3,2021-Q3,Armenia,0
+2021,3,2021-Q3,Azerbaijan,0
+2021,3,2021-Q3,Georgia,20
+2021,3,2021-Q3,Kazakhstan,10
+2021,3,2021-Q3,Kyrgyzstan,0
+2021,3,2021-Q3,Tajikistan,0
+2021,3,2021-Q3,Turkmenistan,0
+2021,3,2021-Q3,Uzbekistan,10
+2021,3,2021-Q3,Americas nfd,0
+2021,3,2021-Q3,N'thern America nfd,0
+2021,3,2021-Q3,Bermuda,0
+2021,3,2021-Q3,Canada,560
+2021,3,2021-Q3,St Pierre/Mique,0
+2021,3,2021-Q3,USA,1900
+2021,3,2021-Q3,South America nfd,0
+2021,3,2021-Q3,Argentina,130
+2021,3,2021-Q3,Bolivia,0
+2021,3,2021-Q3,Brazil,150
+2021,3,2021-Q3,Chile,60
+2021,3,2021-Q3,Colombia,60
+2021,3,2021-Q3,Ecuador,0
+2021,3,2021-Q3,Falkland Is,0
+2021,3,2021-Q3,French Guiana,0
+2021,3,2021-Q3,Guyana,0
+2021,3,2021-Q3,Paraguay,0
+2021,3,2021-Q3,Peru,30
+2021,3,2021-Q3,Suriname,0
+2021,3,2021-Q3,Uruguay,0
+2021,3,2021-Q3,Venezuela,10
+2021,3,2021-Q3,"S America, nec",0
+2021,3,2021-Q3,Central America nfd,0
+2021,3,2021-Q3,Belize,0
+2021,3,2021-Q3,Costa Rica,10
+2021,3,2021-Q3,El Salvador,0
+2021,3,2021-Q3,Guatemala,0
+2021,3,2021-Q3,Honduras,10
+2021,3,2021-Q3,Mexico,50
+2021,3,2021-Q3,Nicaragua,0
+2021,3,2021-Q3,Panama,0
+2021,3,2021-Q3,Caribbean nfd,0
+2021,3,2021-Q3,Anguilla,0
+2021,3,2021-Q3,Antigua/Barbuda,0
+2021,3,2021-Q3,Aruba,0
+2021,3,2021-Q3,Bahamas,0
+2021,3,2021-Q3,Barbados,0
+2021,3,2021-Q3,Cayman Islands,0
+2021,3,2021-Q3,Cuba,10
+2021,3,2021-Q3,Dominica,0
+2021,3,2021-Q3,Dominican Rep,0
+2021,3,2021-Q3,Grenada,0
+2021,3,2021-Q3,Guadeloupe,0
+2021,3,2021-Q3,Haiti,0
+2021,3,2021-Q3,Jamaica,0
+2021,3,2021-Q3,Martinique,0
+2021,3,2021-Q3,Montserrat,0
+2021,3,2021-Q3,Puerto Rico,0
+2021,3,2021-Q3,St Kitts/Nevis,0
+2021,3,2021-Q3,St Lucia,0
+2021,3,2021-Q3,St Vinc/Grenad,0
+2021,3,2021-Q3,Trinidad/Tobago,0
+2021,3,2021-Q3,Turks/Caicos Is,0
+2021,3,2021-Q3,"Virgin Is, Brit",0
+2021,3,2021-Q3,"Virgin Is, US",0
+2021,3,2021-Q3,St Barthelemy,0
+2021,3,2021-Q3,St Martin (Fr),0
+2021,3,2021-Q3,Bonaire/SE/Saba,0
+2021,3,2021-Q3,Curacao,0
+2021,3,2021-Q3,Sint Maarten Dp,0
+2021,3,2021-Q3,Sub-Saha Africa nfd,0
+2021,3,2021-Q3,Cent & W Africa nfd,0
+2021,3,2021-Q3,Benin,0
+2021,3,2021-Q3,Burkina Faso,0
+2021,3,2021-Q3,Cameroon,0
+2021,3,2021-Q3,Cabo Verde,0
+2021,3,2021-Q3,Cent Africa Rep,0
+2021,3,2021-Q3,Chad,0
+2021,3,2021-Q3,"Congo, Rep",0
+2021,3,2021-Q3,"Congo, Dem Rep",0
+2021,3,2021-Q3,Cote d'Ivoire,0
+2021,3,2021-Q3,Equator Guinea,0
+2021,3,2021-Q3,Gabon,0
+2021,3,2021-Q3,Gambia,0
+2021,3,2021-Q3,Ghana,30
+2021,3,2021-Q3,Guinea,10
+2021,3,2021-Q3,Guinea-Bissau,0
+2021,3,2021-Q3,Liberia,0
+2021,3,2021-Q3,Mali,0
+2021,3,2021-Q3,Mauritania,0
+2021,3,2021-Q3,Niger,0
+2021,3,2021-Q3,Nigeria,80
+2021,3,2021-Q3,Sao Tome/Princ,0
+2021,3,2021-Q3,Senegal,0
+2021,3,2021-Q3,Sierra Leone,10
+2021,3,2021-Q3,Togo,0
+2021,3,2021-Q3,S & E Africa nfd,0
+2021,3,2021-Q3,Angola,0
+2021,3,2021-Q3,Botswana,0
+2021,3,2021-Q3,Burundi,0
+2021,3,2021-Q3,Comoros,0
+2021,3,2021-Q3,Djibouti,0
+2021,3,2021-Q3,Eritrea,0
+2021,3,2021-Q3,Ethiopia,20
+2021,3,2021-Q3,Kenya,60
+2021,3,2021-Q3,Lesotho,0
+2021,3,2021-Q3,Madagascar,0
+2021,3,2021-Q3,Malawi,0
+2021,3,2021-Q3,Mauritius,10
+2021,3,2021-Q3,Mayotte,0
+2021,3,2021-Q3,Mozambique,0
+2021,3,2021-Q3,Namibia,0
+2021,3,2021-Q3,Reunion,0
+2021,3,2021-Q3,Rwanda,0
+2021,3,2021-Q3,St Helena,0
+2021,3,2021-Q3,Seychelles,0
+2021,3,2021-Q3,Somalia,30
+2021,3,2021-Q3,South Africa,740
+2021,3,2021-Q3,Eswatini,0
+2021,3,2021-Q3,Tanzania,0
+2021,3,2021-Q3,Uganda,10
+2021,3,2021-Q3,Zambia,20
+2021,3,2021-Q3,Zimbabwe,70
+2021,3,2021-Q3,"S & E Afr, nec",0
+2021,3,2021-Q3,Inadequately Described,0
+2021,4,2021-Q4,Oceania nfd,0
+2021,4,2021-Q4,Aust (incl E T) nfd,0
+2021,4,2021-Q4,Australia,125070
+2021,4,2021-Q4,Norfolk Island,0
+2021,4,2021-Q4,"Aust E T, nec",0
+2021,4,2021-Q4,New Zealand,12760
+2021,4,2021-Q4,Melanesia nfd,0
+2021,4,2021-Q4,New Caledonia,0
+2021,4,2021-Q4,PNG,330
+2021,4,2021-Q4,Solomon Islands,970
+2021,4,2021-Q4,Vanuatu,1250
+2021,4,2021-Q4,Micronesia nfd,0
+2021,4,2021-Q4,Guam,0
+2021,4,2021-Q4,Kiribati,20
+2021,4,2021-Q4,Marshall Is,0
+2021,4,2021-Q4,"Micronesia, F S",0
+2021,4,2021-Q4,Nauru,30
+2021,4,2021-Q4,N Mariana Is,0
+2021,4,2021-Q4,Palau,0
+2021,4,2021-Q4,Polynesia nfd,0
+2021,4,2021-Q4,Cook Islands,0
+2021,4,2021-Q4,Fiji,870
+2021,4,2021-Q4,French Poly,0
+2021,4,2021-Q4,Niue,0
+2021,4,2021-Q4,Samoa,1360
+2021,4,2021-Q4,Samoa American,0
+2021,4,2021-Q4,Tokelau,0
+2021,4,2021-Q4,Tonga,700
+2021,4,2021-Q4,Tuvalu,30
+2021,4,2021-Q4,Wallis/Futuna,0
+2021,4,2021-Q4,Pitcairn Is,0
+2021,4,2021-Q4,"Polynesia, nec",0
+2021,4,2021-Q4,Antarctica nfd,0
+2021,4,2021-Q4,Adelie Land,0
+2021,4,2021-Q4,Argentinian A T,0
+2021,4,2021-Q4,Australian A T,0
+2021,4,2021-Q4,British A T,0
+2021,4,2021-Q4,Chilean A T,0
+2021,4,2021-Q4,Queen Maud Land,0
+2021,4,2021-Q4,Ross Dependency,0
+2021,4,2021-Q4,NW Europe nfd,0
+2021,4,2021-Q4,"UK, CIs & IOM",14690
+2021,4,2021-Q4,Ireland,1820
+2021,4,2021-Q4,Western Europe nfd,0
+2021,4,2021-Q4,Austria,230
+2021,4,2021-Q4,Belgium,300
+2021,4,2021-Q4,France,2210
+2021,4,2021-Q4,Germany,2150
+2021,4,2021-Q4,Liechtenstein,0
+2021,4,2021-Q4,Luxembourg,10
+2021,4,2021-Q4,Monaco,0
+2021,4,2021-Q4,Netherlands,1120
+2021,4,2021-Q4,Switzerland,330
+2021,4,2021-Q4,Northern Europe nfd,0
+2021,4,2021-Q4,Denmark,390
+2021,4,2021-Q4,Faroe Islands,0
+2021,4,2021-Q4,Finland,170
+2021,4,2021-Q4,Greenland,0
+2021,4,2021-Q4,Iceland,10
+2021,4,2021-Q4,Norway,310
+2021,4,2021-Q4,Sweden,590
+2021,4,2021-Q4,Aland Islands,0
+2021,4,2021-Q4,S & E Europe nfd,0
+2021,4,2021-Q4,Southern Europe nfd,0
+2021,4,2021-Q4,Andorra,10
+2021,4,2021-Q4,Gibraltar,0
+2021,4,2021-Q4,Holy See,0
+2021,4,2021-Q4,Italy,1360
+2021,4,2021-Q4,Malta,40
+2021,4,2021-Q4,Portugal,210
+2021,4,2021-Q4,San Marino,0
+2021,4,2021-Q4,Spain,590
+2021,4,2021-Q4,SE Europe nfd,0
+2021,4,2021-Q4,Albania,40
+2021,4,2021-Q4,Bosnia/Herzegov,40
+2021,4,2021-Q4,Bulgaria,70
+2021,4,2021-Q4,Croatia,110
+2021,4,2021-Q4,Cyprus,30
+2021,4,2021-Q4,North Macedonia,190
+2021,4,2021-Q4,Greece,200
+2021,4,2021-Q4,Moldova,10
+2021,4,2021-Q4,Romania,200
+2021,4,2021-Q4,Slovenia,50
+2021,4,2021-Q4,Montenegro,20
+2021,4,2021-Q4,Serbia,100
+2021,4,2021-Q4,Kosovo,10
+2021,4,2021-Q4,Eastern Europe nfd,0
+2021,4,2021-Q4,Belarus,40
+2021,4,2021-Q4,Czechia,190
+2021,4,2021-Q4,Estonia,60
+2021,4,2021-Q4,Hungary,140
+2021,4,2021-Q4,Latvia,40
+2021,4,2021-Q4,Lithuania,80
+2021,4,2021-Q4,Poland,350
+2021,4,2021-Q4,Russia,480
+2021,4,2021-Q4,Slovakia,120
+2021,4,2021-Q4,Ukraine,480
+2021,4,2021-Q4,N Afr & Middl E nfd,0
+2021,4,2021-Q4,North Africa nfd,0
+2021,4,2021-Q4,Algeria,10
+2021,4,2021-Q4,Egypt,750
+2021,4,2021-Q4,Libya,0
+2021,4,2021-Q4,Morocco,40
+2021,4,2021-Q4,Sudan,90
+2021,4,2021-Q4,Tunisia,10
+2021,4,2021-Q4,Western Sahara,0
+2021,4,2021-Q4,Sp North Africa,0
+2021,4,2021-Q4,South Sudan,30
+2021,4,2021-Q4,Middle East nfd,0
+2021,4,2021-Q4,Bahrain,10
+2021,4,2021-Q4,Occ Palestinian T,0
+2021,4,2021-Q4,Iran,1780
+2021,4,2021-Q4,Iraq,2050
+2021,4,2021-Q4,Israel,430
+2021,4,2021-Q4,Jordan,220
+2021,4,2021-Q4,Kuwait,50
+2021,4,2021-Q4,Lebanon,720
+2021,4,2021-Q4,Oman,20
+2021,4,2021-Q4,Qatar,10
+2021,4,2021-Q4,Saudi Arabia,520
+2021,4,2021-Q4,Syria,280
+2021,4,2021-Q4,Türkiye,430
+2021,4,2021-Q4,Unit Arab Emir,50
+2021,4,2021-Q4,Yemen,40
+2021,4,2021-Q4,South-East Asia nfd,0
+2021,4,2021-Q4,Mainld SE Asia nfd,0
+2021,4,2021-Q4,Myanmar,390
+2021,4,2021-Q4,Cambodia,580
+2021,4,2021-Q4,Laos,40
+2021,4,2021-Q4,Thailand,1370
+2021,4,2021-Q4,Vietnam,3420
+2021,4,2021-Q4,M'time SE Asia nfd,0
+2021,4,2021-Q4,Brunei,50
+2021,4,2021-Q4,Indonesia,2970
+2021,4,2021-Q4,Malaysia,3250
+2021,4,2021-Q4,Philippines,5220
+2021,4,2021-Q4,Singapore,7690
+2021,4,2021-Q4,Timor-Leste,60
+2021,4,2021-Q4,North-East Asia nfd,0
+2021,4,2021-Q4,Chinese Asia nfd,0
+2021,4,2021-Q4,China,11430
+2021,4,2021-Q4,Hong Kong,1960
+2021,4,2021-Q4,Macau,20
+2021,4,2021-Q4,Mongolia,370
+2021,4,2021-Q4,Taiwan,420
+2021,4,2021-Q4,Japan & Koreas nfd,0
+2021,4,2021-Q4,Japan,1290
+2021,4,2021-Q4,"Korea, North",0
+2021,4,2021-Q4,"Korea, South",2530
+2021,4,2021-Q4,S & C Asia nfd,0
+2021,4,2021-Q4,Southern Asia nfd,0
+2021,4,2021-Q4,Bangladesh,1720
+2021,4,2021-Q4,Bhutan,420
+2021,4,2021-Q4,India,28200
+2021,4,2021-Q4,Maldives,10
+2021,4,2021-Q4,Nepal,6290
+2021,4,2021-Q4,Pakistan,4890
+2021,4,2021-Q4,Sri Lanka,3620
+2021,4,2021-Q4,Central Asia nfd,0
+2021,4,2021-Q4,Afghanistan,1760
+2021,4,2021-Q4,Armenia,10
+2021,4,2021-Q4,Azerbaijan,20
+2021,4,2021-Q4,Georgia,40
+2021,4,2021-Q4,Kazakhstan,40
+2021,4,2021-Q4,Kyrgyzstan,0
+2021,4,2021-Q4,Tajikistan,0
+2021,4,2021-Q4,Turkmenistan,0
+2021,4,2021-Q4,Uzbekistan,40
+2021,4,2021-Q4,Americas nfd,0
+2021,4,2021-Q4,N'thern America nfd,0
+2021,4,2021-Q4,Bermuda,0
+2021,4,2021-Q4,Canada,2510
+2021,4,2021-Q4,St Pierre/Mique,0
+2021,4,2021-Q4,USA,6610
+2021,4,2021-Q4,South America nfd,0
+2021,4,2021-Q4,Argentina,170
+2021,4,2021-Q4,Bolivia,0
+2021,4,2021-Q4,Brazil,740
+2021,4,2021-Q4,Chile,160
+2021,4,2021-Q4,Colombia,340
+2021,4,2021-Q4,Ecuador,10
+2021,4,2021-Q4,Falkland Is,0
+2021,4,2021-Q4,French Guiana,0
+2021,4,2021-Q4,Guyana,0
+2021,4,2021-Q4,Paraguay,0
+2021,4,2021-Q4,Peru,110
+2021,4,2021-Q4,Suriname,0
+2021,4,2021-Q4,Uruguay,20
+2021,4,2021-Q4,Venezuela,70
+2021,4,2021-Q4,"S America, nec",0
+2021,4,2021-Q4,Central America nfd,0
+2021,4,2021-Q4,Belize,0
+2021,4,2021-Q4,Costa Rica,10
+2021,4,2021-Q4,El Salvador,10
+2021,4,2021-Q4,Guatemala,20
+2021,4,2021-Q4,Honduras,10
+2021,4,2021-Q4,Mexico,150
+2021,4,2021-Q4,Nicaragua,0
+2021,4,2021-Q4,Panama,0
+2021,4,2021-Q4,Caribbean nfd,0
+2021,4,2021-Q4,Anguilla,0
+2021,4,2021-Q4,Antigua/Barbuda,0
+2021,4,2021-Q4,Aruba,0
+2021,4,2021-Q4,Bahamas,0
+2021,4,2021-Q4,Barbados,0
+2021,4,2021-Q4,Cayman Islands,0
+2021,4,2021-Q4,Cuba,10
+2021,4,2021-Q4,Dominica,0
+2021,4,2021-Q4,Dominican Rep,0
+2021,4,2021-Q4,Grenada,0
+2021,4,2021-Q4,Guadeloupe,0
+2021,4,2021-Q4,Haiti,0
+2021,4,2021-Q4,Jamaica,10
+2021,4,2021-Q4,Martinique,0
+2021,4,2021-Q4,Montserrat,0
+2021,4,2021-Q4,Puerto Rico,0
+2021,4,2021-Q4,St Kitts/Nevis,0
+2021,4,2021-Q4,St Lucia,0
+2021,4,2021-Q4,St Vinc/Grenad,0
+2021,4,2021-Q4,Trinidad/Tobago,20
+2021,4,2021-Q4,Turks/Caicos Is,0
+2021,4,2021-Q4,"Virgin Is, Brit",0
+2021,4,2021-Q4,"Virgin Is, US",0
+2021,4,2021-Q4,St Barthelemy,0
+2021,4,2021-Q4,St Martin (Fr),0
+2021,4,2021-Q4,Bonaire/SE/Saba,0
+2021,4,2021-Q4,Curacao,0
+2021,4,2021-Q4,Sint Maarten Dp,0
+2021,4,2021-Q4,Sub-Saha Africa nfd,0
+2021,4,2021-Q4,Cent & W Africa nfd,0
+2021,4,2021-Q4,Benin,0
+2021,4,2021-Q4,Burkina Faso,0
+2021,4,2021-Q4,Cameroon,10
+2021,4,2021-Q4,Cabo Verde,0
+2021,4,2021-Q4,Cent Africa Rep,10
+2021,4,2021-Q4,Chad,0
+2021,4,2021-Q4,"Congo, Rep",0
+2021,4,2021-Q4,"Congo, Dem Rep",20
+2021,4,2021-Q4,Cote d'Ivoire,0
+2021,4,2021-Q4,Equator Guinea,0
+2021,4,2021-Q4,Gabon,0
+2021,4,2021-Q4,Gambia,10
+2021,4,2021-Q4,Ghana,120
+2021,4,2021-Q4,Guinea,20
+2021,4,2021-Q4,Guinea-Bissau,0
+2021,4,2021-Q4,Liberia,20
+2021,4,2021-Q4,Mali,0
+2021,4,2021-Q4,Mauritania,0
+2021,4,2021-Q4,Niger,0
+2021,4,2021-Q4,Nigeria,570
+2021,4,2021-Q4,Sao Tome/Princ,0
+2021,4,2021-Q4,Senegal,0
+2021,4,2021-Q4,Sierra Leone,40
+2021,4,2021-Q4,Togo,0
+2021,4,2021-Q4,S & E Africa nfd,0
+2021,4,2021-Q4,Angola,0
+2021,4,2021-Q4,Botswana,0
+2021,4,2021-Q4,Burundi,10
+2021,4,2021-Q4,Comoros,0
+2021,4,2021-Q4,Djibouti,0
+2021,4,2021-Q4,Eritrea,40
+2021,4,2021-Q4,Ethiopia,180
+2021,4,2021-Q4,Kenya,490
+2021,4,2021-Q4,Lesotho,0
+2021,4,2021-Q4,Madagascar,0
+2021,4,2021-Q4,Malawi,10
+2021,4,2021-Q4,Mauritius,210
+2021,4,2021-Q4,Mayotte,0
+2021,4,2021-Q4,Mozambique,0
+2021,4,2021-Q4,Namibia,0
+2021,4,2021-Q4,Reunion,0
+2021,4,2021-Q4,Rwanda,20
+2021,4,2021-Q4,St Helena,0
+2021,4,2021-Q4,Seychelles,0
+2021,4,2021-Q4,Somalia,60
+2021,4,2021-Q4,South Africa,1300
+2021,4,2021-Q4,Eswatini,0
+2021,4,2021-Q4,Tanzania,30
+2021,4,2021-Q4,Uganda,30
+2021,4,2021-Q4,Zambia,40
+2021,4,2021-Q4,Zimbabwe,250
+2021,4,2021-Q4,"S & E Afr, nec",0
+2021,4,2021-Q4,Inadequately Described,30
+2022,1,2022-Q1,Oceania nfd,0
+2022,1,2022-Q1,Aust (incl E T) nfd,0
+2022,1,2022-Q1,Australia,395510
+2022,1,2022-Q1,Norfolk Island,0
+2022,1,2022-Q1,"Aust E T, nec",0
+2022,1,2022-Q1,New Zealand,48760
+2022,1,2022-Q1,Melanesia nfd,0
+2022,1,2022-Q1,New Caledonia,0
+2022,1,2022-Q1,PNG,1390
+2022,1,2022-Q1,Solomon Islands,270
+2022,1,2022-Q1,Vanuatu,670
+2022,1,2022-Q1,Micronesia nfd,0
+2022,1,2022-Q1,Guam,0
+2022,1,2022-Q1,Kiribati,210
+2022,1,2022-Q1,Marshall Is,0
+2022,1,2022-Q1,"Micronesia, F S",0
+2022,1,2022-Q1,Nauru,250
+2022,1,2022-Q1,N Mariana Is,0
+2022,1,2022-Q1,Palau,0
+2022,1,2022-Q1,Polynesia nfd,0
+2022,1,2022-Q1,Cook Islands,0
+2022,1,2022-Q1,Fiji,4440
+2022,1,2022-Q1,French Poly,0
+2022,1,2022-Q1,Niue,0
+2022,1,2022-Q1,Samoa,730
+2022,1,2022-Q1,Samoa American,0
+2022,1,2022-Q1,Tokelau,0
+2022,1,2022-Q1,Tonga,350
+2022,1,2022-Q1,Tuvalu,10
+2022,1,2022-Q1,Wallis/Futuna,0
+2022,1,2022-Q1,Pitcairn Is,0
+2022,1,2022-Q1,"Polynesia, nec",0
+2022,1,2022-Q1,Antarctica nfd,0
+2022,1,2022-Q1,Adelie Land,0
+2022,1,2022-Q1,Argentinian A T,0
+2022,1,2022-Q1,Australian A T,0
+2022,1,2022-Q1,British A T,0
+2022,1,2022-Q1,Chilean A T,0
+2022,1,2022-Q1,Queen Maud Land,0
+2022,1,2022-Q1,Ross Dependency,0
+2022,1,2022-Q1,NW Europe nfd,0
+2022,1,2022-Q1,"UK, CIs & IOM",58970
+2022,1,2022-Q1,Ireland,8330
+2022,1,2022-Q1,Western Europe nfd,0
+2022,1,2022-Q1,Austria,990
+2022,1,2022-Q1,Belgium,1290
+2022,1,2022-Q1,France,10020
+2022,1,2022-Q1,Germany,9790
+2022,1,2022-Q1,Liechtenstein,10
+2022,1,2022-Q1,Luxembourg,40
+2022,1,2022-Q1,Monaco,0
+2022,1,2022-Q1,Netherlands,4260
+2022,1,2022-Q1,Switzerland,1270
+2022,1,2022-Q1,Northern Europe nfd,0
+2022,1,2022-Q1,Denmark,1310
+2022,1,2022-Q1,Faroe Islands,0
+2022,1,2022-Q1,Finland,700
+2022,1,2022-Q1,Greenland,0
+2022,1,2022-Q1,Iceland,40
+2022,1,2022-Q1,Norway,1060
+2022,1,2022-Q1,Sweden,2160
+2022,1,2022-Q1,Aland Islands,0
+2022,1,2022-Q1,S & E Europe nfd,0
+2022,1,2022-Q1,Southern Europe nfd,0
+2022,1,2022-Q1,Andorra,0
+2022,1,2022-Q1,Gibraltar,0
+2022,1,2022-Q1,Holy See,0
+2022,1,2022-Q1,Italy,5550
+2022,1,2022-Q1,Malta,110
+2022,1,2022-Q1,Portugal,860
+2022,1,2022-Q1,San Marino,0
+2022,1,2022-Q1,Spain,2910
+2022,1,2022-Q1,SE Europe nfd,0
+2022,1,2022-Q1,Albania,100
+2022,1,2022-Q1,Bosnia/Herzegov,70
+2022,1,2022-Q1,Bulgaria,160
+2022,1,2022-Q1,Croatia,290
+2022,1,2022-Q1,Cyprus,90
+2022,1,2022-Q1,North Macedonia,210
+2022,1,2022-Q1,Greece,610
+2022,1,2022-Q1,Moldova,20
+2022,1,2022-Q1,Romania,430
+2022,1,2022-Q1,Slovenia,120
+2022,1,2022-Q1,Montenegro,30
+2022,1,2022-Q1,Serbia,210
+2022,1,2022-Q1,Kosovo,40
+2022,1,2022-Q1,Eastern Europe nfd,0
+2022,1,2022-Q1,Belarus,70
+2022,1,2022-Q1,Czechia,660
+2022,1,2022-Q1,Estonia,310
+2022,1,2022-Q1,Hungary,510
+2022,1,2022-Q1,Latvia,130
+2022,1,2022-Q1,Lithuania,310
+2022,1,2022-Q1,Poland,1350
+2022,1,2022-Q1,Russia,1330
+2022,1,2022-Q1,Slovakia,380
+2022,1,2022-Q1,Ukraine,2260
+2022,1,2022-Q1,N Afr & Middl E nfd,0
+2022,1,2022-Q1,North Africa nfd,0
+2022,1,2022-Q1,Algeria,40
+2022,1,2022-Q1,Egypt,1600
+2022,1,2022-Q1,Libya,30
+2022,1,2022-Q1,Morocco,90
+2022,1,2022-Q1,Sudan,160
+2022,1,2022-Q1,Tunisia,30
+2022,1,2022-Q1,Western Sahara,0
+2022,1,2022-Q1,Sp North Africa,0
+2022,1,2022-Q1,South Sudan,60
+2022,1,2022-Q1,Middle East nfd,0
+2022,1,2022-Q1,Bahrain,20
+2022,1,2022-Q1,Occ Palestinian T,0
+2022,1,2022-Q1,Iran,4400
+2022,1,2022-Q1,Iraq,1570
+2022,1,2022-Q1,Israel,870
+2022,1,2022-Q1,Jordan,530
+2022,1,2022-Q1,Kuwait,250
+2022,1,2022-Q1,Lebanon,1350
+2022,1,2022-Q1,Oman,220
+2022,1,2022-Q1,Qatar,40
+2022,1,2022-Q1,Saudi Arabia,2520
+2022,1,2022-Q1,Syria,560
+2022,1,2022-Q1,Türkiye,1090
+2022,1,2022-Q1,Unit Arab Emir,260
+2022,1,2022-Q1,Yemen,50
+2022,1,2022-Q1,South-East Asia nfd,0
+2022,1,2022-Q1,Mainld SE Asia nfd,0
+2022,1,2022-Q1,Myanmar,950
+2022,1,2022-Q1,Cambodia,1730
+2022,1,2022-Q1,Laos,220
+2022,1,2022-Q1,Thailand,6400
+2022,1,2022-Q1,Vietnam,11560
+2022,1,2022-Q1,M'time SE Asia nfd,0
+2022,1,2022-Q1,Brunei,210
+2022,1,2022-Q1,Indonesia,10190
+2022,1,2022-Q1,Malaysia,13150
+2022,1,2022-Q1,Philippines,11730
+2022,1,2022-Q1,Singapore,19590
+2022,1,2022-Q1,Timor-Leste,510
+2022,1,2022-Q1,North-East Asia nfd,0
+2022,1,2022-Q1,Chinese Asia nfd,0
+2022,1,2022-Q1,China,33100
+2022,1,2022-Q1,Hong Kong,6120
+2022,1,2022-Q1,Macau,180
+2022,1,2022-Q1,Mongolia,630
+2022,1,2022-Q1,Taiwan,3280
+2022,1,2022-Q1,Japan & Koreas nfd,0
+2022,1,2022-Q1,Japan,6490
+2022,1,2022-Q1,"Korea, North",0
+2022,1,2022-Q1,"Korea, South",9230
+2022,1,2022-Q1,S & C Asia nfd,0
+2022,1,2022-Q1,Southern Asia nfd,0
+2022,1,2022-Q1,Bangladesh,5690
+2022,1,2022-Q1,Bhutan,760
+2022,1,2022-Q1,India,81610
+2022,1,2022-Q1,Maldives,100
+2022,1,2022-Q1,Nepal,17590
+2022,1,2022-Q1,Pakistan,11380
+2022,1,2022-Q1,Sri Lanka,9290
+2022,1,2022-Q1,Central Asia nfd,0
+2022,1,2022-Q1,Afghanistan,1760
+2022,1,2022-Q1,Armenia,40
+2022,1,2022-Q1,Azerbaijan,40
+2022,1,2022-Q1,Georgia,40
+2022,1,2022-Q1,Kazakhstan,220
+2022,1,2022-Q1,Kyrgyzstan,30
+2022,1,2022-Q1,Tajikistan,10
+2022,1,2022-Q1,Turkmenistan,0
+2022,1,2022-Q1,Uzbekistan,90
+2022,1,2022-Q1,Americas nfd,0
+2022,1,2022-Q1,N'thern America nfd,0
+2022,1,2022-Q1,Bermuda,0
+2022,1,2022-Q1,Canada,10840
+2022,1,2022-Q1,St Pierre/Mique,0
+2022,1,2022-Q1,USA,25840
+2022,1,2022-Q1,South America nfd,0
+2022,1,2022-Q1,Argentina,910
+2022,1,2022-Q1,Bolivia,30
+2022,1,2022-Q1,Brazil,4480
+2022,1,2022-Q1,Chile,1060
+2022,1,2022-Q1,Colombia,2130
+2022,1,2022-Q1,Ecuador,80
+2022,1,2022-Q1,Falkland Is,0
+2022,1,2022-Q1,French Guiana,0
+2022,1,2022-Q1,Guyana,0
+2022,1,2022-Q1,Paraguay,30
+2022,1,2022-Q1,Peru,420
+2022,1,2022-Q1,Suriname,0
+2022,1,2022-Q1,Uruguay,100
+2022,1,2022-Q1,Venezuela,120
+2022,1,2022-Q1,"S America, nec",0
+2022,1,2022-Q1,Central America nfd,0
+2022,1,2022-Q1,Belize,0
+2022,1,2022-Q1,Costa Rica,40
+2022,1,2022-Q1,El Salvador,30
+2022,1,2022-Q1,Guatemala,50
+2022,1,2022-Q1,Honduras,10
+2022,1,2022-Q1,Mexico,790
+2022,1,2022-Q1,Nicaragua,0
+2022,1,2022-Q1,Panama,30
+2022,1,2022-Q1,Caribbean nfd,0
+2022,1,2022-Q1,Anguilla,0
+2022,1,2022-Q1,Antigua/Barbuda,0
+2022,1,2022-Q1,Aruba,0
+2022,1,2022-Q1,Bahamas,0
+2022,1,2022-Q1,Barbados,10
+2022,1,2022-Q1,Cayman Islands,0
+2022,1,2022-Q1,Cuba,20
+2022,1,2022-Q1,Dominica,0
+2022,1,2022-Q1,Dominican Rep,20
+2022,1,2022-Q1,Grenada,0
+2022,1,2022-Q1,Guadeloupe,0
+2022,1,2022-Q1,Haiti,0
+2022,1,2022-Q1,Jamaica,30
+2022,1,2022-Q1,Martinique,0
+2022,1,2022-Q1,Montserrat,0
+2022,1,2022-Q1,Puerto Rico,0
+2022,1,2022-Q1,St Kitts/Nevis,10
+2022,1,2022-Q1,St Lucia,0
+2022,1,2022-Q1,St Vinc/Grenad,0
+2022,1,2022-Q1,Trinidad/Tobago,30
+2022,1,2022-Q1,Turks/Caicos Is,0
+2022,1,2022-Q1,"Virgin Is, Brit",0
+2022,1,2022-Q1,"Virgin Is, US",0
+2022,1,2022-Q1,St Barthelemy,0
+2022,1,2022-Q1,St Martin (Fr),0
+2022,1,2022-Q1,Bonaire/SE/Saba,0
+2022,1,2022-Q1,Curacao,0
+2022,1,2022-Q1,Sint Maarten Dp,0
+2022,1,2022-Q1,Sub-Saha Africa nfd,0
+2022,1,2022-Q1,Cent & W Africa nfd,0
+2022,1,2022-Q1,Benin,0
+2022,1,2022-Q1,Burkina Faso,0
+2022,1,2022-Q1,Cameroon,30
+2022,1,2022-Q1,Cabo Verde,0
+2022,1,2022-Q1,Cent Africa Rep,0
+2022,1,2022-Q1,Chad,0
+2022,1,2022-Q1,"Congo, Rep",20
+2022,1,2022-Q1,"Congo, Dem Rep",110
+2022,1,2022-Q1,Cote d'Ivoire,10
+2022,1,2022-Q1,Equator Guinea,0
+2022,1,2022-Q1,Gabon,0
+2022,1,2022-Q1,Gambia,0
+2022,1,2022-Q1,Ghana,310
+2022,1,2022-Q1,Guinea,20
+2022,1,2022-Q1,Guinea-Bissau,0
+2022,1,2022-Q1,Liberia,40
+2022,1,2022-Q1,Mali,0
+2022,1,2022-Q1,Mauritania,0
+2022,1,2022-Q1,Niger,0
+2022,1,2022-Q1,Nigeria,1220
+2022,1,2022-Q1,Sao Tome/Princ,0
+2022,1,2022-Q1,Senegal,20
+2022,1,2022-Q1,Sierra Leone,50
+2022,1,2022-Q1,Togo,0
+2022,1,2022-Q1,S & E Africa nfd,0
+2022,1,2022-Q1,Angola,0
+2022,1,2022-Q1,Botswana,100
+2022,1,2022-Q1,Burundi,40
+2022,1,2022-Q1,Comoros,0
+2022,1,2022-Q1,Djibouti,0
+2022,1,2022-Q1,Eritrea,70
+2022,1,2022-Q1,Ethiopia,330
+2022,1,2022-Q1,Kenya,1280
+2022,1,2022-Q1,Lesotho,10
+2022,1,2022-Q1,Madagascar,10
+2022,1,2022-Q1,Malawi,40
+2022,1,2022-Q1,Mauritius,730
+2022,1,2022-Q1,Mayotte,0
+2022,1,2022-Q1,Mozambique,30
+2022,1,2022-Q1,Namibia,40
+2022,1,2022-Q1,Reunion,0
+2022,1,2022-Q1,Rwanda,20
+2022,1,2022-Q1,St Helena,0
+2022,1,2022-Q1,Seychelles,20
+2022,1,2022-Q1,Somalia,80
+2022,1,2022-Q1,South Africa,6400
+2022,1,2022-Q1,Eswatini,0
+2022,1,2022-Q1,Tanzania,90
+2022,1,2022-Q1,Uganda,130
+2022,1,2022-Q1,Zambia,160
+2022,1,2022-Q1,Zimbabwe,830
+2022,1,2022-Q1,"S & E Afr, nec",0
+2022,1,2022-Q1,Inadequately Described,150
+2022,2,2022-Q2,Oceania nfd,0
+2022,2,2022-Q2,Aust (incl E T) nfd,0
+2022,2,2022-Q2,Australia,910430
+2022,2,2022-Q2,Norfolk Island,0
+2022,2,2022-Q2,"Aust E T, nec",0
+2022,2,2022-Q2,New Zealand,222090
+2022,2,2022-Q2,Melanesia nfd,0
+2022,2,2022-Q2,New Caledonia,0
+2022,2,2022-Q2,PNG,3330
+2022,2,2022-Q2,Solomon Islands,1430
+2022,2,2022-Q2,Vanuatu,1000
+2022,2,2022-Q2,Micronesia nfd,0
+2022,2,2022-Q2,Guam,0
+2022,2,2022-Q2,Kiribati,210
+2022,2,2022-Q2,Marshall Is,0
+2022,2,2022-Q2,"Micronesia, F S",10
+2022,2,2022-Q2,Nauru,480
+2022,2,2022-Q2,N Mariana Is,0
+2022,2,2022-Q2,Palau,0
+2022,2,2022-Q2,Polynesia nfd,0
+2022,2,2022-Q2,Cook Islands,0
+2022,2,2022-Q2,Fiji,7830
+2022,2,2022-Q2,French Poly,0
+2022,2,2022-Q2,Niue,0
+2022,2,2022-Q2,Samoa,530
+2022,2,2022-Q2,Samoa American,0
+2022,2,2022-Q2,Tokelau,0
+2022,2,2022-Q2,Tonga,1050
+2022,2,2022-Q2,Tuvalu,70
+2022,2,2022-Q2,Wallis/Futuna,0
+2022,2,2022-Q2,Pitcairn Is,0
+2022,2,2022-Q2,"Polynesia, nec",0
+2022,2,2022-Q2,Antarctica nfd,0
+2022,2,2022-Q2,Adelie Land,0
+2022,2,2022-Q2,Argentinian A T,0
+2022,2,2022-Q2,Australian A T,0
+2022,2,2022-Q2,British A T,0
+2022,2,2022-Q2,Chilean A T,0
+2022,2,2022-Q2,Queen Maud Land,0
+2022,2,2022-Q2,Ross Dependency,0
+2022,2,2022-Q2,NW Europe nfd,0
+2022,2,2022-Q2,"UK, CIs & IOM",89210
+2022,2,2022-Q2,Ireland,14150
+2022,2,2022-Q2,Western Europe nfd,0
+2022,2,2022-Q2,Austria,1640
+2022,2,2022-Q2,Belgium,2110
+2022,2,2022-Q2,France,21160
+2022,2,2022-Q2,Germany,16160
+2022,2,2022-Q2,Liechtenstein,20
+2022,2,2022-Q2,Luxembourg,100
+2022,2,2022-Q2,Monaco,10
+2022,2,2022-Q2,Netherlands,7670
+2022,2,2022-Q2,Switzerland,2370
+2022,2,2022-Q2,Northern Europe nfd,0
+2022,2,2022-Q2,Denmark,2540
+2022,2,2022-Q2,Faroe Islands,0
+2022,2,2022-Q2,Finland,1130
+2022,2,2022-Q2,Greenland,0
+2022,2,2022-Q2,Iceland,120
+2022,2,2022-Q2,Norway,1710
+2022,2,2022-Q2,Sweden,2890
+2022,2,2022-Q2,Aland Islands,0
+2022,2,2022-Q2,S & E Europe nfd,0
+2022,2,2022-Q2,Southern Europe nfd,0
+2022,2,2022-Q2,Andorra,0
+2022,2,2022-Q2,Gibraltar,0
+2022,2,2022-Q2,Holy See,0
+2022,2,2022-Q2,Italy,9640
+2022,2,2022-Q2,Malta,160
+2022,2,2022-Q2,Portugal,1570
+2022,2,2022-Q2,San Marino,0
+2022,2,2022-Q2,Spain,4440
+2022,2,2022-Q2,SE Europe nfd,0
+2022,2,2022-Q2,Albania,90
+2022,2,2022-Q2,Bosnia/Herzegov,110
+2022,2,2022-Q2,Bulgaria,220
+2022,2,2022-Q2,Croatia,280
+2022,2,2022-Q2,Cyprus,170
+2022,2,2022-Q2,North Macedonia,290
+2022,2,2022-Q2,Greece,1050
+2022,2,2022-Q2,Moldova,30
+2022,2,2022-Q2,Romania,660
+2022,2,2022-Q2,Slovenia,200
+2022,2,2022-Q2,Montenegro,50
+2022,2,2022-Q2,Serbia,280
+2022,2,2022-Q2,Kosovo,20
+2022,2,2022-Q2,Eastern Europe nfd,0
+2022,2,2022-Q2,Belarus,70
+2022,2,2022-Q2,Czechia,860
+2022,2,2022-Q2,Estonia,440
+2022,2,2022-Q2,Hungary,750
+2022,2,2022-Q2,Latvia,170
+2022,2,2022-Q2,Lithuania,420
+2022,2,2022-Q2,Poland,2050
+2022,2,2022-Q2,Russia,1160
+2022,2,2022-Q2,Slovakia,480
+2022,2,2022-Q2,Ukraine,3150
+2022,2,2022-Q2,N Afr & Middl E nfd,0
+2022,2,2022-Q2,North Africa nfd,0
+2022,2,2022-Q2,Algeria,50
+2022,2,2022-Q2,Egypt,1240
+2022,2,2022-Q2,Libya,20
+2022,2,2022-Q2,Morocco,120
+2022,2,2022-Q2,Sudan,150
+2022,2,2022-Q2,Tunisia,40
+2022,2,2022-Q2,Western Sahara,0
+2022,2,2022-Q2,Sp North Africa,0
+2022,2,2022-Q2,South Sudan,60
+2022,2,2022-Q2,Middle East nfd,0
+2022,2,2022-Q2,Bahrain,30
+2022,2,2022-Q2,Occ Palestinian T,0
+2022,2,2022-Q2,Iran,4380
+2022,2,2022-Q2,Iraq,1780
+2022,2,2022-Q2,Israel,1920
+2022,2,2022-Q2,Jordan,420
+2022,2,2022-Q2,Kuwait,240
+2022,2,2022-Q2,Lebanon,1520
+2022,2,2022-Q2,Oman,80
+2022,2,2022-Q2,Qatar,70
+2022,2,2022-Q2,Saudi Arabia,1270
+2022,2,2022-Q2,Syria,850
+2022,2,2022-Q2,Türkiye,1220
+2022,2,2022-Q2,Unit Arab Emir,260
+2022,2,2022-Q2,Yemen,60
+2022,2,2022-Q2,South-East Asia nfd,0
+2022,2,2022-Q2,Mainld SE Asia nfd,0
+2022,2,2022-Q2,Myanmar,1550
+2022,2,2022-Q2,Cambodia,2830
+2022,2,2022-Q2,Laos,380
+2022,2,2022-Q2,Thailand,15470
+2022,2,2022-Q2,Vietnam,23150
+2022,2,2022-Q2,M'time SE Asia nfd,0
+2022,2,2022-Q2,Brunei,490
+2022,2,2022-Q2,Indonesia,26450
+2022,2,2022-Q2,Malaysia,25620
+2022,2,2022-Q2,Philippines,22640
+2022,2,2022-Q2,Singapore,71440
+2022,2,2022-Q2,Timor-Leste,1350
+2022,2,2022-Q2,North-East Asia nfd,0
+2022,2,2022-Q2,Chinese Asia nfd,0
+2022,2,2022-Q2,China,32010
+2022,2,2022-Q2,Hong Kong,7510
+2022,2,2022-Q2,Macau,90
+2022,2,2022-Q2,Mongolia,830
+2022,2,2022-Q2,Taiwan,5610
+2022,2,2022-Q2,Japan & Koreas nfd,0
+2022,2,2022-Q2,Japan,15770
+2022,2,2022-Q2,"Korea, North",0
+2022,2,2022-Q2,"Korea, South",18710
+2022,2,2022-Q2,S & C Asia nfd,0
+2022,2,2022-Q2,Southern Asia nfd,0
+2022,2,2022-Q2,Bangladesh,5410
+2022,2,2022-Q2,Bhutan,1050
+2022,2,2022-Q2,India,148530
+2022,2,2022-Q2,Maldives,170
+2022,2,2022-Q2,Nepal,24600
+2022,2,2022-Q2,Pakistan,11760
+2022,2,2022-Q2,Sri Lanka,12420
+2022,2,2022-Q2,Central Asia nfd,0
+2022,2,2022-Q2,Afghanistan,1960
+2022,2,2022-Q2,Armenia,50
+2022,2,2022-Q2,Azerbaijan,60
+2022,2,2022-Q2,Georgia,50
+2022,2,2022-Q2,Kazakhstan,200
+2022,2,2022-Q2,Kyrgyzstan,30
+2022,2,2022-Q2,Tajikistan,10
+2022,2,2022-Q2,Turkmenistan,0
+2022,2,2022-Q2,Uzbekistan,140
+2022,2,2022-Q2,Americas nfd,0
+2022,2,2022-Q2,N'thern America nfd,0
+2022,2,2022-Q2,Bermuda,0
+2022,2,2022-Q2,Canada,17340
+2022,2,2022-Q2,St Pierre/Mique,0
+2022,2,2022-Q2,USA,60590
+2022,2,2022-Q2,South America nfd,0
+2022,2,2022-Q2,Argentina,2960
+2022,2,2022-Q2,Bolivia,30
+2022,2,2022-Q2,Brazil,10820
+2022,2,2022-Q2,Chile,3050
+2022,2,2022-Q2,Colombia,4840
+2022,2,2022-Q2,Ecuador,190
+2022,2,2022-Q2,Falkland Is,0
+2022,2,2022-Q2,French Guiana,0
+2022,2,2022-Q2,Guyana,0
+2022,2,2022-Q2,Paraguay,50
+2022,2,2022-Q2,Peru,730
+2022,2,2022-Q2,Suriname,0
+2022,2,2022-Q2,Uruguay,260
+2022,2,2022-Q2,Venezuela,250
+2022,2,2022-Q2,"S America, nec",0
+2022,2,2022-Q2,Central America nfd,0
+2022,2,2022-Q2,Belize,0
+2022,2,2022-Q2,Costa Rica,70
+2022,2,2022-Q2,El Salvador,50
+2022,2,2022-Q2,Guatemala,50
+2022,2,2022-Q2,Honduras,10
+2022,2,2022-Q2,Mexico,1250
+2022,2,2022-Q2,Nicaragua,0
+2022,2,2022-Q2,Panama,40
+2022,2,2022-Q2,Caribbean nfd,0
+2022,2,2022-Q2,Anguilla,0
+2022,2,2022-Q2,Antigua/Barbuda,0
+2022,2,2022-Q2,Aruba,0
+2022,2,2022-Q2,Bahamas,0
+2022,2,2022-Q2,Barbados,0
+2022,2,2022-Q2,Cayman Islands,0
+2022,2,2022-Q2,Cuba,30
+2022,2,2022-Q2,Dominica,10
+2022,2,2022-Q2,Dominican Rep,20
+2022,2,2022-Q2,Grenada,0
+2022,2,2022-Q2,Guadeloupe,0
+2022,2,2022-Q2,Haiti,0
+2022,2,2022-Q2,Jamaica,40
+2022,2,2022-Q2,Martinique,0
+2022,2,2022-Q2,Montserrat,0
+2022,2,2022-Q2,Puerto Rico,0
+2022,2,2022-Q2,St Kitts/Nevis,10
+2022,2,2022-Q2,St Lucia,10
+2022,2,2022-Q2,St Vinc/Grenad,0
+2022,2,2022-Q2,Trinidad/Tobago,40
+2022,2,2022-Q2,Turks/Caicos Is,0
+2022,2,2022-Q2,"Virgin Is, Brit",0
+2022,2,2022-Q2,"Virgin Is, US",0
+2022,2,2022-Q2,St Barthelemy,0
+2022,2,2022-Q2,St Martin (Fr),0
+2022,2,2022-Q2,Bonaire/SE/Saba,0
+2022,2,2022-Q2,Curacao,0
+2022,2,2022-Q2,Sint Maarten Dp,0
+2022,2,2022-Q2,Sub-Saha Africa nfd,0
+2022,2,2022-Q2,Cent & W Africa nfd,0
+2022,2,2022-Q2,Benin,0
+2022,2,2022-Q2,Burkina Faso,0
+2022,2,2022-Q2,Cameroon,30
+2022,2,2022-Q2,Cabo Verde,0
+2022,2,2022-Q2,Cent Africa Rep,0
+2022,2,2022-Q2,Chad,0
+2022,2,2022-Q2,"Congo, Rep",10
+2022,2,2022-Q2,"Congo, Dem Rep",270
+2022,2,2022-Q2,Cote d'Ivoire,0
+2022,2,2022-Q2,Equator Guinea,0
+2022,2,2022-Q2,Gabon,0
+2022,2,2022-Q2,Gambia,0
+2022,2,2022-Q2,Ghana,310
+2022,2,2022-Q2,Guinea,20
+2022,2,2022-Q2,Guinea-Bissau,0
+2022,2,2022-Q2,Liberia,20
+2022,2,2022-Q2,Mali,0
+2022,2,2022-Q2,Mauritania,0
+2022,2,2022-Q2,Niger,0
+2022,2,2022-Q2,Nigeria,1020
+2022,2,2022-Q2,Sao Tome/Princ,0
+2022,2,2022-Q2,Senegal,0
+2022,2,2022-Q2,Sierra Leone,40
+2022,2,2022-Q2,Togo,0
+2022,2,2022-Q2,S & E Africa nfd,0
+2022,2,2022-Q2,Angola,20
+2022,2,2022-Q2,Botswana,120
+2022,2,2022-Q2,Burundi,40
+2022,2,2022-Q2,Comoros,0
+2022,2,2022-Q2,Djibouti,0
+2022,2,2022-Q2,Eritrea,120
+2022,2,2022-Q2,Ethiopia,300
+2022,2,2022-Q2,Kenya,1430
+2022,2,2022-Q2,Lesotho,0
+2022,2,2022-Q2,Madagascar,0
+2022,2,2022-Q2,Malawi,70
+2022,2,2022-Q2,Mauritius,1240
+2022,2,2022-Q2,Mayotte,0
+2022,2,2022-Q2,Mozambique,30
+2022,2,2022-Q2,Namibia,40
+2022,2,2022-Q2,Reunion,0
+2022,2,2022-Q2,Rwanda,40
+2022,2,2022-Q2,St Helena,0
+2022,2,2022-Q2,Seychelles,50
+2022,2,2022-Q2,Somalia,80
+2022,2,2022-Q2,South Africa,10940
+2022,2,2022-Q2,Eswatini,10
+2022,2,2022-Q2,Tanzania,100
+2022,2,2022-Q2,Uganda,110
+2022,2,2022-Q2,Zambia,200
+2022,2,2022-Q2,Zimbabwe,1130
+2022,2,2022-Q2,"S & E Afr, nec",0
+2022,2,2022-Q2,Inadequately Described,100
+2022,3,2022-Q3,Oceania nfd,0
+2022,3,2022-Q3,Aust (incl E T) nfd,0
+2022,3,2022-Q3,Australia,1707480
+2022,3,2022-Q3,Norfolk Island,0
+2022,3,2022-Q3,"Aust E T, nec",0
+2022,3,2022-Q3,New Zealand,332660
+2022,3,2022-Q3,Melanesia nfd,0
+2022,3,2022-Q3,New Caledonia,0
+2022,3,2022-Q3,PNG,5670
+2022,3,2022-Q3,Solomon Islands,1500
+2022,3,2022-Q3,Vanuatu,2320
+2022,3,2022-Q3,Micronesia nfd,0
+2022,3,2022-Q3,Guam,0
+2022,3,2022-Q3,Kiribati,410
+2022,3,2022-Q3,Marshall Is,10
+2022,3,2022-Q3,"Micronesia, F S",20
+2022,3,2022-Q3,Nauru,1000
+2022,3,2022-Q3,N Mariana Is,0
+2022,3,2022-Q3,Palau,30
+2022,3,2022-Q3,Polynesia nfd,0
+2022,3,2022-Q3,Cook Islands,0
+2022,3,2022-Q3,Fiji,9920
+2022,3,2022-Q3,French Poly,0
+2022,3,2022-Q3,Niue,0
+2022,3,2022-Q3,Samoa,970
+2022,3,2022-Q3,Samoa American,0
+2022,3,2022-Q3,Tokelau,0
+2022,3,2022-Q3,Tonga,1590
+2022,3,2022-Q3,Tuvalu,110
+2022,3,2022-Q3,Wallis/Futuna,0
+2022,3,2022-Q3,Pitcairn Is,0
+2022,3,2022-Q3,"Polynesia, nec",0
+2022,3,2022-Q3,Antarctica nfd,0
+2022,3,2022-Q3,Adelie Land,0
+2022,3,2022-Q3,Argentinian A T,0
+2022,3,2022-Q3,Australian A T,0
+2022,3,2022-Q3,British A T,0
+2022,3,2022-Q3,Chilean A T,0
+2022,3,2022-Q3,Queen Maud Land,0
+2022,3,2022-Q3,Ross Dependency,0
+2022,3,2022-Q3,NW Europe nfd,0
+2022,3,2022-Q3,"UK, CIs & IOM",127060
+2022,3,2022-Q3,Ireland,22870
+2022,3,2022-Q3,Western Europe nfd,0
+2022,3,2022-Q3,Austria,2920
+2022,3,2022-Q3,Belgium,3660
+2022,3,2022-Q3,France,31650
+2022,3,2022-Q3,Germany,30800
+2022,3,2022-Q3,Liechtenstein,20
+2022,3,2022-Q3,Luxembourg,190
+2022,3,2022-Q3,Monaco,10
+2022,3,2022-Q3,Netherlands,13790
+2022,3,2022-Q3,Switzerland,4570
+2022,3,2022-Q3,Northern Europe nfd,0
+2022,3,2022-Q3,Denmark,4310
+2022,3,2022-Q3,Faroe Islands,0
+2022,3,2022-Q3,Finland,1720
+2022,3,2022-Q3,Greenland,0
+2022,3,2022-Q3,Iceland,120
+2022,3,2022-Q3,Norway,3510
+2022,3,2022-Q3,Sweden,4600
+2022,3,2022-Q3,Aland Islands,0
+2022,3,2022-Q3,S & E Europe nfd,0
+2022,3,2022-Q3,Southern Europe nfd,0
+2022,3,2022-Q3,Andorra,10
+2022,3,2022-Q3,Gibraltar,0
+2022,3,2022-Q3,Holy See,0
+2022,3,2022-Q3,Italy,17780
+2022,3,2022-Q3,Malta,370
+2022,3,2022-Q3,Portugal,2360
+2022,3,2022-Q3,San Marino,0
+2022,3,2022-Q3,Spain,8870
+2022,3,2022-Q3,SE Europe nfd,0
+2022,3,2022-Q3,Albania,220
+2022,3,2022-Q3,Bosnia/Herzegov,270
+2022,3,2022-Q3,Bulgaria,360
+2022,3,2022-Q3,Croatia,550
+2022,3,2022-Q3,Cyprus,270
+2022,3,2022-Q3,North Macedonia,690
+2022,3,2022-Q3,Greece,1680
+2022,3,2022-Q3,Moldova,50
+2022,3,2022-Q3,Romania,810
+2022,3,2022-Q3,Slovenia,360
+2022,3,2022-Q3,Montenegro,60
+2022,3,2022-Q3,Serbia,620
+2022,3,2022-Q3,Kosovo,70
+2022,3,2022-Q3,Eastern Europe nfd,0
+2022,3,2022-Q3,Belarus,140
+2022,3,2022-Q3,Czechia,1640
+2022,3,2022-Q3,Estonia,1140
+2022,3,2022-Q3,Hungary,1150
+2022,3,2022-Q3,Latvia,280
+2022,3,2022-Q3,Lithuania,750
+2022,3,2022-Q3,Poland,3140
+2022,3,2022-Q3,Russia,2340
+2022,3,2022-Q3,Slovakia,970
+2022,3,2022-Q3,Ukraine,2110
+2022,3,2022-Q3,N Afr & Middl E nfd,0
+2022,3,2022-Q3,North Africa nfd,0
+2022,3,2022-Q3,Algeria,90
+2022,3,2022-Q3,Egypt,1880
+2022,3,2022-Q3,Libya,20
+2022,3,2022-Q3,Morocco,220
+2022,3,2022-Q3,Sudan,240
+2022,3,2022-Q3,Tunisia,90
+2022,3,2022-Q3,Western Sahara,0
+2022,3,2022-Q3,Sp North Africa,0
+2022,3,2022-Q3,South Sudan,50
+2022,3,2022-Q3,Middle East nfd,0
+2022,3,2022-Q3,Bahrain,70
+2022,3,2022-Q3,Occ Palestinian T,0
+2022,3,2022-Q3,Iran,4880
+2022,3,2022-Q3,Iraq,1320
+2022,3,2022-Q3,Israel,2590
+2022,3,2022-Q3,Jordan,790
+2022,3,2022-Q3,Kuwait,490
+2022,3,2022-Q3,Lebanon,2000
+2022,3,2022-Q3,Oman,200
+2022,3,2022-Q3,Qatar,160
+2022,3,2022-Q3,Saudi Arabia,2240
+2022,3,2022-Q3,Syria,870
+2022,3,2022-Q3,Türkiye,3100
+2022,3,2022-Q3,Unit Arab Emir,1260
+2022,3,2022-Q3,Yemen,80
+2022,3,2022-Q3,South-East Asia nfd,0
+2022,3,2022-Q3,Mainld SE Asia nfd,0
+2022,3,2022-Q3,Myanmar,1940
+2022,3,2022-Q3,Cambodia,3680
+2022,3,2022-Q3,Laos,510
+2022,3,2022-Q3,Thailand,19600
+2022,3,2022-Q3,Vietnam,36620
+2022,3,2022-Q3,M'time SE Asia nfd,0
+2022,3,2022-Q3,Brunei,1030
+2022,3,2022-Q3,Indonesia,40400
+2022,3,2022-Q3,Malaysia,50630
+2022,3,2022-Q3,Philippines,39690
+2022,3,2022-Q3,Singapore,71230
+2022,3,2022-Q3,Timor-Leste,1800
+2022,3,2022-Q3,North-East Asia nfd,0
+2022,3,2022-Q3,Chinese Asia nfd,0
+2022,3,2022-Q3,China,64640
+2022,3,2022-Q3,Hong Kong,12360
+2022,3,2022-Q3,Macau,200
+2022,3,2022-Q3,Mongolia,3100
+2022,3,2022-Q3,Taiwan,10760
+2022,3,2022-Q3,Japan & Koreas nfd,0
+2022,3,2022-Q3,Japan,34570
+2022,3,2022-Q3,"Korea, North",0
+2022,3,2022-Q3,"Korea, South",29220
+2022,3,2022-Q3,S & C Asia nfd,0
+2022,3,2022-Q3,Southern Asia nfd,0
+2022,3,2022-Q3,Bangladesh,7810
+2022,3,2022-Q3,Bhutan,2480
+2022,3,2022-Q3,India,142480
+2022,3,2022-Q3,Maldives,200
+2022,3,2022-Q3,Nepal,22650
+2022,3,2022-Q3,Pakistan,12290
+2022,3,2022-Q3,Sri Lanka,14050
+2022,3,2022-Q3,Central Asia nfd,0
+2022,3,2022-Q3,Afghanistan,2710
+2022,3,2022-Q3,Armenia,60
+2022,3,2022-Q3,Azerbaijan,70
+2022,3,2022-Q3,Georgia,50
+2022,3,2022-Q3,Kazakhstan,340
+2022,3,2022-Q3,Kyrgyzstan,70
+2022,3,2022-Q3,Tajikistan,10
+2022,3,2022-Q3,Turkmenistan,0
+2022,3,2022-Q3,Uzbekistan,160
+2022,3,2022-Q3,Americas nfd,0
+2022,3,2022-Q3,N'thern America nfd,0
+2022,3,2022-Q3,Bermuda,0
+2022,3,2022-Q3,Canada,25620
+2022,3,2022-Q3,St Pierre/Mique,0
+2022,3,2022-Q3,USA,83750
+2022,3,2022-Q3,South America nfd,0
+2022,3,2022-Q3,Argentina,3720
+2022,3,2022-Q3,Bolivia,80
+2022,3,2022-Q3,Brazil,12400
+2022,3,2022-Q3,Chile,4400
+2022,3,2022-Q3,Colombia,10390
+2022,3,2022-Q3,Ecuador,500
+2022,3,2022-Q3,Falkland Is,0
+2022,3,2022-Q3,French Guiana,0
+2022,3,2022-Q3,Guyana,20
+2022,3,2022-Q3,Paraguay,80
+2022,3,2022-Q3,Peru,1360
+2022,3,2022-Q3,Suriname,10
+2022,3,2022-Q3,Uruguay,370
+2022,3,2022-Q3,Venezuela,320
+2022,3,2022-Q3,"S America, nec",0
+2022,3,2022-Q3,Central America nfd,0
+2022,3,2022-Q3,Belize,0
+2022,3,2022-Q3,Costa Rica,100
+2022,3,2022-Q3,El Salvador,110
+2022,3,2022-Q3,Guatemala,80
+2022,3,2022-Q3,Honduras,40
+2022,3,2022-Q3,Mexico,2330
+2022,3,2022-Q3,Nicaragua,20
+2022,3,2022-Q3,Panama,50
+2022,3,2022-Q3,Caribbean nfd,0
+2022,3,2022-Q3,Anguilla,0
+2022,3,2022-Q3,Antigua/Barbuda,30
+2022,3,2022-Q3,Aruba,0
+2022,3,2022-Q3,Bahamas,10
+2022,3,2022-Q3,Barbados,30
+2022,3,2022-Q3,Cayman Islands,0
+2022,3,2022-Q3,Cuba,50
+2022,3,2022-Q3,Dominica,20
+2022,3,2022-Q3,Dominican Rep,30
+2022,3,2022-Q3,Grenada,0
+2022,3,2022-Q3,Guadeloupe,0
+2022,3,2022-Q3,Haiti,0
+2022,3,2022-Q3,Jamaica,70
+2022,3,2022-Q3,Martinique,0
+2022,3,2022-Q3,Montserrat,0
+2022,3,2022-Q3,Puerto Rico,0
+2022,3,2022-Q3,St Kitts/Nevis,20
+2022,3,2022-Q3,St Lucia,0
+2022,3,2022-Q3,St Vinc/Grenad,0
+2022,3,2022-Q3,Trinidad/Tobago,100
+2022,3,2022-Q3,Turks/Caicos Is,0
+2022,3,2022-Q3,"Virgin Is, Brit",0
+2022,3,2022-Q3,"Virgin Is, US",0
+2022,3,2022-Q3,St Barthelemy,0
+2022,3,2022-Q3,St Martin (Fr),0
+2022,3,2022-Q3,Bonaire/SE/Saba,0
+2022,3,2022-Q3,Curacao,0
+2022,3,2022-Q3,Sint Maarten Dp,0
+2022,3,2022-Q3,Sub-Saha Africa nfd,0
+2022,3,2022-Q3,Cent & W Africa nfd,0
+2022,3,2022-Q3,Benin,10
+2022,3,2022-Q3,Burkina Faso,10
+2022,3,2022-Q3,Cameroon,20
+2022,3,2022-Q3,Cabo Verde,0
+2022,3,2022-Q3,Cent Africa Rep,0
+2022,3,2022-Q3,Chad,0
+2022,3,2022-Q3,"Congo, Rep",0
+2022,3,2022-Q3,"Congo, Dem Rep",110
+2022,3,2022-Q3,Cote d'Ivoire,10
+2022,3,2022-Q3,Equator Guinea,0
+2022,3,2022-Q3,Gabon,10
+2022,3,2022-Q3,Gambia,0
+2022,3,2022-Q3,Ghana,390
+2022,3,2022-Q3,Guinea,0
+2022,3,2022-Q3,Guinea-Bissau,0
+2022,3,2022-Q3,Liberia,30
+2022,3,2022-Q3,Mali,70
+2022,3,2022-Q3,Mauritania,0
+2022,3,2022-Q3,Niger,0
+2022,3,2022-Q3,Nigeria,1250
+2022,3,2022-Q3,Sao Tome/Princ,0
+2022,3,2022-Q3,Senegal,20
+2022,3,2022-Q3,Sierra Leone,40
+2022,3,2022-Q3,Togo,0
+2022,3,2022-Q3,S & E Africa nfd,0
+2022,3,2022-Q3,Angola,10
+2022,3,2022-Q3,Botswana,130
+2022,3,2022-Q3,Burundi,40
+2022,3,2022-Q3,Comoros,0
+2022,3,2022-Q3,Djibouti,0
+2022,3,2022-Q3,Eritrea,130
+2022,3,2022-Q3,Ethiopia,340
+2022,3,2022-Q3,Kenya,1830
+2022,3,2022-Q3,Lesotho,10
+2022,3,2022-Q3,Madagascar,30
+2022,3,2022-Q3,Malawi,80
+2022,3,2022-Q3,Mauritius,1270
+2022,3,2022-Q3,Mayotte,0
+2022,3,2022-Q3,Mozambique,40
+2022,3,2022-Q3,Namibia,90
+2022,3,2022-Q3,Reunion,0
+2022,3,2022-Q3,Rwanda,40
+2022,3,2022-Q3,St Helena,0
+2022,3,2022-Q3,Seychelles,60
+2022,3,2022-Q3,Somalia,60
+2022,3,2022-Q3,South Africa,11710
+2022,3,2022-Q3,Eswatini,0
+2022,3,2022-Q3,Tanzania,130
+2022,3,2022-Q3,Uganda,170
+2022,3,2022-Q3,Zambia,270
+2022,3,2022-Q3,Zimbabwe,1570
+2022,3,2022-Q3,"S & E Afr, nec",0
+2022,3,2022-Q3,Inadequately Described,190
+2022,4,2022-Q4,Oceania nfd,0
+2022,4,2022-Q4,Aust (incl E T) nfd,0
+2022,4,2022-Q4,Australia,1716830
+2022,4,2022-Q4,Norfolk Island,0
+2022,4,2022-Q4,"Aust E T, nec",0
+2022,4,2022-Q4,New Zealand,377330
+2022,4,2022-Q4,Melanesia nfd,0
+2022,4,2022-Q4,New Caledonia,0
+2022,4,2022-Q4,PNG,7840
+2022,4,2022-Q4,Solomon Islands,1810
+2022,4,2022-Q4,Vanuatu,4100
+2022,4,2022-Q4,Micronesia nfd,0
+2022,4,2022-Q4,Guam,0
+2022,4,2022-Q4,Kiribati,580
+2022,4,2022-Q4,Marshall Is,60
+2022,4,2022-Q4,"Micronesia, F S",40
+2022,4,2022-Q4,Nauru,1790
+2022,4,2022-Q4,N Mariana Is,0
+2022,4,2022-Q4,Palau,30
+2022,4,2022-Q4,Polynesia nfd,0
+2022,4,2022-Q4,Cook Islands,0
+2022,4,2022-Q4,Fiji,13160
+2022,4,2022-Q4,French Poly,0
+2022,4,2022-Q4,Niue,0
+2022,4,2022-Q4,Samoa,1850
+2022,4,2022-Q4,Samoa American,0
+2022,4,2022-Q4,Tokelau,0
+2022,4,2022-Q4,Tonga,3490
+2022,4,2022-Q4,Tuvalu,140
+2022,4,2022-Q4,Wallis/Futuna,0
+2022,4,2022-Q4,Pitcairn Is,0
+2022,4,2022-Q4,"Polynesia, nec",0
+2022,4,2022-Q4,Antarctica nfd,0
+2022,4,2022-Q4,Adelie Land,0
+2022,4,2022-Q4,Argentinian A T,0
+2022,4,2022-Q4,Australian A T,0
+2022,4,2022-Q4,British A T,0
+2022,4,2022-Q4,Chilean A T,0
+2022,4,2022-Q4,Queen Maud Land,0
+2022,4,2022-Q4,Ross Dependency,0
+2022,4,2022-Q4,NW Europe nfd,0
+2022,4,2022-Q4,"UK, CIs & IOM",227420
+2022,4,2022-Q4,Ireland,30130
+2022,4,2022-Q4,Western Europe nfd,0
+2022,4,2022-Q4,Austria,4770
+2022,4,2022-Q4,Belgium,5250
+2022,4,2022-Q4,France,44940
+2022,4,2022-Q4,Germany,49550
+2022,4,2022-Q4,Liechtenstein,40
+2022,4,2022-Q4,Luxembourg,220
+2022,4,2022-Q4,Monaco,0
+2022,4,2022-Q4,Netherlands,19640
+2022,4,2022-Q4,Switzerland,9350
+2022,4,2022-Q4,Northern Europe nfd,0
+2022,4,2022-Q4,Denmark,7840
+2022,4,2022-Q4,Faroe Islands,0
+2022,4,2022-Q4,Finland,3650
+2022,4,2022-Q4,Greenland,0
+2022,4,2022-Q4,Iceland,320
+2022,4,2022-Q4,Norway,5560
+2022,4,2022-Q4,Sweden,10000
+2022,4,2022-Q4,Aland Islands,0
+2022,4,2022-Q4,S & E Europe nfd,0
+2022,4,2022-Q4,Southern Europe nfd,0
+2022,4,2022-Q4,Andorra,30
+2022,4,2022-Q4,Gibraltar,0
+2022,4,2022-Q4,Holy See,0
+2022,4,2022-Q4,Italy,22210
+2022,4,2022-Q4,Malta,670
+2022,4,2022-Q4,Portugal,3240
+2022,4,2022-Q4,San Marino,0
+2022,4,2022-Q4,Spain,10930
+2022,4,2022-Q4,SE Europe nfd,0
+2022,4,2022-Q4,Albania,320
+2022,4,2022-Q4,Bosnia/Herzegov,340
+2022,4,2022-Q4,Bulgaria,720
+2022,4,2022-Q4,Croatia,930
+2022,4,2022-Q4,Cyprus,400
+2022,4,2022-Q4,North Macedonia,1190
+2022,4,2022-Q4,Greece,2290
+2022,4,2022-Q4,Moldova,70
+2022,4,2022-Q4,Romania,1830
+2022,4,2022-Q4,Slovenia,470
+2022,4,2022-Q4,Montenegro,120
+2022,4,2022-Q4,Serbia,850
+2022,4,2022-Q4,Kosovo,70
+2022,4,2022-Q4,Eastern Europe nfd,0
+2022,4,2022-Q4,Belarus,260
+2022,4,2022-Q4,Czechia,2460
+2022,4,2022-Q4,Estonia,1390
+2022,4,2022-Q4,Hungary,2080
+2022,4,2022-Q4,Latvia,510
+2022,4,2022-Q4,Lithuania,920
+2022,4,2022-Q4,Poland,5550
+2022,4,2022-Q4,Russia,4620
+2022,4,2022-Q4,Slovakia,1340
+2022,4,2022-Q4,Ukraine,2060
+2022,4,2022-Q4,N Afr & Middl E nfd,0
+2022,4,2022-Q4,North Africa nfd,0
+2022,4,2022-Q4,Algeria,110
+2022,4,2022-Q4,Egypt,2260
+2022,4,2022-Q4,Libya,40
+2022,4,2022-Q4,Morocco,260
+2022,4,2022-Q4,Sudan,270
+2022,4,2022-Q4,Tunisia,90
+2022,4,2022-Q4,Western Sahara,0
+2022,4,2022-Q4,Sp North Africa,0
+2022,4,2022-Q4,South Sudan,80
+2022,4,2022-Q4,Middle East nfd,0
+2022,4,2022-Q4,Bahrain,70
+2022,4,2022-Q4,Occ Palestinian T,0
+2022,4,2022-Q4,Iran,7650
+2022,4,2022-Q4,Iraq,1800
+2022,4,2022-Q4,Israel,3470
+2022,4,2022-Q4,Jordan,960
+2022,4,2022-Q4,Kuwait,200
+2022,4,2022-Q4,Lebanon,2900
+2022,4,2022-Q4,Oman,150
+2022,4,2022-Q4,Qatar,50
+2022,4,2022-Q4,Saudi Arabia,1500
+2022,4,2022-Q4,Syria,1100
+2022,4,2022-Q4,Türkiye,3160
+2022,4,2022-Q4,Unit Arab Emir,240
+2022,4,2022-Q4,Yemen,90
+2022,4,2022-Q4,South-East Asia nfd,0
+2022,4,2022-Q4,Mainld SE Asia nfd,0
+2022,4,2022-Q4,Myanmar,2440
+2022,4,2022-Q4,Cambodia,4380
+2022,4,2022-Q4,Laos,790
+2022,4,2022-Q4,Thailand,24020
+2022,4,2022-Q4,Vietnam,37520
+2022,4,2022-Q4,M'time SE Asia nfd,0
+2022,4,2022-Q4,Brunei,1020
+2022,4,2022-Q4,Indonesia,46160
+2022,4,2022-Q4,Malaysia,53900
+2022,4,2022-Q4,Philippines,53340
+2022,4,2022-Q4,Singapore,78080
+2022,4,2022-Q4,Timor-Leste,2410
+2022,4,2022-Q4,North-East Asia nfd,0
+2022,4,2022-Q4,Chinese Asia nfd,0
+2022,4,2022-Q4,China,67790
+2022,4,2022-Q4,Hong Kong,20710
+2022,4,2022-Q4,Macau,240
+2022,4,2022-Q4,Mongolia,3200
+2022,4,2022-Q4,Taiwan,15160
+2022,4,2022-Q4,Japan & Koreas nfd,0
+2022,4,2022-Q4,Japan,44910
+2022,4,2022-Q4,"Korea, North",0
+2022,4,2022-Q4,"Korea, South",44700
+2022,4,2022-Q4,S & C Asia nfd,0
+2022,4,2022-Q4,Southern Asia nfd,0
+2022,4,2022-Q4,Bangladesh,7510
+2022,4,2022-Q4,Bhutan,3050
+2022,4,2022-Q4,India,166050
+2022,4,2022-Q4,Maldives,260
+2022,4,2022-Q4,Nepal,31680
+2022,4,2022-Q4,Pakistan,15090
+2022,4,2022-Q4,Sri Lanka,18130
+2022,4,2022-Q4,Central Asia nfd,0
+2022,4,2022-Q4,Afghanistan,2930
+2022,4,2022-Q4,Armenia,180
+2022,4,2022-Q4,Azerbaijan,100
+2022,4,2022-Q4,Georgia,80
+2022,4,2022-Q4,Kazakhstan,530
+2022,4,2022-Q4,Kyrgyzstan,70
+2022,4,2022-Q4,Tajikistan,10
+2022,4,2022-Q4,Turkmenistan,20
+2022,4,2022-Q4,Uzbekistan,280
+2022,4,2022-Q4,Americas nfd,0
+2022,4,2022-Q4,N'thern America nfd,0
+2022,4,2022-Q4,Bermuda,0
+2022,4,2022-Q4,Canada,44860
+2022,4,2022-Q4,St Pierre/Mique,0
+2022,4,2022-Q4,USA,147370
+2022,4,2022-Q4,South America nfd,0
+2022,4,2022-Q4,Argentina,5230
+2022,4,2022-Q4,Bolivia,120
+2022,4,2022-Q4,Brazil,15850
+2022,4,2022-Q4,Chile,5950
+2022,4,2022-Q4,Colombia,13770
+2022,4,2022-Q4,Ecuador,660
+2022,4,2022-Q4,Falkland Is,0
+2022,4,2022-Q4,French Guiana,0
+2022,4,2022-Q4,Guyana,20
+2022,4,2022-Q4,Paraguay,90
+2022,4,2022-Q4,Peru,1930
+2022,4,2022-Q4,Suriname,0
+2022,4,2022-Q4,Uruguay,510
+2022,4,2022-Q4,Venezuela,510
+2022,4,2022-Q4,"S America, nec",0
+2022,4,2022-Q4,Central America nfd,0
+2022,4,2022-Q4,Belize,20
+2022,4,2022-Q4,Costa Rica,180
+2022,4,2022-Q4,El Salvador,130
+2022,4,2022-Q4,Guatemala,150
+2022,4,2022-Q4,Honduras,60
+2022,4,2022-Q4,Mexico,3190
+2022,4,2022-Q4,Nicaragua,30
+2022,4,2022-Q4,Panama,80
+2022,4,2022-Q4,Caribbean nfd,0
+2022,4,2022-Q4,Anguilla,0
+2022,4,2022-Q4,Antigua/Barbuda,30
+2022,4,2022-Q4,Aruba,0
+2022,4,2022-Q4,Bahamas,50
+2022,4,2022-Q4,Barbados,60
+2022,4,2022-Q4,Cayman Islands,0
+2022,4,2022-Q4,Cuba,70
+2022,4,2022-Q4,Dominica,40
+2022,4,2022-Q4,Dominican Rep,80
+2022,4,2022-Q4,Grenada,20
+2022,4,2022-Q4,Guadeloupe,0
+2022,4,2022-Q4,Haiti,10
+2022,4,2022-Q4,Jamaica,120
+2022,4,2022-Q4,Martinique,0
+2022,4,2022-Q4,Montserrat,0
+2022,4,2022-Q4,Puerto Rico,0
+2022,4,2022-Q4,St Kitts/Nevis,50
+2022,4,2022-Q4,St Lucia,0
+2022,4,2022-Q4,St Vinc/Grenad,0
+2022,4,2022-Q4,Trinidad/Tobago,190
+2022,4,2022-Q4,Turks/Caicos Is,0
+2022,4,2022-Q4,"Virgin Is, Brit",0
+2022,4,2022-Q4,"Virgin Is, US",0
+2022,4,2022-Q4,St Barthelemy,0
+2022,4,2022-Q4,St Martin (Fr),0
+2022,4,2022-Q4,Bonaire/SE/Saba,0
+2022,4,2022-Q4,Curacao,0
+2022,4,2022-Q4,Sint Maarten Dp,0
+2022,4,2022-Q4,Sub-Saha Africa nfd,0
+2022,4,2022-Q4,Cent & W Africa nfd,0
+2022,4,2022-Q4,Benin,10
+2022,4,2022-Q4,Burkina Faso,10
+2022,4,2022-Q4,Cameroon,50
+2022,4,2022-Q4,Cabo Verde,10
+2022,4,2022-Q4,Cent Africa Rep,10
+2022,4,2022-Q4,Chad,0
+2022,4,2022-Q4,"Congo, Rep",10
+2022,4,2022-Q4,"Congo, Dem Rep",150
+2022,4,2022-Q4,Cote d'Ivoire,40
+2022,4,2022-Q4,Equator Guinea,0
+2022,4,2022-Q4,Gabon,0
+2022,4,2022-Q4,Gambia,10
+2022,4,2022-Q4,Ghana,520
+2022,4,2022-Q4,Guinea,30
+2022,4,2022-Q4,Guinea-Bissau,0
+2022,4,2022-Q4,Liberia,50
+2022,4,2022-Q4,Mali,10
+2022,4,2022-Q4,Mauritania,10
+2022,4,2022-Q4,Niger,0
+2022,4,2022-Q4,Nigeria,1780
+2022,4,2022-Q4,Sao Tome/Princ,0
+2022,4,2022-Q4,Senegal,30
+2022,4,2022-Q4,Sierra Leone,60
+2022,4,2022-Q4,Togo,20
+2022,4,2022-Q4,S & E Africa nfd,0
+2022,4,2022-Q4,Angola,20
+2022,4,2022-Q4,Botswana,180
+2022,4,2022-Q4,Burundi,40
+2022,4,2022-Q4,Comoros,0
+2022,4,2022-Q4,Djibouti,0
+2022,4,2022-Q4,Eritrea,290
+2022,4,2022-Q4,Ethiopia,390
+2022,4,2022-Q4,Kenya,2500
+2022,4,2022-Q4,Lesotho,10
+2022,4,2022-Q4,Madagascar,40
+2022,4,2022-Q4,Malawi,70
+2022,4,2022-Q4,Mauritius,2930
+2022,4,2022-Q4,Mayotte,0
+2022,4,2022-Q4,Mozambique,60
+2022,4,2022-Q4,Namibia,160
+2022,4,2022-Q4,Reunion,0
+2022,4,2022-Q4,Rwanda,50
+2022,4,2022-Q4,St Helena,0
+2022,4,2022-Q4,Seychelles,90
+2022,4,2022-Q4,Somalia,70
+2022,4,2022-Q4,South Africa,20020
+2022,4,2022-Q4,Eswatini,10
+2022,4,2022-Q4,Tanzania,160
+2022,4,2022-Q4,Uganda,190
+2022,4,2022-Q4,Zambia,470
+2022,4,2022-Q4,Zimbabwe,2390
+2022,4,2022-Q4,"S & E Afr, nec",0
+2022,4,2022-Q4,Inadequately Described,200
+2023,1,2023-Q1,Oceania nfd,0
+2023,1,2023-Q1,Aust (incl E T) nfd,0
+2023,1,2023-Q1,Australia,2089310
+2023,1,2023-Q1,Norfolk Island,0
+2023,1,2023-Q1,"Aust E T, nec",0
+2023,1,2023-Q1,New Zealand,379750
+2023,1,2023-Q1,Melanesia nfd,0
+2023,1,2023-Q1,New Caledonia,0
+2023,1,2023-Q1,PNG,7530
+2023,1,2023-Q1,Solomon Islands,2140
+2023,1,2023-Q1,Vanuatu,2790
+2023,1,2023-Q1,Micronesia nfd,0
+2023,1,2023-Q1,Guam,0
+2023,1,2023-Q1,Kiribati,650
+2023,1,2023-Q1,Marshall Is,60
+2023,1,2023-Q1,"Micronesia, F S",60
+2023,1,2023-Q1,Nauru,1250
+2023,1,2023-Q1,N Mariana Is,0
+2023,1,2023-Q1,Palau,40
+2023,1,2023-Q1,Polynesia nfd,0
+2023,1,2023-Q1,Cook Islands,0
+2023,1,2023-Q1,Fiji,12090
+2023,1,2023-Q1,French Poly,0
+2023,1,2023-Q1,Niue,0
+2023,1,2023-Q1,Samoa,1430
+2023,1,2023-Q1,Samoa American,0
+2023,1,2023-Q1,Tokelau,0
+2023,1,2023-Q1,Tonga,2930
+2023,1,2023-Q1,Tuvalu,170
+2023,1,2023-Q1,Wallis/Futuna,0
+2023,1,2023-Q1,Pitcairn Is,0
+2023,1,2023-Q1,"Polynesia, nec",0
+2023,1,2023-Q1,Antarctica nfd,0
+2023,1,2023-Q1,Adelie Land,0
+2023,1,2023-Q1,Argentinian A T,0
+2023,1,2023-Q1,Australian A T,0
+2023,1,2023-Q1,British A T,0
+2023,1,2023-Q1,Chilean A T,0
+2023,1,2023-Q1,Queen Maud Land,0
+2023,1,2023-Q1,Ross Dependency,0
+2023,1,2023-Q1,NW Europe nfd,0
+2023,1,2023-Q1,"UK, CIs & IOM",232990
+2023,1,2023-Q1,Ireland,32470
+2023,1,2023-Q1,Western Europe nfd,0
+2023,1,2023-Q1,Austria,5310
+2023,1,2023-Q1,Belgium,5110
+2023,1,2023-Q1,France,47200
+2023,1,2023-Q1,Germany,53680
+2023,1,2023-Q1,Liechtenstein,20
+2023,1,2023-Q1,Luxembourg,300
+2023,1,2023-Q1,Monaco,20
+2023,1,2023-Q1,Netherlands,18660
+2023,1,2023-Q1,Switzerland,9550
+2023,1,2023-Q1,Northern Europe nfd,0
+2023,1,2023-Q1,Denmark,8680
+2023,1,2023-Q1,Faroe Islands,0
+2023,1,2023-Q1,Finland,3430
+2023,1,2023-Q1,Greenland,0
+2023,1,2023-Q1,Iceland,290
+2023,1,2023-Q1,Norway,6010
+2023,1,2023-Q1,Sweden,9420
+2023,1,2023-Q1,Aland Islands,0
+2023,1,2023-Q1,S & E Europe nfd,0
+2023,1,2023-Q1,Southern Europe nfd,0
+2023,1,2023-Q1,Andorra,30
+2023,1,2023-Q1,Gibraltar,0
+2023,1,2023-Q1,Holy See,0
+2023,1,2023-Q1,Italy,20830
+2023,1,2023-Q1,Malta,590
+2023,1,2023-Q1,Portugal,3300
+2023,1,2023-Q1,San Marino,0
+2023,1,2023-Q1,Spain,11550
+2023,1,2023-Q1,SE Europe nfd,0
+2023,1,2023-Q1,Albania,220
+2023,1,2023-Q1,Bosnia/Herzegov,300
+2023,1,2023-Q1,Bulgaria,750
+2023,1,2023-Q1,Croatia,900
+2023,1,2023-Q1,Cyprus,360
+2023,1,2023-Q1,North Macedonia,810
+2023,1,2023-Q1,Greece,1910
+2023,1,2023-Q1,Moldova,40
+2023,1,2023-Q1,Romania,1750
+2023,1,2023-Q1,Slovenia,600
+2023,1,2023-Q1,Montenegro,120
+2023,1,2023-Q1,Serbia,830
+2023,1,2023-Q1,Kosovo,50
+2023,1,2023-Q1,Eastern Europe nfd,0
+2023,1,2023-Q1,Belarus,270
+2023,1,2023-Q1,Czechia,2920
+2023,1,2023-Q1,Estonia,1510
+2023,1,2023-Q1,Hungary,2280
+2023,1,2023-Q1,Latvia,490
+2023,1,2023-Q1,Lithuania,1050
+2023,1,2023-Q1,Poland,5950
+2023,1,2023-Q1,Russia,4540
+2023,1,2023-Q1,Slovakia,1490
+2023,1,2023-Q1,Ukraine,1670
+2023,1,2023-Q1,N Afr & Middl E nfd,0
+2023,1,2023-Q1,North Africa nfd,0
+2023,1,2023-Q1,Algeria,90
+2023,1,2023-Q1,Egypt,2170
+2023,1,2023-Q1,Libya,50
+2023,1,2023-Q1,Morocco,230
+2023,1,2023-Q1,Sudan,320
+2023,1,2023-Q1,Tunisia,100
+2023,1,2023-Q1,Western Sahara,0
+2023,1,2023-Q1,Sp North Africa,0
+2023,1,2023-Q1,South Sudan,80
+2023,1,2023-Q1,Middle East nfd,0
+2023,1,2023-Q1,Bahrain,90
+2023,1,2023-Q1,Occ Palestinian T,0
+2023,1,2023-Q1,Iran,6620
+2023,1,2023-Q1,Iraq,1420
+2023,1,2023-Q1,Israel,4010
+2023,1,2023-Q1,Jordan,840
+2023,1,2023-Q1,Kuwait,560
+2023,1,2023-Q1,Lebanon,1870
+2023,1,2023-Q1,Oman,270
+2023,1,2023-Q1,Qatar,70
+2023,1,2023-Q1,Saudi Arabia,3170
+2023,1,2023-Q1,Syria,670
+2023,1,2023-Q1,Türkiye,2630
+2023,1,2023-Q1,Unit Arab Emir,510
+2023,1,2023-Q1,Yemen,100
+2023,1,2023-Q1,South-East Asia nfd,0
+2023,1,2023-Q1,Mainld SE Asia nfd,0
+2023,1,2023-Q1,Myanmar,2270
+2023,1,2023-Q1,Cambodia,5770
+2023,1,2023-Q1,Laos,810
+2023,1,2023-Q1,Thailand,23270
+2023,1,2023-Q1,Vietnam,53240
+2023,1,2023-Q1,M'time SE Asia nfd,0
+2023,1,2023-Q1,Brunei,1020
+2023,1,2023-Q1,Indonesia,49100
+2023,1,2023-Q1,Malaysia,66490
+2023,1,2023-Q1,Philippines,57130
+2023,1,2023-Q1,Singapore,50130
+2023,1,2023-Q1,Timor-Leste,1770
+2023,1,2023-Q1,North-East Asia nfd,0
+2023,1,2023-Q1,Chinese Asia nfd,0
+2023,1,2023-Q1,China,150510
+2023,1,2023-Q1,Hong Kong,35200
+2023,1,2023-Q1,Macau,640
+2023,1,2023-Q1,Mongolia,4020
+2023,1,2023-Q1,Taiwan,32090
+2023,1,2023-Q1,Japan & Koreas nfd,0
+2023,1,2023-Q1,Japan,69230
+2023,1,2023-Q1,"Korea, North",0
+2023,1,2023-Q1,"Korea, South",76730
+2023,1,2023-Q1,S & C Asia nfd,0
+2023,1,2023-Q1,Southern Asia nfd,0
+2023,1,2023-Q1,Bangladesh,10610
+2023,1,2023-Q1,Bhutan,6930
+2023,1,2023-Q1,India,209670
+2023,1,2023-Q1,Maldives,310
+2023,1,2023-Q1,Nepal,29060
+2023,1,2023-Q1,Pakistan,20250
+2023,1,2023-Q1,Sri Lanka,20430
+2023,1,2023-Q1,Central Asia nfd,0
+2023,1,2023-Q1,Afghanistan,2930
+2023,1,2023-Q1,Armenia,120
+2023,1,2023-Q1,Azerbaijan,110
+2023,1,2023-Q1,Georgia,80
+2023,1,2023-Q1,Kazakhstan,510
+2023,1,2023-Q1,Kyrgyzstan,70
+2023,1,2023-Q1,Tajikistan,20
+2023,1,2023-Q1,Turkmenistan,0
+2023,1,2023-Q1,Uzbekistan,230
+2023,1,2023-Q1,Americas nfd,0
+2023,1,2023-Q1,N'thern America nfd,0
+2023,1,2023-Q1,Bermuda,0
+2023,1,2023-Q1,Canada,51440
+2023,1,2023-Q1,St Pierre/Mique,0
+2023,1,2023-Q1,USA,179590
+2023,1,2023-Q1,South America nfd,0
+2023,1,2023-Q1,Argentina,5870
+2023,1,2023-Q1,Bolivia,110
+2023,1,2023-Q1,Brazil,18400
+2023,1,2023-Q1,Chile,6800
+2023,1,2023-Q1,Colombia,17310
+2023,1,2023-Q1,Ecuador,740
+2023,1,2023-Q1,Falkland Is,0
+2023,1,2023-Q1,French Guiana,0
+2023,1,2023-Q1,Guyana,20
+2023,1,2023-Q1,Paraguay,110
+2023,1,2023-Q1,Peru,2010
+2023,1,2023-Q1,Suriname,10
+2023,1,2023-Q1,Uruguay,860
+2023,1,2023-Q1,Venezuela,510
+2023,1,2023-Q1,"S America, nec",0
+2023,1,2023-Q1,Central America nfd,0
+2023,1,2023-Q1,Belize,10
+2023,1,2023-Q1,Costa Rica,180
+2023,1,2023-Q1,El Salvador,120
+2023,1,2023-Q1,Guatemala,160
+2023,1,2023-Q1,Honduras,90
+2023,1,2023-Q1,Mexico,3660
+2023,1,2023-Q1,Nicaragua,40
+2023,1,2023-Q1,Panama,160
+2023,1,2023-Q1,Caribbean nfd,0
+2023,1,2023-Q1,Anguilla,0
+2023,1,2023-Q1,Antigua/Barbuda,10
+2023,1,2023-Q1,Aruba,0
+2023,1,2023-Q1,Bahamas,30
+2023,1,2023-Q1,Barbados,40
+2023,1,2023-Q1,Cayman Islands,0
+2023,1,2023-Q1,Cuba,50
+2023,1,2023-Q1,Dominica,40
+2023,1,2023-Q1,Dominican Rep,70
+2023,1,2023-Q1,Grenada,20
+2023,1,2023-Q1,Guadeloupe,0
+2023,1,2023-Q1,Haiti,0
+2023,1,2023-Q1,Jamaica,290
+2023,1,2023-Q1,Martinique,0
+2023,1,2023-Q1,Montserrat,0
+2023,1,2023-Q1,Puerto Rico,0
+2023,1,2023-Q1,St Kitts/Nevis,30
+2023,1,2023-Q1,St Lucia,20
+2023,1,2023-Q1,St Vinc/Grenad,20
+2023,1,2023-Q1,Trinidad/Tobago,340
+2023,1,2023-Q1,Turks/Caicos Is,0
+2023,1,2023-Q1,"Virgin Is, Brit",0
+2023,1,2023-Q1,"Virgin Is, US",0
+2023,1,2023-Q1,St Barthelemy,0
+2023,1,2023-Q1,St Martin (Fr),0
+2023,1,2023-Q1,Bonaire/SE/Saba,0
+2023,1,2023-Q1,Curacao,0
+2023,1,2023-Q1,Sint Maarten Dp,0
+2023,1,2023-Q1,Sub-Saha Africa nfd,0
+2023,1,2023-Q1,Cent & W Africa nfd,0
+2023,1,2023-Q1,Benin,0
+2023,1,2023-Q1,Burkina Faso,0
+2023,1,2023-Q1,Cameroon,50
+2023,1,2023-Q1,Cabo Verde,0
+2023,1,2023-Q1,Cent Africa Rep,10
+2023,1,2023-Q1,Chad,0
+2023,1,2023-Q1,"Congo, Rep",20
+2023,1,2023-Q1,"Congo, Dem Rep",220
+2023,1,2023-Q1,Cote d'Ivoire,10
+2023,1,2023-Q1,Equator Guinea,0
+2023,1,2023-Q1,Gabon,0
+2023,1,2023-Q1,Gambia,10
+2023,1,2023-Q1,Ghana,640
+2023,1,2023-Q1,Guinea,30
+2023,1,2023-Q1,Guinea-Bissau,0
+2023,1,2023-Q1,Liberia,50
+2023,1,2023-Q1,Mali,10
+2023,1,2023-Q1,Mauritania,0
+2023,1,2023-Q1,Niger,0
+2023,1,2023-Q1,Nigeria,1990
+2023,1,2023-Q1,Sao Tome/Princ,0
+2023,1,2023-Q1,Senegal,20
+2023,1,2023-Q1,Sierra Leone,80
+2023,1,2023-Q1,Togo,0
+2023,1,2023-Q1,S & E Africa nfd,0
+2023,1,2023-Q1,Angola,10
+2023,1,2023-Q1,Botswana,250
+2023,1,2023-Q1,Burundi,70
+2023,1,2023-Q1,Comoros,0
+2023,1,2023-Q1,Djibouti,0
+2023,1,2023-Q1,Eritrea,180
+2023,1,2023-Q1,Ethiopia,620
+2023,1,2023-Q1,Kenya,3510
+2023,1,2023-Q1,Lesotho,20
+2023,1,2023-Q1,Madagascar,30
+2023,1,2023-Q1,Malawi,70
+2023,1,2023-Q1,Mauritius,2900
+2023,1,2023-Q1,Mayotte,0
+2023,1,2023-Q1,Mozambique,70
+2023,1,2023-Q1,Namibia,120
+2023,1,2023-Q1,Reunion,0
+2023,1,2023-Q1,Rwanda,50
+2023,1,2023-Q1,St Helena,0
+2023,1,2023-Q1,Seychelles,80
+2023,1,2023-Q1,Somalia,100
+2023,1,2023-Q1,South Africa,16970
+2023,1,2023-Q1,Eswatini,0
+2023,1,2023-Q1,Tanzania,220
+2023,1,2023-Q1,Uganda,300
+2023,1,2023-Q1,Zambia,400
+2023,1,2023-Q1,Zimbabwe,2530
+2023,1,2023-Q1,"S & E Afr, nec",0
+2023,1,2023-Q1,Inadequately Described,220
+2023,2,2023-Q2,Oceania nfd,0
+2023,2,2023-Q2,Aust (incl E T) nfd,0
+2023,2,2023-Q2,Australia,2005070
+2023,2,2023-Q2,Norfolk Island,0
+2023,2,2023-Q2,"Aust E T, nec",0
+2023,2,2023-Q2,New Zealand,406720
+2023,2,2023-Q2,Melanesia nfd,0
+2023,2,2023-Q2,New Caledonia,0
+2023,2,2023-Q2,PNG,8030
+2023,2,2023-Q2,Solomon Islands,2480
+2023,2,2023-Q2,Vanuatu,3130
+2023,2,2023-Q2,Micronesia nfd,0
+2023,2,2023-Q2,Guam,0
+2023,2,2023-Q2,Kiribati,700
+2023,2,2023-Q2,Marshall Is,40
+2023,2,2023-Q2,"Micronesia, F S",50
+2023,2,2023-Q2,Nauru,1410
+2023,2,2023-Q2,N Mariana Is,0
+2023,2,2023-Q2,Palau,40
+2023,2,2023-Q2,Polynesia nfd,0
+2023,2,2023-Q2,Cook Islands,0
+2023,2,2023-Q2,Fiji,13730
+2023,2,2023-Q2,French Poly,0
+2023,2,2023-Q2,Niue,0
+2023,2,2023-Q2,Samoa,1660
+2023,2,2023-Q2,Samoa American,0
+2023,2,2023-Q2,Tokelau,0
+2023,2,2023-Q2,Tonga,3540
+2023,2,2023-Q2,Tuvalu,210
+2023,2,2023-Q2,Wallis/Futuna,0
+2023,2,2023-Q2,Pitcairn Is,0
+2023,2,2023-Q2,"Polynesia, nec",0
+2023,2,2023-Q2,Antarctica nfd,0
+2023,2,2023-Q2,Adelie Land,0
+2023,2,2023-Q2,Argentinian A T,0
+2023,2,2023-Q2,Australian A T,0
+2023,2,2023-Q2,British A T,0
+2023,2,2023-Q2,Chilean A T,0
+2023,2,2023-Q2,Queen Maud Land,0
+2023,2,2023-Q2,Ross Dependency,0
+2023,2,2023-Q2,NW Europe nfd,0
+2023,2,2023-Q2,"UK, CIs & IOM",127430
+2023,2,2023-Q2,Ireland,21770
+2023,2,2023-Q2,Western Europe nfd,0
+2023,2,2023-Q2,Austria,2760
+2023,2,2023-Q2,Belgium,3330
+2023,2,2023-Q2,France,36350
+2023,2,2023-Q2,Germany,28920
+2023,2,2023-Q2,Liechtenstein,10
+2023,2,2023-Q2,Luxembourg,130
+2023,2,2023-Q2,Monaco,0
+2023,2,2023-Q2,Netherlands,12210
+2023,2,2023-Q2,Switzerland,5080
+2023,2,2023-Q2,Northern Europe nfd,0
+2023,2,2023-Q2,Denmark,4010
+2023,2,2023-Q2,Faroe Islands,0
+2023,2,2023-Q2,Finland,1880
+2023,2,2023-Q2,Greenland,0
+2023,2,2023-Q2,Iceland,190
+2023,2,2023-Q2,Norway,2890
+2023,2,2023-Q2,Sweden,4680
+2023,2,2023-Q2,Aland Islands,0
+2023,2,2023-Q2,S & E Europe nfd,0
+2023,2,2023-Q2,Southern Europe nfd,0
+2023,2,2023-Q2,Andorra,20
+2023,2,2023-Q2,Gibraltar,0
+2023,2,2023-Q2,Holy See,10
+2023,2,2023-Q2,Italy,15490
+2023,2,2023-Q2,Malta,310
+2023,2,2023-Q2,Portugal,2680
+2023,2,2023-Q2,San Marino,0
+2023,2,2023-Q2,Spain,7940
+2023,2,2023-Q2,SE Europe nfd,0
+2023,2,2023-Q2,Albania,160
+2023,2,2023-Q2,Bosnia/Herzegov,180
+2023,2,2023-Q2,Bulgaria,480
+2023,2,2023-Q2,Croatia,510
+2023,2,2023-Q2,Cyprus,270
+2023,2,2023-Q2,North Macedonia,450
+2023,2,2023-Q2,Greece,1350
+2023,2,2023-Q2,Moldova,50
+2023,2,2023-Q2,Romania,1000
+2023,2,2023-Q2,Slovenia,350
+2023,2,2023-Q2,Montenegro,30
+2023,2,2023-Q2,Serbia,530
+2023,2,2023-Q2,Kosovo,50
+2023,2,2023-Q2,Eastern Europe nfd,0
+2023,2,2023-Q2,Belarus,150
+2023,2,2023-Q2,Czechia,1460
+2023,2,2023-Q2,Estonia,810
+2023,2,2023-Q2,Hungary,1190
+2023,2,2023-Q2,Latvia,280
+2023,2,2023-Q2,Lithuania,720
+2023,2,2023-Q2,Poland,3280
+2023,2,2023-Q2,Russia,3390
+2023,2,2023-Q2,Slovakia,670
+2023,2,2023-Q2,Ukraine,1210
+2023,2,2023-Q2,N Afr & Middl E nfd,0
+2023,2,2023-Q2,North Africa nfd,0
+2023,2,2023-Q2,Algeria,90
+2023,2,2023-Q2,Egypt,1720
+2023,2,2023-Q2,Libya,30
+2023,2,2023-Q2,Morocco,220
+2023,2,2023-Q2,Sudan,330
+2023,2,2023-Q2,Tunisia,80
+2023,2,2023-Q2,Western Sahara,0
+2023,2,2023-Q2,Sp North Africa,0
+2023,2,2023-Q2,South Sudan,60
+2023,2,2023-Q2,Middle East nfd,0
+2023,2,2023-Q2,Bahrain,80
+2023,2,2023-Q2,Occ Palestinian T,0
+2023,2,2023-Q2,Iran,5580
+2023,2,2023-Q2,Iraq,2200
+2023,2,2023-Q2,Israel,2160
+2023,2,2023-Q2,Jordan,710
+2023,2,2023-Q2,Kuwait,310
+2023,2,2023-Q2,Lebanon,1740
+2023,2,2023-Q2,Oman,170
+2023,2,2023-Q2,Qatar,140
+2023,2,2023-Q2,Saudi Arabia,1910
+2023,2,2023-Q2,Syria,930
+2023,2,2023-Q2,Türkiye,2650
+2023,2,2023-Q2,Unit Arab Emir,470
+2023,2,2023-Q2,Yemen,120
+2023,2,2023-Q2,South-East Asia nfd,0
+2023,2,2023-Q2,Mainld SE Asia nfd,0
+2023,2,2023-Q2,Myanmar,1990
+2023,2,2023-Q2,Cambodia,6580
+2023,2,2023-Q2,Laos,920
+2023,2,2023-Q2,Thailand,32890
+2023,2,2023-Q2,Vietnam,53830
+2023,2,2023-Q2,M'time SE Asia nfd,0
+2023,2,2023-Q2,Brunei,1090
+2023,2,2023-Q2,Indonesia,66780
+2023,2,2023-Q2,Malaysia,67270
+2023,2,2023-Q2,Philippines,63250
+2023,2,2023-Q2,Singapore,84860
+2023,2,2023-Q2,Timor-Leste,1910
+2023,2,2023-Q2,North-East Asia nfd,0
+2023,2,2023-Q2,Chinese Asia nfd,0
+2023,2,2023-Q2,China,180500
+2023,2,2023-Q2,Hong Kong,35530
+2023,2,2023-Q2,Macau,580
+2023,2,2023-Q2,Mongolia,4650
+2023,2,2023-Q2,Taiwan,31180
+2023,2,2023-Q2,Japan & Koreas nfd,0
+2023,2,2023-Q2,Japan,55390
+2023,2,2023-Q2,"Korea, North",0
+2023,2,2023-Q2,"Korea, South",65560
+2023,2,2023-Q2,S & C Asia nfd,0
+2023,2,2023-Q2,Southern Asia nfd,0
+2023,2,2023-Q2,Bangladesh,7930
+2023,2,2023-Q2,Bhutan,4730
+2023,2,2023-Q2,India,187530
+2023,2,2023-Q2,Maldives,300
+2023,2,2023-Q2,Nepal,27990
+2023,2,2023-Q2,Pakistan,16330
+2023,2,2023-Q2,Sri Lanka,20000
+2023,2,2023-Q2,Central Asia nfd,0
+2023,2,2023-Q2,Afghanistan,4010
+2023,2,2023-Q2,Armenia,90
+2023,2,2023-Q2,Azerbaijan,90
+2023,2,2023-Q2,Georgia,50
+2023,2,2023-Q2,Kazakhstan,390
+2023,2,2023-Q2,Kyrgyzstan,80
+2023,2,2023-Q2,Tajikistan,20
+2023,2,2023-Q2,Turkmenistan,20
+2023,2,2023-Q2,Uzbekistan,220
+2023,2,2023-Q2,Americas nfd,0
+2023,2,2023-Q2,N'thern America nfd,0
+2023,2,2023-Q2,Bermuda,0
+2023,2,2023-Q2,Canada,31600
+2023,2,2023-Q2,St Pierre/Mique,0
+2023,2,2023-Q2,USA,127080
+2023,2,2023-Q2,South America nfd,0
+2023,2,2023-Q2,Argentina,5120
+2023,2,2023-Q2,Bolivia,110
+2023,2,2023-Q2,Brazil,16750
+2023,2,2023-Q2,Chile,6970
+2023,2,2023-Q2,Colombia,12880
+2023,2,2023-Q2,Ecuador,860
+2023,2,2023-Q2,Falkland Is,0
+2023,2,2023-Q2,French Guiana,0
+2023,2,2023-Q2,Guyana,10
+2023,2,2023-Q2,Paraguay,90
+2023,2,2023-Q2,Peru,1990
+2023,2,2023-Q2,Suriname,0
+2023,2,2023-Q2,Uruguay,530
+2023,2,2023-Q2,Venezuela,480
+2023,2,2023-Q2,"S America, nec",0
+2023,2,2023-Q2,Central America nfd,0
+2023,2,2023-Q2,Belize,0
+2023,2,2023-Q2,Costa Rica,160
+2023,2,2023-Q2,El Salvador,150
+2023,2,2023-Q2,Guatemala,120
+2023,2,2023-Q2,Honduras,60
+2023,2,2023-Q2,Mexico,2930
+2023,2,2023-Q2,Nicaragua,20
+2023,2,2023-Q2,Panama,60
+2023,2,2023-Q2,Caribbean nfd,0
+2023,2,2023-Q2,Anguilla,0
+2023,2,2023-Q2,Antigua/Barbuda,0
+2023,2,2023-Q2,Aruba,0
+2023,2,2023-Q2,Bahamas,40
+2023,2,2023-Q2,Barbados,30
+2023,2,2023-Q2,Cayman Islands,0
+2023,2,2023-Q2,Cuba,70
+2023,2,2023-Q2,Dominica,50
+2023,2,2023-Q2,Dominican Rep,90
+2023,2,2023-Q2,Grenada,10
+2023,2,2023-Q2,Guadeloupe,0
+2023,2,2023-Q2,Haiti,10
+2023,2,2023-Q2,Jamaica,70
+2023,2,2023-Q2,Martinique,0
+2023,2,2023-Q2,Montserrat,0
+2023,2,2023-Q2,Puerto Rico,0
+2023,2,2023-Q2,St Kitts/Nevis,30
+2023,2,2023-Q2,St Lucia,30
+2023,2,2023-Q2,St Vinc/Grenad,0
+2023,2,2023-Q2,Trinidad/Tobago,120
+2023,2,2023-Q2,Turks/Caicos Is,0
+2023,2,2023-Q2,"Virgin Is, Brit",0
+2023,2,2023-Q2,"Virgin Is, US",0
+2023,2,2023-Q2,St Barthelemy,0
+2023,2,2023-Q2,St Martin (Fr),0
+2023,2,2023-Q2,Bonaire/SE/Saba,0
+2023,2,2023-Q2,Curacao,0
+2023,2,2023-Q2,Sint Maarten Dp,0
+2023,2,2023-Q2,Sub-Saha Africa nfd,0
+2023,2,2023-Q2,Cent & W Africa nfd,0
+2023,2,2023-Q2,Benin,10
+2023,2,2023-Q2,Burkina Faso,0
+2023,2,2023-Q2,Cameroon,40
+2023,2,2023-Q2,Cabo Verde,0
+2023,2,2023-Q2,Cent Africa Rep,20
+2023,2,2023-Q2,Chad,0
+2023,2,2023-Q2,"Congo, Rep",20
+2023,2,2023-Q2,"Congo, Dem Rep",210
+2023,2,2023-Q2,Cote d'Ivoire,20
+2023,2,2023-Q2,Equator Guinea,0
+2023,2,2023-Q2,Gabon,0
+2023,2,2023-Q2,Gambia,0
+2023,2,2023-Q2,Ghana,590
+2023,2,2023-Q2,Guinea,0
+2023,2,2023-Q2,Guinea-Bissau,0
+2023,2,2023-Q2,Liberia,40
+2023,2,2023-Q2,Mali,0
+2023,2,2023-Q2,Mauritania,10
+2023,2,2023-Q2,Niger,0
+2023,2,2023-Q2,Nigeria,1800
+2023,2,2023-Q2,Sao Tome/Princ,0
+2023,2,2023-Q2,Senegal,20
+2023,2,2023-Q2,Sierra Leone,40
+2023,2,2023-Q2,Togo,10
+2023,2,2023-Q2,S & E Africa nfd,0
+2023,2,2023-Q2,Angola,20
+2023,2,2023-Q2,Botswana,170
+2023,2,2023-Q2,Burundi,50
+2023,2,2023-Q2,Comoros,0
+2023,2,2023-Q2,Djibouti,0
+2023,2,2023-Q2,Eritrea,140
+2023,2,2023-Q2,Ethiopia,440
+2023,2,2023-Q2,Kenya,2850
+2023,2,2023-Q2,Lesotho,30
+2023,2,2023-Q2,Madagascar,20
+2023,2,2023-Q2,Malawi,100
+2023,2,2023-Q2,Mauritius,2170
+2023,2,2023-Q2,Mayotte,0
+2023,2,2023-Q2,Mozambique,40
+2023,2,2023-Q2,Namibia,100
+2023,2,2023-Q2,Reunion,0
+2023,2,2023-Q2,Rwanda,60
+2023,2,2023-Q2,St Helena,0
+2023,2,2023-Q2,Seychelles,60
+2023,2,2023-Q2,Somalia,120
+2023,2,2023-Q2,South Africa,14420
+2023,2,2023-Q2,Eswatini,10
+2023,2,2023-Q2,Tanzania,190
+2023,2,2023-Q2,Uganda,400
+2023,2,2023-Q2,Zambia,370
+2023,2,2023-Q2,Zimbabwe,1920
+2023,2,2023-Q2,"S & E Afr, nec",0
+2023,2,2023-Q2,Inadequately Described,210
+2023,3,2023-Q3,Oceania nfd,0
+2023,3,2023-Q3,Aust (incl E T) nfd,0
+2023,3,2023-Q3,Australia,2557470
+2023,3,2023-Q3,Norfolk Island,0
+2023,3,2023-Q3,"Aust E T, nec",0
+2023,3,2023-Q3,New Zealand,450930
+2023,3,2023-Q3,Melanesia nfd,0
+2023,3,2023-Q3,New Caledonia,0
+2023,3,2023-Q3,PNG,9340
+2023,3,2023-Q3,Solomon Islands,2420
+2023,3,2023-Q3,Vanuatu,3600
+2023,3,2023-Q3,Micronesia nfd,0
+2023,3,2023-Q3,Guam,0
+2023,3,2023-Q3,Kiribati,690
+2023,3,2023-Q3,Marshall Is,50
+2023,3,2023-Q3,"Micronesia, F S",40
+2023,3,2023-Q3,Nauru,1860
+2023,3,2023-Q3,N Mariana Is,0
+2023,3,2023-Q3,Palau,60
+2023,3,2023-Q3,Polynesia nfd,0
+2023,3,2023-Q3,Cook Islands,0
+2023,3,2023-Q3,Fiji,14400
+2023,3,2023-Q3,French Poly,0
+2023,3,2023-Q3,Niue,0
+2023,3,2023-Q3,Samoa,1810
+2023,3,2023-Q3,Samoa American,0
+2023,3,2023-Q3,Tokelau,0
+2023,3,2023-Q3,Tonga,3280
+2023,3,2023-Q3,Tuvalu,240
+2023,3,2023-Q3,Wallis/Futuna,0
+2023,3,2023-Q3,Pitcairn Is,0
+2023,3,2023-Q3,"Polynesia, nec",0
+2023,3,2023-Q3,Antarctica nfd,0
+2023,3,2023-Q3,Adelie Land,0
+2023,3,2023-Q3,Argentinian A T,0
+2023,3,2023-Q3,Australian A T,0
+2023,3,2023-Q3,British A T,0
+2023,3,2023-Q3,Chilean A T,0
+2023,3,2023-Q3,Queen Maud Land,0
+2023,3,2023-Q3,Ross Dependency,0
+2023,3,2023-Q3,NW Europe nfd,0
+2023,3,2023-Q3,"UK, CIs & IOM",151820
+2023,3,2023-Q3,Ireland,29420
+2023,3,2023-Q3,Western Europe nfd,0
+2023,3,2023-Q3,Austria,3890
+2023,3,2023-Q3,Belgium,4700
+2023,3,2023-Q3,France,42790
+2023,3,2023-Q3,Germany,39610
+2023,3,2023-Q3,Liechtenstein,30
+2023,3,2023-Q3,Luxembourg,260
+2023,3,2023-Q3,Monaco,10
+2023,3,2023-Q3,Netherlands,17160
+2023,3,2023-Q3,Switzerland,6900
+2023,3,2023-Q3,Northern Europe nfd,0
+2023,3,2023-Q3,Denmark,5110
+2023,3,2023-Q3,Faroe Islands,0
+2023,3,2023-Q3,Finland,2290
+2023,3,2023-Q3,Greenland,0
+2023,3,2023-Q3,Iceland,170
+2023,3,2023-Q3,Norway,4190
+2023,3,2023-Q3,Sweden,5640
+2023,3,2023-Q3,Aland Islands,0
+2023,3,2023-Q3,S & E Europe nfd,0
+2023,3,2023-Q3,Southern Europe nfd,0
+2023,3,2023-Q3,Andorra,30
+2023,3,2023-Q3,Gibraltar,0
+2023,3,2023-Q3,Holy See,0
+2023,3,2023-Q3,Italy,22720
+2023,3,2023-Q3,Malta,480
+2023,3,2023-Q3,Portugal,3460
+2023,3,2023-Q3,San Marino,10
+2023,3,2023-Q3,Spain,12400
+2023,3,2023-Q3,SE Europe nfd,0
+2023,3,2023-Q3,Albania,250
+2023,3,2023-Q3,Bosnia/Herzegov,300
+2023,3,2023-Q3,Bulgaria,420
+2023,3,2023-Q3,Croatia,740
+2023,3,2023-Q3,Cyprus,340
+2023,3,2023-Q3,North Macedonia,770
+2023,3,2023-Q3,Greece,1690
+2023,3,2023-Q3,Moldova,50
+2023,3,2023-Q3,Romania,1140
+2023,3,2023-Q3,Slovenia,640
+2023,3,2023-Q3,Montenegro,50
+2023,3,2023-Q3,Serbia,730
+2023,3,2023-Q3,Kosovo,80
+2023,3,2023-Q3,Eastern Europe nfd,0
+2023,3,2023-Q3,Belarus,180
+2023,3,2023-Q3,Czechia,2050
+2023,3,2023-Q3,Estonia,1560
+2023,3,2023-Q3,Hungary,1250
+2023,3,2023-Q3,Latvia,400
+2023,3,2023-Q3,Lithuania,940
+2023,3,2023-Q3,Poland,4150
+2023,3,2023-Q3,Russia,3720
+2023,3,2023-Q3,Slovakia,970
+2023,3,2023-Q3,Ukraine,1250
+2023,3,2023-Q3,N Afr & Middl E nfd,0
+2023,3,2023-Q3,North Africa nfd,0
+2023,3,2023-Q3,Algeria,100
+2023,3,2023-Q3,Egypt,2000
+2023,3,2023-Q3,Libya,30
+2023,3,2023-Q3,Morocco,420
+2023,3,2023-Q3,Sudan,260
+2023,3,2023-Q3,Tunisia,90
+2023,3,2023-Q3,Western Sahara,0
+2023,3,2023-Q3,Sp North Africa,0
+2023,3,2023-Q3,South Sudan,90
+2023,3,2023-Q3,Middle East nfd,0
+2023,3,2023-Q3,Bahrain,80
+2023,3,2023-Q3,Occ Palestinian T,0
+2023,3,2023-Q3,Iran,5490
+2023,3,2023-Q3,Iraq,1650
+2023,3,2023-Q3,Israel,2560
+2023,3,2023-Q3,Jordan,920
+2023,3,2023-Q3,Kuwait,770
+2023,3,2023-Q3,Lebanon,2270
+2023,3,2023-Q3,Oman,360
+2023,3,2023-Q3,Qatar,470
+2023,3,2023-Q3,Saudi Arabia,3140
+2023,3,2023-Q3,Syria,770
+2023,3,2023-Q3,Türkiye,3650
+2023,3,2023-Q3,Unit Arab Emir,2260
+2023,3,2023-Q3,Yemen,120
+2023,3,2023-Q3,South-East Asia nfd,0
+2023,3,2023-Q3,Mainld SE Asia nfd,0
+2023,3,2023-Q3,Myanmar,2020
+2023,3,2023-Q3,Cambodia,5310
+2023,3,2023-Q3,Laos,930
+2023,3,2023-Q3,Thailand,25660
+2023,3,2023-Q3,Vietnam,60390
+2023,3,2023-Q3,M'time SE Asia nfd,0
+2023,3,2023-Q3,Brunei,1550
+2023,3,2023-Q3,Indonesia,59800
+2023,3,2023-Q3,Malaysia,75770
+2023,3,2023-Q3,Philippines,63170
+2023,3,2023-Q3,Singapore,70370
+2023,3,2023-Q3,Timor-Leste,1930
+2023,3,2023-Q3,North-East Asia nfd,0
+2023,3,2023-Q3,Chinese Asia nfd,0
+2023,3,2023-Q3,China,292420
+2023,3,2023-Q3,Hong Kong,48220
+2023,3,2023-Q3,Macau,1290
+2023,3,2023-Q3,Mongolia,4890
+2023,3,2023-Q3,Taiwan,43070
+2023,3,2023-Q3,Japan & Koreas nfd,0
+2023,3,2023-Q3,Japan,104940
+2023,3,2023-Q3,"Korea, North",0
+2023,3,2023-Q3,"Korea, South",92250
+2023,3,2023-Q3,S & C Asia nfd,0
+2023,3,2023-Q3,Southern Asia nfd,0
+2023,3,2023-Q3,Bangladesh,10350
+2023,3,2023-Q3,Bhutan,4350
+2023,3,2023-Q3,India,154060
+2023,3,2023-Q3,Maldives,370
+2023,3,2023-Q3,Nepal,23360
+2023,3,2023-Q3,Pakistan,16080
+2023,3,2023-Q3,Sri Lanka,20700
+2023,3,2023-Q3,Central Asia nfd,0
+2023,3,2023-Q3,Afghanistan,4130
+2023,3,2023-Q3,Armenia,90
+2023,3,2023-Q3,Azerbaijan,110
+2023,3,2023-Q3,Georgia,80
+2023,3,2023-Q3,Kazakhstan,570
+2023,3,2023-Q3,Kyrgyzstan,90
+2023,3,2023-Q3,Tajikistan,30
+2023,3,2023-Q3,Turkmenistan,20
+2023,3,2023-Q3,Uzbekistan,280
+2023,3,2023-Q3,Americas nfd,0
+2023,3,2023-Q3,N'thern America nfd,0
+2023,3,2023-Q3,Bermuda,0
+2023,3,2023-Q3,Canada,33080
+2023,3,2023-Q3,St Pierre/Mique,0
+2023,3,2023-Q3,USA,139160
+2023,3,2023-Q3,South America nfd,0
+2023,3,2023-Q3,Argentina,5460
+2023,3,2023-Q3,Bolivia,110
+2023,3,2023-Q3,Brazil,15350
+2023,3,2023-Q3,Chile,7390
+2023,3,2023-Q3,Colombia,12190
+2023,3,2023-Q3,Ecuador,1010
+2023,3,2023-Q3,Falkland Is,0
+2023,3,2023-Q3,French Guiana,0
+2023,3,2023-Q3,Guyana,20
+2023,3,2023-Q3,Paraguay,120
+2023,3,2023-Q3,Peru,1990
+2023,3,2023-Q3,Suriname,30
+2023,3,2023-Q3,Uruguay,500
+2023,3,2023-Q3,Venezuela,560
+2023,3,2023-Q3,"S America, nec",0
+2023,3,2023-Q3,Central America nfd,0
+2023,3,2023-Q3,Belize,20
+2023,3,2023-Q3,Costa Rica,210
+2023,3,2023-Q3,El Salvador,110
+2023,3,2023-Q3,Guatemala,140
+2023,3,2023-Q3,Honduras,80
+2023,3,2023-Q3,Mexico,3590
+2023,3,2023-Q3,Nicaragua,30
+2023,3,2023-Q3,Panama,120
+2023,3,2023-Q3,Caribbean nfd,0
+2023,3,2023-Q3,Anguilla,0
+2023,3,2023-Q3,Antigua/Barbuda,30
+2023,3,2023-Q3,Aruba,0
+2023,3,2023-Q3,Bahamas,40
+2023,3,2023-Q3,Barbados,40
+2023,3,2023-Q3,Cayman Islands,0
+2023,3,2023-Q3,Cuba,60
+2023,3,2023-Q3,Dominica,50
+2023,3,2023-Q3,Dominican Rep,60
+2023,3,2023-Q3,Grenada,20
+2023,3,2023-Q3,Guadeloupe,0
+2023,3,2023-Q3,Haiti,80
+2023,3,2023-Q3,Jamaica,170
+2023,3,2023-Q3,Martinique,0
+2023,3,2023-Q3,Montserrat,0
+2023,3,2023-Q3,Puerto Rico,0
+2023,3,2023-Q3,St Kitts/Nevis,40
+2023,3,2023-Q3,St Lucia,10
+2023,3,2023-Q3,St Vinc/Grenad,20
+2023,3,2023-Q3,Trinidad/Tobago,140
+2023,3,2023-Q3,Turks/Caicos Is,0
+2023,3,2023-Q3,"Virgin Is, Brit",0
+2023,3,2023-Q3,"Virgin Is, US",0
+2023,3,2023-Q3,St Barthelemy,0
+2023,3,2023-Q3,St Martin (Fr),0
+2023,3,2023-Q3,Bonaire/SE/Saba,0
+2023,3,2023-Q3,Curacao,0
+2023,3,2023-Q3,Sint Maarten Dp,0
+2023,3,2023-Q3,Sub-Saha Africa nfd,0
+2023,3,2023-Q3,Cent & W Africa nfd,0
+2023,3,2023-Q3,Benin,10
+2023,3,2023-Q3,Burkina Faso,10
+2023,3,2023-Q3,Cameroon,90
+2023,3,2023-Q3,Cabo Verde,0
+2023,3,2023-Q3,Cent Africa Rep,30
+2023,3,2023-Q3,Chad,20
+2023,3,2023-Q3,"Congo, Rep",40
+2023,3,2023-Q3,"Congo, Dem Rep",800
+2023,3,2023-Q3,Cote d'Ivoire,30
+2023,3,2023-Q3,Equator Guinea,0
+2023,3,2023-Q3,Gabon,10
+2023,3,2023-Q3,Gambia,10
+2023,3,2023-Q3,Ghana,650
+2023,3,2023-Q3,Guinea,30
+2023,3,2023-Q3,Guinea-Bissau,0
+2023,3,2023-Q3,Liberia,40
+2023,3,2023-Q3,Mali,30
+2023,3,2023-Q3,Mauritania,0
+2023,3,2023-Q3,Niger,0
+2023,3,2023-Q3,Nigeria,2080
+2023,3,2023-Q3,Sao Tome/Princ,0
+2023,3,2023-Q3,Senegal,50
+2023,3,2023-Q3,Sierra Leone,40
+2023,3,2023-Q3,Togo,20
+2023,3,2023-Q3,S & E Africa nfd,0
+2023,3,2023-Q3,Angola,20
+2023,3,2023-Q3,Botswana,290
+2023,3,2023-Q3,Burundi,100
+2023,3,2023-Q3,Comoros,0
+2023,3,2023-Q3,Djibouti,20
+2023,3,2023-Q3,Eritrea,90
+2023,3,2023-Q3,Ethiopia,600
+2023,3,2023-Q3,Kenya,3560
+2023,3,2023-Q3,Lesotho,20
+2023,3,2023-Q3,Madagascar,40
+2023,3,2023-Q3,Malawi,110
+2023,3,2023-Q3,Mauritius,2260
+2023,3,2023-Q3,Mayotte,0
+2023,3,2023-Q3,Mozambique,70
+2023,3,2023-Q3,Namibia,120
+2023,3,2023-Q3,Reunion,0
+2023,3,2023-Q3,Rwanda,80
+2023,3,2023-Q3,St Helena,0
+2023,3,2023-Q3,Seychelles,90
+2023,3,2023-Q3,Somalia,80
+2023,3,2023-Q3,South Africa,14770
+2023,3,2023-Q3,Eswatini,30
+2023,3,2023-Q3,Tanzania,240
+2023,3,2023-Q3,Uganda,340
+2023,3,2023-Q3,Zambia,490
+2023,3,2023-Q3,Zimbabwe,2220
+2023,3,2023-Q3,"S & E Afr, nec",0
+2023,3,2023-Q3,Inadequately Described,200
+2023,4,2023-Q4,Oceania nfd,0
+2023,4,2023-Q4,Aust (incl E T) nfd,0
+2023,4,2023-Q4,Australia,2359130
+2023,4,2023-Q4,Norfolk Island,0
+2023,4,2023-Q4,"Aust E T, nec",0
+2023,4,2023-Q4,New Zealand,483280
+2023,4,2023-Q4,Melanesia nfd,0
+2023,4,2023-Q4,New Caledonia,0
+2023,4,2023-Q4,PNG,10980
+2023,4,2023-Q4,Solomon Islands,2710
+2023,4,2023-Q4,Vanuatu,3920
+2023,4,2023-Q4,Micronesia nfd,0
+2023,4,2023-Q4,Guam,0
+2023,4,2023-Q4,Kiribati,800
+2023,4,2023-Q4,Marshall Is,60
+2023,4,2023-Q4,"Micronesia, F S",40
+2023,4,2023-Q4,Nauru,1800
+2023,4,2023-Q4,N Mariana Is,0
+2023,4,2023-Q4,Palau,60
+2023,4,2023-Q4,Polynesia nfd,0
+2023,4,2023-Q4,Cook Islands,0
+2023,4,2023-Q4,Fiji,19450
+2023,4,2023-Q4,French Poly,0
+2023,4,2023-Q4,Niue,0
+2023,4,2023-Q4,Samoa,2180
+2023,4,2023-Q4,Samoa American,0
+2023,4,2023-Q4,Tokelau,0
+2023,4,2023-Q4,Tonga,4830
+2023,4,2023-Q4,Tuvalu,310
+2023,4,2023-Q4,Wallis/Futuna,0
+2023,4,2023-Q4,Pitcairn Is,0
+2023,4,2023-Q4,"Polynesia, nec",0
+2023,4,2023-Q4,Antarctica nfd,0
+2023,4,2023-Q4,Adelie Land,0
+2023,4,2023-Q4,Argentinian A T,0
+2023,4,2023-Q4,Australian A T,0
+2023,4,2023-Q4,British A T,0
+2023,4,2023-Q4,Chilean A T,0
+2023,4,2023-Q4,Queen Maud Land,0
+2023,4,2023-Q4,Ross Dependency,0
+2023,4,2023-Q4,NW Europe nfd,0
+2023,4,2023-Q4,"UK, CIs & IOM",242520
+2023,4,2023-Q4,Ireland,37490
+2023,4,2023-Q4,Western Europe nfd,0
+2023,4,2023-Q4,Austria,5840
+2023,4,2023-Q4,Belgium,6650
+2023,4,2023-Q4,France,58350
+2023,4,2023-Q4,Germany,59660
+2023,4,2023-Q4,Liechtenstein,40
+2023,4,2023-Q4,Luxembourg,340
+2023,4,2023-Q4,Monaco,10
+2023,4,2023-Q4,Netherlands,23250
+2023,4,2023-Q4,Switzerland,12330
+2023,4,2023-Q4,Northern Europe nfd,0
+2023,4,2023-Q4,Denmark,9450
+2023,4,2023-Q4,Faroe Islands,0
+2023,4,2023-Q4,Finland,4440
+2023,4,2023-Q4,Greenland,0
+2023,4,2023-Q4,Iceland,260
+2023,4,2023-Q4,Norway,6310
+2023,4,2023-Q4,Sweden,11380
+2023,4,2023-Q4,Aland Islands,0
+2023,4,2023-Q4,S & E Europe nfd,0
+2023,4,2023-Q4,Southern Europe nfd,0
+2023,4,2023-Q4,Andorra,10
+2023,4,2023-Q4,Gibraltar,0
+2023,4,2023-Q4,Holy See,0
+2023,4,2023-Q4,Italy,27040
+2023,4,2023-Q4,Malta,840
+2023,4,2023-Q4,Portugal,4480
+2023,4,2023-Q4,San Marino,10
+2023,4,2023-Q4,Spain,14230
+2023,4,2023-Q4,SE Europe nfd,0
+2023,4,2023-Q4,Albania,290
+2023,4,2023-Q4,Bosnia/Herzegov,400
+2023,4,2023-Q4,Bulgaria,910
+2023,4,2023-Q4,Croatia,1430
+2023,4,2023-Q4,Cyprus,620
+2023,4,2023-Q4,North Macedonia,1150
+2023,4,2023-Q4,Greece,2590
+2023,4,2023-Q4,Moldova,60
+2023,4,2023-Q4,Romania,2290
+2023,4,2023-Q4,Slovenia,750
+2023,4,2023-Q4,Montenegro,100
+2023,4,2023-Q4,Serbia,1150
+2023,4,2023-Q4,Kosovo,80
+2023,4,2023-Q4,Eastern Europe nfd,0
+2023,4,2023-Q4,Belarus,330
+2023,4,2023-Q4,Czechia,3240
+2023,4,2023-Q4,Estonia,1810
+2023,4,2023-Q4,Hungary,2640
+2023,4,2023-Q4,Latvia,590
+2023,4,2023-Q4,Lithuania,1430
+2023,4,2023-Q4,Poland,7430
+2023,4,2023-Q4,Russia,5930
+2023,4,2023-Q4,Slovakia,1710
+2023,4,2023-Q4,Ukraine,1760
+2023,4,2023-Q4,N Afr & Middl E nfd,0
+2023,4,2023-Q4,North Africa nfd,0
+2023,4,2023-Q4,Algeria,90
+2023,4,2023-Q4,Egypt,2340
+2023,4,2023-Q4,Libya,20
+2023,4,2023-Q4,Morocco,320
+2023,4,2023-Q4,Sudan,200
+2023,4,2023-Q4,Tunisia,150
+2023,4,2023-Q4,Western Sahara,0
+2023,4,2023-Q4,Sp North Africa,0
+2023,4,2023-Q4,South Sudan,60
+2023,4,2023-Q4,Middle East nfd,0
+2023,4,2023-Q4,Bahrain,90
+2023,4,2023-Q4,Occ Palestinian T,0
+2023,4,2023-Q4,Iran,7760
+2023,4,2023-Q4,Iraq,2010
+2023,4,2023-Q4,Israel,2540
+2023,4,2023-Q4,Jordan,950
+2023,4,2023-Q4,Kuwait,290
+2023,4,2023-Q4,Lebanon,3070
+2023,4,2023-Q4,Oman,160
+2023,4,2023-Q4,Qatar,80
+2023,4,2023-Q4,Saudi Arabia,1670
+2023,4,2023-Q4,Syria,820
+2023,4,2023-Q4,Türkiye,3890
+2023,4,2023-Q4,Unit Arab Emir,360
+2023,4,2023-Q4,Yemen,110
+2023,4,2023-Q4,South-East Asia nfd,0
+2023,4,2023-Q4,Mainld SE Asia nfd,0
+2023,4,2023-Q4,Myanmar,2380
+2023,4,2023-Q4,Cambodia,5650
+2023,4,2023-Q4,Laos,980
+2023,4,2023-Q4,Thailand,25500
+2023,4,2023-Q4,Vietnam,53880
+2023,4,2023-Q4,M'time SE Asia nfd,0
+2023,4,2023-Q4,Brunei,1230
+2023,4,2023-Q4,Indonesia,63510
+2023,4,2023-Q4,Malaysia,70420
+2023,4,2023-Q4,Philippines,60080
+2023,4,2023-Q4,Singapore,81380
+2023,4,2023-Q4,Timor-Leste,2300
+2023,4,2023-Q4,North-East Asia nfd,0
+2023,4,2023-Q4,Chinese Asia nfd,0
+2023,4,2023-Q4,China,247170
+2023,4,2023-Q4,Hong Kong,47520
+2023,4,2023-Q4,Macau,1000
+2023,4,2023-Q4,Mongolia,4630
+2023,4,2023-Q4,Taiwan,35820
+2023,4,2023-Q4,Japan & Koreas nfd,0
+2023,4,2023-Q4,Japan,99840
+2023,4,2023-Q4,"Korea, North",0
+2023,4,2023-Q4,"Korea, South",107700
+2023,4,2023-Q4,S & C Asia nfd,0
+2023,4,2023-Q4,Southern Asia nfd,0
+2023,4,2023-Q4,Bangladesh,9890
+2023,4,2023-Q4,Bhutan,4190
+2023,4,2023-Q4,India,181710
+2023,4,2023-Q4,Maldives,290
+2023,4,2023-Q4,Nepal,39450
+2023,4,2023-Q4,Pakistan,13730
+2023,4,2023-Q4,Sri Lanka,21970
+2023,4,2023-Q4,Central Asia nfd,0
+2023,4,2023-Q4,Afghanistan,5340
+2023,4,2023-Q4,Armenia,200
+2023,4,2023-Q4,Azerbaijan,170
+2023,4,2023-Q4,Georgia,80
+2023,4,2023-Q4,Kazakhstan,700
+2023,4,2023-Q4,Kyrgyzstan,100
+2023,4,2023-Q4,Tajikistan,40
+2023,4,2023-Q4,Turkmenistan,20
+2023,4,2023-Q4,Uzbekistan,300
+2023,4,2023-Q4,Americas nfd,0
+2023,4,2023-Q4,N'thern America nfd,0
+2023,4,2023-Q4,Bermuda,0
+2023,4,2023-Q4,Canada,54520
+2023,4,2023-Q4,St Pierre/Mique,0
+2023,4,2023-Q4,USA,192430
+2023,4,2023-Q4,South America nfd,0
+2023,4,2023-Q4,Argentina,6270
+2023,4,2023-Q4,Bolivia,120
+2023,4,2023-Q4,Brazil,18950
+2023,4,2023-Q4,Chile,8330
+2023,4,2023-Q4,Colombia,13600
+2023,4,2023-Q4,Ecuador,1120
+2023,4,2023-Q4,Falkland Is,0
+2023,4,2023-Q4,French Guiana,0
+2023,4,2023-Q4,Guyana,20
+2023,4,2023-Q4,Paraguay,110
+2023,4,2023-Q4,Peru,2300
+2023,4,2023-Q4,Suriname,20
+2023,4,2023-Q4,Uruguay,570
+2023,4,2023-Q4,Venezuela,640
+2023,4,2023-Q4,"S America, nec",0
+2023,4,2023-Q4,Central America nfd,0
+2023,4,2023-Q4,Belize,10
+2023,4,2023-Q4,Costa Rica,220
+2023,4,2023-Q4,El Salvador,150
+2023,4,2023-Q4,Guatemala,170
+2023,4,2023-Q4,Honduras,70
+2023,4,2023-Q4,Mexico,4790
+2023,4,2023-Q4,Nicaragua,40
+2023,4,2023-Q4,Panama,110
+2023,4,2023-Q4,Caribbean nfd,0
+2023,4,2023-Q4,Anguilla,0
+2023,4,2023-Q4,Antigua/Barbuda,30
+2023,4,2023-Q4,Aruba,0
+2023,4,2023-Q4,Bahamas,40
+2023,4,2023-Q4,Barbados,60
+2023,4,2023-Q4,Cayman Islands,0
+2023,4,2023-Q4,Cuba,60
+2023,4,2023-Q4,Dominica,50
+2023,4,2023-Q4,Dominican Rep,60
+2023,4,2023-Q4,Grenada,30
+2023,4,2023-Q4,Guadeloupe,0
+2023,4,2023-Q4,Haiti,30
+2023,4,2023-Q4,Jamaica,140
+2023,4,2023-Q4,Martinique,0
+2023,4,2023-Q4,Montserrat,0
+2023,4,2023-Q4,Puerto Rico,0
+2023,4,2023-Q4,St Kitts/Nevis,60
+2023,4,2023-Q4,St Lucia,30
+2023,4,2023-Q4,St Vinc/Grenad,20
+2023,4,2023-Q4,Trinidad/Tobago,130
+2023,4,2023-Q4,Turks/Caicos Is,0
+2023,4,2023-Q4,"Virgin Is, Brit",0
+2023,4,2023-Q4,"Virgin Is, US",0
+2023,4,2023-Q4,St Barthelemy,0
+2023,4,2023-Q4,St Martin (Fr),0
+2023,4,2023-Q4,Bonaire/SE/Saba,0
+2023,4,2023-Q4,Curacao,0
+2023,4,2023-Q4,Sint Maarten Dp,0
+2023,4,2023-Q4,Sub-Saha Africa nfd,0
+2023,4,2023-Q4,Cent & W Africa nfd,0
+2023,4,2023-Q4,Benin,0
+2023,4,2023-Q4,Burkina Faso,10
+2023,4,2023-Q4,Cameroon,60
+2023,4,2023-Q4,Cabo Verde,0
+2023,4,2023-Q4,Cent Africa Rep,30
+2023,4,2023-Q4,Chad,10
+2023,4,2023-Q4,"Congo, Rep",20
+2023,4,2023-Q4,"Congo, Dem Rep",460
+2023,4,2023-Q4,Cote d'Ivoire,20
+2023,4,2023-Q4,Equator Guinea,0
+2023,4,2023-Q4,Gabon,10
+2023,4,2023-Q4,Gambia,10
+2023,4,2023-Q4,Ghana,590
+2023,4,2023-Q4,Guinea,20
+2023,4,2023-Q4,Guinea-Bissau,0
+2023,4,2023-Q4,Liberia,40
+2023,4,2023-Q4,Mali,0
+2023,4,2023-Q4,Mauritania,0
+2023,4,2023-Q4,Niger,0
+2023,4,2023-Q4,Nigeria,1900
+2023,4,2023-Q4,Sao Tome/Princ,0
+2023,4,2023-Q4,Senegal,30
+2023,4,2023-Q4,Sierra Leone,40
+2023,4,2023-Q4,Togo,20
+2023,4,2023-Q4,S & E Africa nfd,0
+2023,4,2023-Q4,Angola,10
+2023,4,2023-Q4,Botswana,270
+2023,4,2023-Q4,Burundi,70
+2023,4,2023-Q4,Comoros,0
+2023,4,2023-Q4,Djibouti,0
+2023,4,2023-Q4,Eritrea,120
+2023,4,2023-Q4,Ethiopia,530
+2023,4,2023-Q4,Kenya,3460
+2023,4,2023-Q4,Lesotho,20
+2023,4,2023-Q4,Madagascar,40
+2023,4,2023-Q4,Malawi,100
+2023,4,2023-Q4,Mauritius,3180
+2023,4,2023-Q4,Mayotte,0
+2023,4,2023-Q4,Mozambique,70
+2023,4,2023-Q4,Namibia,110
+2023,4,2023-Q4,Reunion,0
+2023,4,2023-Q4,Rwanda,40
+2023,4,2023-Q4,St Helena,0
+2023,4,2023-Q4,Seychelles,140
+2023,4,2023-Q4,Somalia,110
+2023,4,2023-Q4,South Africa,20320
+2023,4,2023-Q4,Eswatini,30
+2023,4,2023-Q4,Tanzania,210
+2023,4,2023-Q4,Uganda,200
+2023,4,2023-Q4,Zambia,520
+2023,4,2023-Q4,Zimbabwe,2620
+2023,4,2023-Q4,"S & E Afr, nec",0
+2023,4,2023-Q4,Inadequately Described,150
+2024,1,2024-Q1,Oceania nfd,0
+2024,1,2024-Q1,Aust (incl E T) nfd,0
+2024,1,2024-Q1,Australia,2518730
+2024,1,2024-Q1,Norfolk Island,0
+2024,1,2024-Q1,"Aust E T, nec",0
+2024,1,2024-Q1,New Zealand,476100
+2024,1,2024-Q1,Melanesia nfd,0
+2024,1,2024-Q1,New Caledonia,0
+2024,1,2024-Q1,PNG,9660
+2024,1,2024-Q1,Solomon Islands,2950
+2024,1,2024-Q1,Vanuatu,3070
+2024,1,2024-Q1,Micronesia nfd,0
+2024,1,2024-Q1,Guam,0
+2024,1,2024-Q1,Kiribati,710
+2024,1,2024-Q1,Marshall Is,40
+2024,1,2024-Q1,"Micronesia, F S",40
+2024,1,2024-Q1,Nauru,1410
+2024,1,2024-Q1,N Mariana Is,0
+2024,1,2024-Q1,Palau,60
+2024,1,2024-Q1,Polynesia nfd,0
+2024,1,2024-Q1,Cook Islands,0
+2024,1,2024-Q1,Fiji,16550
+2024,1,2024-Q1,French Poly,0
+2024,1,2024-Q1,Niue,0
+2024,1,2024-Q1,Samoa,2240
+2024,1,2024-Q1,Samoa American,0
+2024,1,2024-Q1,Tokelau,0
+2024,1,2024-Q1,Tonga,4180
+2024,1,2024-Q1,Tuvalu,170
+2024,1,2024-Q1,Wallis/Futuna,0
+2024,1,2024-Q1,Pitcairn Is,0
+2024,1,2024-Q1,"Polynesia, nec",0
+2024,1,2024-Q1,Antarctica nfd,0
+2024,1,2024-Q1,Adelie Land,0
+2024,1,2024-Q1,Argentinian A T,0
+2024,1,2024-Q1,Australian A T,0
+2024,1,2024-Q1,British A T,0
+2024,1,2024-Q1,Chilean A T,0
+2024,1,2024-Q1,Queen Maud Land,0
+2024,1,2024-Q1,Ross Dependency,0
+2024,1,2024-Q1,NW Europe nfd,0
+2024,1,2024-Q1,"UK, CIs & IOM",259990
+2024,1,2024-Q1,Ireland,39650
+2024,1,2024-Q1,Western Europe nfd,0
+2024,1,2024-Q1,Austria,5840
+2024,1,2024-Q1,Belgium,6000
+2024,1,2024-Q1,France,58010
+2024,1,2024-Q1,Germany,62900
+2024,1,2024-Q1,Liechtenstein,30
+2024,1,2024-Q1,Luxembourg,350
+2024,1,2024-Q1,Monaco,20
+2024,1,2024-Q1,Netherlands,20930
+2024,1,2024-Q1,Switzerland,11400
+2024,1,2024-Q1,Northern Europe nfd,0
+2024,1,2024-Q1,Denmark,9740
+2024,1,2024-Q1,Faroe Islands,0
+2024,1,2024-Q1,Finland,4010
+2024,1,2024-Q1,Greenland,0
+2024,1,2024-Q1,Iceland,250
+2024,1,2024-Q1,Norway,6690
+2024,1,2024-Q1,Sweden,10190
+2024,1,2024-Q1,Aland Islands,0
+2024,1,2024-Q1,S & E Europe nfd,0
+2024,1,2024-Q1,Southern Europe nfd,0
+2024,1,2024-Q1,Andorra,20
+2024,1,2024-Q1,Gibraltar,0
+2024,1,2024-Q1,Holy See,0
+2024,1,2024-Q1,Italy,25410
+2024,1,2024-Q1,Malta,650
+2024,1,2024-Q1,Portugal,4450
+2024,1,2024-Q1,San Marino,0
+2024,1,2024-Q1,Spain,14020
+2024,1,2024-Q1,SE Europe nfd,0
+2024,1,2024-Q1,Albania,190
+2024,1,2024-Q1,Bosnia/Herzegov,280
+2024,1,2024-Q1,Bulgaria,900
+2024,1,2024-Q1,Croatia,1360
+2024,1,2024-Q1,Cyprus,450
+2024,1,2024-Q1,North Macedonia,590
+2024,1,2024-Q1,Greece,2050
+2024,1,2024-Q1,Moldova,60
+2024,1,2024-Q1,Romania,1910
+2024,1,2024-Q1,Slovenia,770
+2024,1,2024-Q1,Montenegro,90
+2024,1,2024-Q1,Serbia,870
+2024,1,2024-Q1,Kosovo,60
+2024,1,2024-Q1,Eastern Europe nfd,0
+2024,1,2024-Q1,Belarus,290
+2024,1,2024-Q1,Czechia,3740
+2024,1,2024-Q1,Estonia,1750
+2024,1,2024-Q1,Hungary,2610
+2024,1,2024-Q1,Latvia,610
+2024,1,2024-Q1,Lithuania,1270
+2024,1,2024-Q1,Poland,8290
+2024,1,2024-Q1,Russia,5060
+2024,1,2024-Q1,Slovakia,1750
+2024,1,2024-Q1,Ukraine,1680
+2024,1,2024-Q1,N Afr & Middl E nfd,0
+2024,1,2024-Q1,North Africa nfd,0
+2024,1,2024-Q1,Algeria,130
+2024,1,2024-Q1,Egypt,2130
+2024,1,2024-Q1,Libya,10
+2024,1,2024-Q1,Morocco,270
+2024,1,2024-Q1,Sudan,270
+2024,1,2024-Q1,Tunisia,110
+2024,1,2024-Q1,Western Sahara,0
+2024,1,2024-Q1,Sp North Africa,0
+2024,1,2024-Q1,South Sudan,90
+2024,1,2024-Q1,Middle East nfd,0
+2024,1,2024-Q1,Bahrain,70
+2024,1,2024-Q1,Occ Palestinian T,0
+2024,1,2024-Q1,Iran,7980
+2024,1,2024-Q1,Iraq,1690
+2024,1,2024-Q1,Israel,2980
+2024,1,2024-Q1,Jordan,790
+2024,1,2024-Q1,Kuwait,680
+2024,1,2024-Q1,Lebanon,2130
+2024,1,2024-Q1,Oman,350
+2024,1,2024-Q1,Qatar,60
+2024,1,2024-Q1,Saudi Arabia,4570
+2024,1,2024-Q1,Syria,1100
+2024,1,2024-Q1,Türkiye,3420
+2024,1,2024-Q1,Unit Arab Emir,600
+2024,1,2024-Q1,Yemen,110
+2024,1,2024-Q1,South-East Asia nfd,0
+2024,1,2024-Q1,Mainld SE Asia nfd,0
+2024,1,2024-Q1,Myanmar,2590
+2024,1,2024-Q1,Cambodia,7260
+2024,1,2024-Q1,Laos,1230
+2024,1,2024-Q1,Thailand,25500
+2024,1,2024-Q1,Vietnam,68990
+2024,1,2024-Q1,M'time SE Asia nfd,0
+2024,1,2024-Q1,Brunei,1290
+2024,1,2024-Q1,Indonesia,63450
+2024,1,2024-Q1,Malaysia,78810
+2024,1,2024-Q1,Philippines,67570
+2024,1,2024-Q1,Singapore,59480
+2024,1,2024-Q1,Timor-Leste,2190
+2024,1,2024-Q1,North-East Asia nfd,0
+2024,1,2024-Q1,Chinese Asia nfd,0
+2024,1,2024-Q1,China,423530
+2024,1,2024-Q1,Hong Kong,59730
+2024,1,2024-Q1,Macau,1300
+2024,1,2024-Q1,Mongolia,4350
+2024,1,2024-Q1,Taiwan,51370
+2024,1,2024-Q1,Japan & Koreas nfd,0
+2024,1,2024-Q1,Japan,118340
+2024,1,2024-Q1,"Korea, North",0
+2024,1,2024-Q1,"Korea, South",122710
+2024,1,2024-Q1,S & C Asia nfd,0
+2024,1,2024-Q1,Southern Asia nfd,0
+2024,1,2024-Q1,Bangladesh,13110
+2024,1,2024-Q1,Bhutan,5040
+2024,1,2024-Q1,India,230350
+2024,1,2024-Q1,Maldives,390
+2024,1,2024-Q1,Nepal,29120
+2024,1,2024-Q1,Pakistan,19080
+2024,1,2024-Q1,Sri Lanka,25560
+2024,1,2024-Q1,Central Asia nfd,0
+2024,1,2024-Q1,Afghanistan,5130
+2024,1,2024-Q1,Armenia,110
+2024,1,2024-Q1,Azerbaijan,120
+2024,1,2024-Q1,Georgia,70
+2024,1,2024-Q1,Kazakhstan,710
+2024,1,2024-Q1,Kyrgyzstan,70
+2024,1,2024-Q1,Tajikistan,40
+2024,1,2024-Q1,Turkmenistan,30
+2024,1,2024-Q1,Uzbekistan,350
+2024,1,2024-Q1,Americas nfd,0
+2024,1,2024-Q1,N'thern America nfd,0
+2024,1,2024-Q1,Bermuda,0
+2024,1,2024-Q1,Canada,62130
+2024,1,2024-Q1,St Pierre/Mique,0
+2024,1,2024-Q1,USA,234160
+2024,1,2024-Q1,South America nfd,0
+2024,1,2024-Q1,Argentina,7320
+2024,1,2024-Q1,Bolivia,130
+2024,1,2024-Q1,Brazil,20280
+2024,1,2024-Q1,Chile,8600
+2024,1,2024-Q1,Colombia,13670
+2024,1,2024-Q1,Ecuador,1150
+2024,1,2024-Q1,Falkland Is,0
+2024,1,2024-Q1,French Guiana,0
+2024,1,2024-Q1,Guyana,20
+2024,1,2024-Q1,Paraguay,140
+2024,1,2024-Q1,Peru,2360
+2024,1,2024-Q1,Suriname,0
+2024,1,2024-Q1,Uruguay,760
+2024,1,2024-Q1,Venezuela,500
+2024,1,2024-Q1,"S America, nec",0
+2024,1,2024-Q1,Central America nfd,0
+2024,1,2024-Q1,Belize,20
+2024,1,2024-Q1,Costa Rica,230
+2024,1,2024-Q1,El Salvador,120
+2024,1,2024-Q1,Guatemala,180
+2024,1,2024-Q1,Honduras,70
+2024,1,2024-Q1,Mexico,5030
+2024,1,2024-Q1,Nicaragua,50
+2024,1,2024-Q1,Panama,170
+2024,1,2024-Q1,Caribbean nfd,0
+2024,1,2024-Q1,Anguilla,0
+2024,1,2024-Q1,Antigua/Barbuda,20
+2024,1,2024-Q1,Aruba,0
+2024,1,2024-Q1,Bahamas,40
+2024,1,2024-Q1,Barbados,40
+2024,1,2024-Q1,Cayman Islands,0
+2024,1,2024-Q1,Cuba,50
+2024,1,2024-Q1,Dominica,60
+2024,1,2024-Q1,Dominican Rep,100
+2024,1,2024-Q1,Grenada,40
+2024,1,2024-Q1,Guadeloupe,0
+2024,1,2024-Q1,Haiti,10
+2024,1,2024-Q1,Jamaica,160
+2024,1,2024-Q1,Martinique,0
+2024,1,2024-Q1,Montserrat,0
+2024,1,2024-Q1,Puerto Rico,0
+2024,1,2024-Q1,St Kitts/Nevis,60
+2024,1,2024-Q1,St Lucia,20
+2024,1,2024-Q1,St Vinc/Grenad,20
+2024,1,2024-Q1,Trinidad/Tobago,130
+2024,1,2024-Q1,Turks/Caicos Is,0
+2024,1,2024-Q1,"Virgin Is, Brit",0
+2024,1,2024-Q1,"Virgin Is, US",0
+2024,1,2024-Q1,St Barthelemy,0
+2024,1,2024-Q1,St Martin (Fr),0
+2024,1,2024-Q1,Bonaire/SE/Saba,0
+2024,1,2024-Q1,Curacao,0
+2024,1,2024-Q1,Sint Maarten Dp,0
+2024,1,2024-Q1,Sub-Saha Africa nfd,0
+2024,1,2024-Q1,Cent & W Africa nfd,0
+2024,1,2024-Q1,Benin,0
+2024,1,2024-Q1,Burkina Faso,0
+2024,1,2024-Q1,Cameroon,40
+2024,1,2024-Q1,Cabo Verde,0
+2024,1,2024-Q1,Cent Africa Rep,70
+2024,1,2024-Q1,Chad,0
+2024,1,2024-Q1,"Congo, Rep",30
+2024,1,2024-Q1,"Congo, Dem Rep",650
+2024,1,2024-Q1,Cote d'Ivoire,10
+2024,1,2024-Q1,Equator Guinea,0
+2024,1,2024-Q1,Gabon,0
+2024,1,2024-Q1,Gambia,30
+2024,1,2024-Q1,Ghana,690
+2024,1,2024-Q1,Guinea,20
+2024,1,2024-Q1,Guinea-Bissau,0
+2024,1,2024-Q1,Liberia,60
+2024,1,2024-Q1,Mali,20
+2024,1,2024-Q1,Mauritania,0
+2024,1,2024-Q1,Niger,0
+2024,1,2024-Q1,Nigeria,2000
+2024,1,2024-Q1,Sao Tome/Princ,0
+2024,1,2024-Q1,Senegal,10
+2024,1,2024-Q1,Sierra Leone,70
+2024,1,2024-Q1,Togo,10
+2024,1,2024-Q1,S & E Africa nfd,0
+2024,1,2024-Q1,Angola,10
+2024,1,2024-Q1,Botswana,280
+2024,1,2024-Q1,Burundi,90
+2024,1,2024-Q1,Comoros,0
+2024,1,2024-Q1,Djibouti,0
+2024,1,2024-Q1,Eritrea,170
+2024,1,2024-Q1,Ethiopia,660
+2024,1,2024-Q1,Kenya,3690
+2024,1,2024-Q1,Lesotho,20
+2024,1,2024-Q1,Madagascar,50
+2024,1,2024-Q1,Malawi,90
+2024,1,2024-Q1,Mauritius,2830
+2024,1,2024-Q1,Mayotte,0
+2024,1,2024-Q1,Mozambique,80
+2024,1,2024-Q1,Namibia,150
+2024,1,2024-Q1,Reunion,0
+2024,1,2024-Q1,Rwanda,80
+2024,1,2024-Q1,St Helena,0
+2024,1,2024-Q1,Seychelles,90
+2024,1,2024-Q1,Somalia,160
+2024,1,2024-Q1,South Africa,17980
+2024,1,2024-Q1,Eswatini,20
+2024,1,2024-Q1,Tanzania,240
+2024,1,2024-Q1,Uganda,370
+2024,1,2024-Q1,Zambia,480
+2024,1,2024-Q1,Zimbabwe,2780
+2024,1,2024-Q1,"S & E Afr, nec",0
+2024,1,2024-Q1,Inadequately Described,220
+2024,2,2024-Q2,Oceania nfd,0
+2024,2,2024-Q2,Aust (incl E T) nfd,0
+2024,2,2024-Q2,Australia,2334580
+2024,2,2024-Q2,Norfolk Island,0
+2024,2,2024-Q2,"Aust E T, nec",0
+2024,2,2024-Q2,New Zealand,452690
+2024,2,2024-Q2,Melanesia nfd,0
+2024,2,2024-Q2,New Caledonia,0
+2024,2,2024-Q2,PNG,9570
+2024,2,2024-Q2,Solomon Islands,2650
+2024,2,2024-Q2,Vanuatu,3000
+2024,2,2024-Q2,Micronesia nfd,0
+2024,2,2024-Q2,Guam,0
+2024,2,2024-Q2,Kiribati,700
+2024,2,2024-Q2,Marshall Is,40
+2024,2,2024-Q2,"Micronesia, F S",50
+2024,2,2024-Q2,Nauru,1470
+2024,2,2024-Q2,N Mariana Is,0
+2024,2,2024-Q2,Palau,50
+2024,2,2024-Q2,Polynesia nfd,0
+2024,2,2024-Q2,Cook Islands,0
+2024,2,2024-Q2,Fiji,15390
+2024,2,2024-Q2,French Poly,0
+2024,2,2024-Q2,Niue,0
+2024,2,2024-Q2,Samoa,1940
+2024,2,2024-Q2,Samoa American,0
+2024,2,2024-Q2,Tokelau,0
+2024,2,2024-Q2,Tonga,4080
+2024,2,2024-Q2,Tuvalu,370
+2024,2,2024-Q2,Wallis/Futuna,0
+2024,2,2024-Q2,Pitcairn Is,0
+2024,2,2024-Q2,"Polynesia, nec",0
+2024,2,2024-Q2,Antarctica nfd,0
+2024,2,2024-Q2,Adelie Land,0
+2024,2,2024-Q2,Argentinian A T,0
+2024,2,2024-Q2,Australian A T,0
+2024,2,2024-Q2,British A T,0
+2024,2,2024-Q2,Chilean A T,0
+2024,2,2024-Q2,Queen Maud Land,0
+2024,2,2024-Q2,Ross Dependency,0
+2024,2,2024-Q2,NW Europe nfd,0
+2024,2,2024-Q2,"UK, CIs & IOM",136460
+2024,2,2024-Q2,Ireland,24600
+2024,2,2024-Q2,Western Europe nfd,0
+2024,2,2024-Q2,Austria,2910
+2024,2,2024-Q2,Belgium,3780
+2024,2,2024-Q2,France,37170
+2024,2,2024-Q2,Germany,30550
+2024,2,2024-Q2,Liechtenstein,20
+2024,2,2024-Q2,Luxembourg,150
+2024,2,2024-Q2,Monaco,0
+2024,2,2024-Q2,Netherlands,12470
+2024,2,2024-Q2,Switzerland,5320
+2024,2,2024-Q2,Northern Europe nfd,0
+2024,2,2024-Q2,Denmark,4030
+2024,2,2024-Q2,Faroe Islands,0
+2024,2,2024-Q2,Finland,2040
+2024,2,2024-Q2,Greenland,0
+2024,2,2024-Q2,Iceland,180
+2024,2,2024-Q2,Norway,3000
+2024,2,2024-Q2,Sweden,4470
+2024,2,2024-Q2,Aland Islands,0
+2024,2,2024-Q2,S & E Europe nfd,0
+2024,2,2024-Q2,Southern Europe nfd,0
+2024,2,2024-Q2,Andorra,20
+2024,2,2024-Q2,Gibraltar,0
+2024,2,2024-Q2,Holy See,10
+2024,2,2024-Q2,Italy,17490
+2024,2,2024-Q2,Malta,370
+2024,2,2024-Q2,Portugal,2840
+2024,2,2024-Q2,San Marino,0
+2024,2,2024-Q2,Spain,9140
+2024,2,2024-Q2,SE Europe nfd,0
+2024,2,2024-Q2,Albania,130
+2024,2,2024-Q2,Bosnia/Herzegov,150
+2024,2,2024-Q2,Bulgaria,420
+2024,2,2024-Q2,Croatia,580
+2024,2,2024-Q2,Cyprus,290
+2024,2,2024-Q2,North Macedonia,360
+2024,2,2024-Q2,Greece,1230
+2024,2,2024-Q2,Moldova,50
+2024,2,2024-Q2,Romania,1060
+2024,2,2024-Q2,Slovenia,370
+2024,2,2024-Q2,Montenegro,50
+2024,2,2024-Q2,Serbia,520
+2024,2,2024-Q2,Kosovo,60
+2024,2,2024-Q2,Eastern Europe nfd,0
+2024,2,2024-Q2,Belarus,130
+2024,2,2024-Q2,Czechia,1670
+2024,2,2024-Q2,Estonia,810
+2024,2,2024-Q2,Hungary,1120
+2024,2,2024-Q2,Latvia,350
+2024,2,2024-Q2,Lithuania,860
+2024,2,2024-Q2,Poland,3640
+2024,2,2024-Q2,Russia,3220
+2024,2,2024-Q2,Slovakia,750
+2024,2,2024-Q2,Ukraine,1290
+2024,2,2024-Q2,N Afr & Middl E nfd,0
+2024,2,2024-Q2,North Africa nfd,0
+2024,2,2024-Q2,Algeria,120
+2024,2,2024-Q2,Egypt,1820
+2024,2,2024-Q2,Libya,20
+2024,2,2024-Q2,Morocco,270
+2024,2,2024-Q2,Sudan,270
+2024,2,2024-Q2,Tunisia,110
+2024,2,2024-Q2,Western Sahara,0
+2024,2,2024-Q2,Sp North Africa,0
+2024,2,2024-Q2,South Sudan,70
+2024,2,2024-Q2,Middle East nfd,0
+2024,2,2024-Q2,Bahrain,90
+2024,2,2024-Q2,Occ Palestinian T,0
+2024,2,2024-Q2,Iran,5570
+2024,2,2024-Q2,Iraq,1720
+2024,2,2024-Q2,Israel,2410
+2024,2,2024-Q2,Jordan,730
+2024,2,2024-Q2,Kuwait,400
+2024,2,2024-Q2,Lebanon,2000
+2024,2,2024-Q2,Oman,250
+2024,2,2024-Q2,Qatar,130
+2024,2,2024-Q2,Saudi Arabia,2520
+2024,2,2024-Q2,Syria,1230
+2024,2,2024-Q2,Türkiye,2770
+2024,2,2024-Q2,Unit Arab Emir,630
+2024,2,2024-Q2,Yemen,120
+2024,2,2024-Q2,South-East Asia nfd,0
+2024,2,2024-Q2,Mainld SE Asia nfd,0
+2024,2,2024-Q2,Myanmar,1980
+2024,2,2024-Q2,Cambodia,6120
+2024,2,2024-Q2,Laos,960
+2024,2,2024-Q2,Thailand,32960
+2024,2,2024-Q2,Vietnam,55000
+2024,2,2024-Q2,M'time SE Asia nfd,0
+2024,2,2024-Q2,Brunei,1180
+2024,2,2024-Q2,Indonesia,80270
+2024,2,2024-Q2,Malaysia,82310
+2024,2,2024-Q2,Philippines,66200
+2024,2,2024-Q2,Singapore,107510
+2024,2,2024-Q2,Timor-Leste,1910
+2024,2,2024-Q2,North-East Asia nfd,0
+2024,2,2024-Q2,Chinese Asia nfd,0
+2024,2,2024-Q2,China,267430
+2024,2,2024-Q2,Hong Kong,41700
+2024,2,2024-Q2,Macau,800
+2024,2,2024-Q2,Mongolia,2770
+2024,2,2024-Q2,Taiwan,43070
+2024,2,2024-Q2,Japan & Koreas nfd,0
+2024,2,2024-Q2,Japan,74650
+2024,2,2024-Q2,"Korea, North",0
+2024,2,2024-Q2,"Korea, South",90480
+2024,2,2024-Q2,S & C Asia nfd,0
+2024,2,2024-Q2,Southern Asia nfd,0
+2024,2,2024-Q2,Bangladesh,9360
+2024,2,2024-Q2,Bhutan,2150
+2024,2,2024-Q2,India,190960
+2024,2,2024-Q2,Maldives,350
+2024,2,2024-Q2,Nepal,24760
+2024,2,2024-Q2,Pakistan,15360
+2024,2,2024-Q2,Sri Lanka,21420
+2024,2,2024-Q2,Central Asia nfd,0
+2024,2,2024-Q2,Afghanistan,4530
+2024,2,2024-Q2,Armenia,80
+2024,2,2024-Q2,Azerbaijan,110
+2024,2,2024-Q2,Georgia,80
+2024,2,2024-Q2,Kazakhstan,390
+2024,2,2024-Q2,Kyrgyzstan,120
+2024,2,2024-Q2,Tajikistan,30
+2024,2,2024-Q2,Turkmenistan,20
+2024,2,2024-Q2,Uzbekistan,300
+2024,2,2024-Q2,Americas nfd,0
+2024,2,2024-Q2,N'thern America nfd,0
+2024,2,2024-Q2,Bermuda,0
+2024,2,2024-Q2,Canada,33050
+2024,2,2024-Q2,St Pierre/Mique,0
+2024,2,2024-Q2,USA,140130
+2024,2,2024-Q2,South America nfd,0
+2024,2,2024-Q2,Argentina,5360
+2024,2,2024-Q2,Bolivia,110
+2024,2,2024-Q2,Brazil,14900
+2024,2,2024-Q2,Chile,7580
+2024,2,2024-Q2,Colombia,8680
+2024,2,2024-Q2,Ecuador,770
+2024,2,2024-Q2,Falkland Is,0
+2024,2,2024-Q2,French Guiana,0
+2024,2,2024-Q2,Guyana,20
+2024,2,2024-Q2,Paraguay,100
+2024,2,2024-Q2,Peru,2010
+2024,2,2024-Q2,Suriname,10
+2024,2,2024-Q2,Uruguay,530
+2024,2,2024-Q2,Venezuela,460
+2024,2,2024-Q2,"S America, nec",0
+2024,2,2024-Q2,Central America nfd,0
+2024,2,2024-Q2,Belize,0
+2024,2,2024-Q2,Costa Rica,160
+2024,2,2024-Q2,El Salvador,80
+2024,2,2024-Q2,Guatemala,100
+2024,2,2024-Q2,Honduras,70
+2024,2,2024-Q2,Mexico,3240
+2024,2,2024-Q2,Nicaragua,30
+2024,2,2024-Q2,Panama,110
+2024,2,2024-Q2,Caribbean nfd,0
+2024,2,2024-Q2,Anguilla,0
+2024,2,2024-Q2,Antigua/Barbuda,10
+2024,2,2024-Q2,Aruba,0
+2024,2,2024-Q2,Bahamas,40
+2024,2,2024-Q2,Barbados,50
+2024,2,2024-Q2,Cayman Islands,0
+2024,2,2024-Q2,Cuba,40
+2024,2,2024-Q2,Dominica,50
+2024,2,2024-Q2,Dominican Rep,50
+2024,2,2024-Q2,Grenada,20
+2024,2,2024-Q2,Guadeloupe,0
+2024,2,2024-Q2,Haiti,0
+2024,2,2024-Q2,Jamaica,100
+2024,2,2024-Q2,Martinique,0
+2024,2,2024-Q2,Montserrat,0
+2024,2,2024-Q2,Puerto Rico,0
+2024,2,2024-Q2,St Kitts/Nevis,40
+2024,2,2024-Q2,St Lucia,40
+2024,2,2024-Q2,St Vinc/Grenad,10
+2024,2,2024-Q2,Trinidad/Tobago,110
+2024,2,2024-Q2,Turks/Caicos Is,0
+2024,2,2024-Q2,"Virgin Is, Brit",0
+2024,2,2024-Q2,"Virgin Is, US",0
+2024,2,2024-Q2,St Barthelemy,0
+2024,2,2024-Q2,St Martin (Fr),0
+2024,2,2024-Q2,Bonaire/SE/Saba,0
+2024,2,2024-Q2,Curacao,0
+2024,2,2024-Q2,Sint Maarten Dp,0
+2024,2,2024-Q2,Sub-Saha Africa nfd,0
+2024,2,2024-Q2,Cent & W Africa nfd,0
+2024,2,2024-Q2,Benin,10
+2024,2,2024-Q2,Burkina Faso,10
+2024,2,2024-Q2,Cameroon,50
+2024,2,2024-Q2,Cabo Verde,0
+2024,2,2024-Q2,Cent Africa Rep,40
+2024,2,2024-Q2,Chad,0
+2024,2,2024-Q2,"Congo, Rep",60
+2024,2,2024-Q2,"Congo, Dem Rep",640
+2024,2,2024-Q2,Cote d'Ivoire,20
+2024,2,2024-Q2,Equator Guinea,0
+2024,2,2024-Q2,Gabon,10
+2024,2,2024-Q2,Gambia,10
+2024,2,2024-Q2,Ghana,620
+2024,2,2024-Q2,Guinea,20
+2024,2,2024-Q2,Guinea-Bissau,0
+2024,2,2024-Q2,Liberia,40
+2024,2,2024-Q2,Mali,10
+2024,2,2024-Q2,Mauritania,0
+2024,2,2024-Q2,Niger,0
+2024,2,2024-Q2,Nigeria,1640
+2024,2,2024-Q2,Sao Tome/Princ,0
+2024,2,2024-Q2,Senegal,20
+2024,2,2024-Q2,Sierra Leone,60
+2024,2,2024-Q2,Togo,0
+2024,2,2024-Q2,S & E Africa nfd,0
+2024,2,2024-Q2,Angola,30
+2024,2,2024-Q2,Botswana,200
+2024,2,2024-Q2,Burundi,70
+2024,2,2024-Q2,Comoros,0
+2024,2,2024-Q2,Djibouti,0
+2024,2,2024-Q2,Eritrea,160
+2024,2,2024-Q2,Ethiopia,560
+2024,2,2024-Q2,Kenya,2180
+2024,2,2024-Q2,Lesotho,10
+2024,2,2024-Q2,Madagascar,50
+2024,2,2024-Q2,Malawi,90
+2024,2,2024-Q2,Mauritius,1880
+2024,2,2024-Q2,Mayotte,0
+2024,2,2024-Q2,Mozambique,30
+2024,2,2024-Q2,Namibia,120
+2024,2,2024-Q2,Reunion,0
+2024,2,2024-Q2,Rwanda,70
+2024,2,2024-Q2,St Helena,0
+2024,2,2024-Q2,Seychelles,60
+2024,2,2024-Q2,Somalia,120
+2024,2,2024-Q2,South Africa,15240
+2024,2,2024-Q2,Eswatini,10
+2024,2,2024-Q2,Tanzania,160
+2024,2,2024-Q2,Uganda,320
+2024,2,2024-Q2,Zambia,380
+2024,2,2024-Q2,Zimbabwe,2090
+2024,2,2024-Q2,"S & E Afr, nec",0
+2024,2,2024-Q2,Inadequately Described,270
+2024,3,2024-Q3,Oceania nfd,0
+2024,3,2024-Q3,Aust (incl E T) nfd,0
+2024,3,2024-Q3,Australia,2741800
+2024,3,2024-Q3,Norfolk Island,0
+2024,3,2024-Q3,"Aust E T, nec",0
+2024,3,2024-Q3,New Zealand,483760
+2024,3,2024-Q3,Melanesia nfd,0
+2024,3,2024-Q3,New Caledonia,0
+2024,3,2024-Q3,PNG,11030
+2024,3,2024-Q3,Solomon Islands,2540
+2024,3,2024-Q3,Vanuatu,3250
+2024,3,2024-Q3,Micronesia nfd,0
+2024,3,2024-Q3,Guam,0
+2024,3,2024-Q3,Kiribati,620
+2024,3,2024-Q3,Marshall Is,70
+2024,3,2024-Q3,"Micronesia, F S",50
+2024,3,2024-Q3,Nauru,2200
+2024,3,2024-Q3,N Mariana Is,0
+2024,3,2024-Q3,Palau,60
+2024,3,2024-Q3,Polynesia nfd,0
+2024,3,2024-Q3,Cook Islands,0
+2024,3,2024-Q3,Fiji,16260
+2024,3,2024-Q3,French Poly,0
+2024,3,2024-Q3,Niue,0
+2024,3,2024-Q3,Samoa,1840
+2024,3,2024-Q3,Samoa American,0
+2024,3,2024-Q3,Tokelau,0
+2024,3,2024-Q3,Tonga,3510
+2024,3,2024-Q3,Tuvalu,340
+2024,3,2024-Q3,Wallis/Futuna,0
+2024,3,2024-Q3,Pitcairn Is,0
+2024,3,2024-Q3,"Polynesia, nec",0
+2024,3,2024-Q3,Antarctica nfd,0
+2024,3,2024-Q3,Adelie Land,0
+2024,3,2024-Q3,Argentinian A T,0
+2024,3,2024-Q3,Australian A T,0
+2024,3,2024-Q3,British A T,0
+2024,3,2024-Q3,Chilean A T,0
+2024,3,2024-Q3,Queen Maud Land,0
+2024,3,2024-Q3,Ross Dependency,0
+2024,3,2024-Q3,NW Europe nfd,0
+2024,3,2024-Q3,"UK, CIs & IOM",166940
+2024,3,2024-Q3,Ireland,31960
+2024,3,2024-Q3,Western Europe nfd,0
+2024,3,2024-Q3,Austria,4350
+2024,3,2024-Q3,Belgium,5090
+2024,3,2024-Q3,France,43050
+2024,3,2024-Q3,Germany,41750
+2024,3,2024-Q3,Liechtenstein,20
+2024,3,2024-Q3,Luxembourg,320
+2024,3,2024-Q3,Monaco,10
+2024,3,2024-Q3,Netherlands,17940
+2024,3,2024-Q3,Switzerland,7200
+2024,3,2024-Q3,Northern Europe nfd,0
+2024,3,2024-Q3,Denmark,5220
+2024,3,2024-Q3,Faroe Islands,0
+2024,3,2024-Q3,Finland,2230
+2024,3,2024-Q3,Greenland,0
+2024,3,2024-Q3,Iceland,200
+2024,3,2024-Q3,Norway,4630
+2024,3,2024-Q3,Sweden,5720
+2024,3,2024-Q3,Aland Islands,0
+2024,3,2024-Q3,S & E Europe nfd,0
+2024,3,2024-Q3,Southern Europe nfd,0
+2024,3,2024-Q3,Andorra,10
+2024,3,2024-Q3,Gibraltar,0
+2024,3,2024-Q3,Holy See,0
+2024,3,2024-Q3,Italy,24890
+2024,3,2024-Q3,Malta,580
+2024,3,2024-Q3,Portugal,4130
+2024,3,2024-Q3,San Marino,10
+2024,3,2024-Q3,Spain,13750
+2024,3,2024-Q3,SE Europe nfd,0
+2024,3,2024-Q3,Albania,220
+2024,3,2024-Q3,Bosnia/Herzegov,250
+2024,3,2024-Q3,Bulgaria,550
+2024,3,2024-Q3,Croatia,810
+2024,3,2024-Q3,Cyprus,360
+2024,3,2024-Q3,North Macedonia,600
+2024,3,2024-Q3,Greece,1710
+2024,3,2024-Q3,Moldova,30
+2024,3,2024-Q3,Romania,1150
+2024,3,2024-Q3,Slovenia,520
+2024,3,2024-Q3,Montenegro,60
+2024,3,2024-Q3,Serbia,640
+2024,3,2024-Q3,Kosovo,60
+2024,3,2024-Q3,Eastern Europe nfd,0
+2024,3,2024-Q3,Belarus,160
+2024,3,2024-Q3,Czechia,2260
+2024,3,2024-Q3,Estonia,1520
+2024,3,2024-Q3,Hungary,1450
+2024,3,2024-Q3,Latvia,380
+2024,3,2024-Q3,Lithuania,980
+2024,3,2024-Q3,Poland,4490
+2024,3,2024-Q3,Russia,3890
+2024,3,2024-Q3,Slovakia,990
+2024,3,2024-Q3,Ukraine,1450
+2024,3,2024-Q3,N Afr & Middl E nfd,0
+2024,3,2024-Q3,North Africa nfd,0
+2024,3,2024-Q3,Algeria,110
+2024,3,2024-Q3,Egypt,1960
+2024,3,2024-Q3,Libya,50
+2024,3,2024-Q3,Morocco,290
+2024,3,2024-Q3,Sudan,270
+2024,3,2024-Q3,Tunisia,100
+2024,3,2024-Q3,Western Sahara,0
+2024,3,2024-Q3,Sp North Africa,0
+2024,3,2024-Q3,South Sudan,90
+2024,3,2024-Q3,Middle East nfd,0
+2024,3,2024-Q3,Bahrain,180
+2024,3,2024-Q3,Occ Palestinian T,0
+2024,3,2024-Q3,Iran,5690
+2024,3,2024-Q3,Iraq,1380
+2024,3,2024-Q3,Israel,2880
+2024,3,2024-Q3,Jordan,970
+2024,3,2024-Q3,Kuwait,870
+2024,3,2024-Q3,Lebanon,2110
+2024,3,2024-Q3,Oman,240
+2024,3,2024-Q3,Qatar,320
+2024,3,2024-Q3,Saudi Arabia,3040
+2024,3,2024-Q3,Syria,930
+2024,3,2024-Q3,Türkiye,3500
+2024,3,2024-Q3,Unit Arab Emir,2750
+2024,3,2024-Q3,Yemen,130
+2024,3,2024-Q3,South-East Asia nfd,0
+2024,3,2024-Q3,Mainld SE Asia nfd,0
+2024,3,2024-Q3,Myanmar,1860
+2024,3,2024-Q3,Cambodia,6340
+2024,3,2024-Q3,Laos,1010
+2024,3,2024-Q3,Thailand,26550
+2024,3,2024-Q3,Vietnam,60510
+2024,3,2024-Q3,M'time SE Asia nfd,0
+2024,3,2024-Q3,Brunei,1890
+2024,3,2024-Q3,Indonesia,71530
+2024,3,2024-Q3,Malaysia,85940
+2024,3,2024-Q3,Philippines,65660
+2024,3,2024-Q3,Singapore,84900
+2024,3,2024-Q3,Timor-Leste,2330
+2024,3,2024-Q3,North-East Asia nfd,0
+2024,3,2024-Q3,Chinese Asia nfd,0
+2024,3,2024-Q3,China,365020
+2024,3,2024-Q3,Hong Kong,56200
+2024,3,2024-Q3,Macau,1880
+2024,3,2024-Q3,Mongolia,4390
+2024,3,2024-Q3,Taiwan,55700
+2024,3,2024-Q3,Japan & Koreas nfd,0
+2024,3,2024-Q3,Japan,130110
+2024,3,2024-Q3,"Korea, North",0
+2024,3,2024-Q3,"Korea, South",111380
+2024,3,2024-Q3,S & C Asia nfd,0
+2024,3,2024-Q3,Southern Asia nfd,0
+2024,3,2024-Q3,Bangladesh,11450
+2024,3,2024-Q3,Bhutan,2310
+2024,3,2024-Q3,India,165640
+2024,3,2024-Q3,Maldives,330
+2024,3,2024-Q3,Nepal,23480
+2024,3,2024-Q3,Pakistan,13570
+2024,3,2024-Q3,Sri Lanka,22110
+2024,3,2024-Q3,Central Asia nfd,0
+2024,3,2024-Q3,Afghanistan,5150
+2024,3,2024-Q3,Armenia,130
+2024,3,2024-Q3,Azerbaijan,100
+2024,3,2024-Q3,Georgia,140
+2024,3,2024-Q3,Kazakhstan,600
+2024,3,2024-Q3,Kyrgyzstan,80
+2024,3,2024-Q3,Tajikistan,30
+2024,3,2024-Q3,Turkmenistan,20
+2024,3,2024-Q3,Uzbekistan,320
+2024,3,2024-Q3,Americas nfd,0
+2024,3,2024-Q3,N'thern America nfd,0
+2024,3,2024-Q3,Bermuda,0
+2024,3,2024-Q3,Canada,34880
+2024,3,2024-Q3,St Pierre/Mique,0
+2024,3,2024-Q3,USA,130130
+2024,3,2024-Q3,South America nfd,0
+2024,3,2024-Q3,Argentina,5180
+2024,3,2024-Q3,Bolivia,100
+2024,3,2024-Q3,Brazil,13970
+2024,3,2024-Q3,Chile,7670
+2024,3,2024-Q3,Colombia,7990
+2024,3,2024-Q3,Ecuador,800
+2024,3,2024-Q3,Falkland Is,0
+2024,3,2024-Q3,French Guiana,0
+2024,3,2024-Q3,Guyana,10
+2024,3,2024-Q3,Paraguay,90
+2024,3,2024-Q3,Peru,2040
+2024,3,2024-Q3,Suriname,20
+2024,3,2024-Q3,Uruguay,550
+2024,3,2024-Q3,Venezuela,400
+2024,3,2024-Q3,"S America, nec",0
+2024,3,2024-Q3,Central America nfd,0
+2024,3,2024-Q3,Belize,20
+2024,3,2024-Q3,Costa Rica,250
+2024,3,2024-Q3,El Salvador,110
+2024,3,2024-Q3,Guatemala,120
+2024,3,2024-Q3,Honduras,80
+2024,3,2024-Q3,Mexico,4010
+2024,3,2024-Q3,Nicaragua,40
+2024,3,2024-Q3,Panama,110
+2024,3,2024-Q3,Caribbean nfd,0
+2024,3,2024-Q3,Anguilla,0
+2024,3,2024-Q3,Antigua/Barbuda,10
+2024,3,2024-Q3,Aruba,0
+2024,3,2024-Q3,Bahamas,50
+2024,3,2024-Q3,Barbados,30
+2024,3,2024-Q3,Cayman Islands,0
+2024,3,2024-Q3,Cuba,50
+2024,3,2024-Q3,Dominica,50
+2024,3,2024-Q3,Dominican Rep,60
+2024,3,2024-Q3,Grenada,20
+2024,3,2024-Q3,Guadeloupe,0
+2024,3,2024-Q3,Haiti,0
+2024,3,2024-Q3,Jamaica,110
+2024,3,2024-Q3,Martinique,0
+2024,3,2024-Q3,Montserrat,0
+2024,3,2024-Q3,Puerto Rico,0
+2024,3,2024-Q3,St Kitts/Nevis,50
+2024,3,2024-Q3,St Lucia,10
+2024,3,2024-Q3,St Vinc/Grenad,0
+2024,3,2024-Q3,Trinidad/Tobago,110
+2024,3,2024-Q3,Turks/Caicos Is,0
+2024,3,2024-Q3,"Virgin Is, Brit",0
+2024,3,2024-Q3,"Virgin Is, US",0
+2024,3,2024-Q3,St Barthelemy,0
+2024,3,2024-Q3,St Martin (Fr),0
+2024,3,2024-Q3,Bonaire/SE/Saba,0
+2024,3,2024-Q3,Curacao,0
+2024,3,2024-Q3,Sint Maarten Dp,0
+2024,3,2024-Q3,Sub-Saha Africa nfd,0
+2024,3,2024-Q3,Cent & W Africa nfd,0
+2024,3,2024-Q3,Benin,0
+2024,3,2024-Q3,Burkina Faso,10
+2024,3,2024-Q3,Cameroon,30
+2024,3,2024-Q3,Cabo Verde,0
+2024,3,2024-Q3,Cent Africa Rep,30
+2024,3,2024-Q3,Chad,0
+2024,3,2024-Q3,"Congo, Rep",20
+2024,3,2024-Q3,"Congo, Dem Rep",620
+2024,3,2024-Q3,Cote d'Ivoire,30
+2024,3,2024-Q3,Equator Guinea,0
+2024,3,2024-Q3,Gabon,0
+2024,3,2024-Q3,Gambia,10
+2024,3,2024-Q3,Ghana,600
+2024,3,2024-Q3,Guinea,30
+2024,3,2024-Q3,Guinea-Bissau,0
+2024,3,2024-Q3,Liberia,30
+2024,3,2024-Q3,Mali,0
+2024,3,2024-Q3,Mauritania,0
+2024,3,2024-Q3,Niger,0
+2024,3,2024-Q3,Nigeria,1450
+2024,3,2024-Q3,Sao Tome/Princ,0
+2024,3,2024-Q3,Senegal,10
+2024,3,2024-Q3,Sierra Leone,50
+2024,3,2024-Q3,Togo,0
+2024,3,2024-Q3,S & E Africa nfd,0
+2024,3,2024-Q3,Angola,30
+2024,3,2024-Q3,Botswana,220
+2024,3,2024-Q3,Burundi,100
+2024,3,2024-Q3,Comoros,0
+2024,3,2024-Q3,Djibouti,0
+2024,3,2024-Q3,Eritrea,170
+2024,3,2024-Q3,Ethiopia,570
+2024,3,2024-Q3,Kenya,2370
+2024,3,2024-Q3,Lesotho,20
+2024,3,2024-Q3,Madagascar,60
+2024,3,2024-Q3,Malawi,100
+2024,3,2024-Q3,Mauritius,2450
+2024,3,2024-Q3,Mayotte,0
+2024,3,2024-Q3,Mozambique,70
+2024,3,2024-Q3,Namibia,80
+2024,3,2024-Q3,Reunion,0
+2024,3,2024-Q3,Rwanda,90
+2024,3,2024-Q3,St Helena,0
+2024,3,2024-Q3,Seychelles,70
+2024,3,2024-Q3,Somalia,140
+2024,3,2024-Q3,South Africa,14630
+2024,3,2024-Q3,Eswatini,20
+2024,3,2024-Q3,Tanzania,230
+2024,3,2024-Q3,Uganda,270
+2024,3,2024-Q3,Zambia,430
+2024,3,2024-Q3,Zimbabwe,2320
+2024,3,2024-Q3,"S & E Afr, nec",0
+2024,3,2024-Q3,Inadequately Described,250
+2024,4,2024-Q4,Oceania nfd,0
+2024,4,2024-Q4,Aust (incl E T) nfd,0
+2024,4,2024-Q4,Australia,2640180
+2024,4,2024-Q4,Norfolk Island,0
+2024,4,2024-Q4,"Aust E T, nec",0
+2024,4,2024-Q4,New Zealand,516510
+2024,4,2024-Q4,Melanesia nfd,0
+2024,4,2024-Q4,New Caledonia,0
+2024,4,2024-Q4,PNG,13080
+2024,4,2024-Q4,Solomon Islands,2830
+2024,4,2024-Q4,Vanuatu,3700
+2024,4,2024-Q4,Micronesia nfd,0
+2024,4,2024-Q4,Guam,0
+2024,4,2024-Q4,Kiribati,660
+2024,4,2024-Q4,Marshall Is,50
+2024,4,2024-Q4,"Micronesia, F S",70
+2024,4,2024-Q4,Nauru,2690
+2024,4,2024-Q4,N Mariana Is,0
+2024,4,2024-Q4,Palau,70
+2024,4,2024-Q4,Polynesia nfd,0
+2024,4,2024-Q4,Cook Islands,0
+2024,4,2024-Q4,Fiji,21820
+2024,4,2024-Q4,French Poly,0
+2024,4,2024-Q4,Niue,0
+2024,4,2024-Q4,Samoa,2630
+2024,4,2024-Q4,Samoa American,0
+2024,4,2024-Q4,Tokelau,0
+2024,4,2024-Q4,Tonga,4890
+2024,4,2024-Q4,Tuvalu,340
+2024,4,2024-Q4,Wallis/Futuna,0
+2024,4,2024-Q4,Pitcairn Is,0
+2024,4,2024-Q4,"Polynesia, nec",0
+2024,4,2024-Q4,Antarctica nfd,0
+2024,4,2024-Q4,Adelie Land,0
+2024,4,2024-Q4,Argentinian A T,0
+2024,4,2024-Q4,Australian A T,0
+2024,4,2024-Q4,British A T,0
+2024,4,2024-Q4,Chilean A T,0
+2024,4,2024-Q4,Queen Maud Land,0
+2024,4,2024-Q4,Ross Dependency,0
+2024,4,2024-Q4,NW Europe nfd,0
+2024,4,2024-Q4,"UK, CIs & IOM",261980
+2024,4,2024-Q4,Ireland,40160
+2024,4,2024-Q4,Western Europe nfd,0
+2024,4,2024-Q4,Austria,6400
+2024,4,2024-Q4,Belgium,6900
+2024,4,2024-Q4,France,59260
+2024,4,2024-Q4,Germany,67540
+2024,4,2024-Q4,Liechtenstein,60
+2024,4,2024-Q4,Luxembourg,310
+2024,4,2024-Q4,Monaco,20
+2024,4,2024-Q4,Netherlands,23380
+2024,4,2024-Q4,Switzerland,12890
+2024,4,2024-Q4,Northern Europe nfd,0
+2024,4,2024-Q4,Denmark,9680
+2024,4,2024-Q4,Faroe Islands,0
+2024,4,2024-Q4,Finland,4880
+2024,4,2024-Q4,Greenland,0
+2024,4,2024-Q4,Iceland,390
+2024,4,2024-Q4,Norway,7150
+2024,4,2024-Q4,Sweden,12650
+2024,4,2024-Q4,Aland Islands,0
+2024,4,2024-Q4,S & E Europe nfd,0
+2024,4,2024-Q4,Southern Europe nfd,0
+2024,4,2024-Q4,Andorra,20
+2024,4,2024-Q4,Gibraltar,0
+2024,4,2024-Q4,Holy See,0
+2024,4,2024-Q4,Italy,29720
+2024,4,2024-Q4,Malta,840
+2024,4,2024-Q4,Portugal,5490
+2024,4,2024-Q4,San Marino,20
+2024,4,2024-Q4,Spain,15380
+2024,4,2024-Q4,SE Europe nfd,0
+2024,4,2024-Q4,Albania,270
+2024,4,2024-Q4,Bosnia/Herzegov,390
+2024,4,2024-Q4,Bulgaria,900
+2024,4,2024-Q4,Croatia,1450
+2024,4,2024-Q4,Cyprus,620
+2024,4,2024-Q4,North Macedonia,1100
+2024,4,2024-Q4,Greece,2790
+2024,4,2024-Q4,Moldova,80
+2024,4,2024-Q4,Romania,2210
+2024,4,2024-Q4,Slovenia,860
+2024,4,2024-Q4,Montenegro,110
+2024,4,2024-Q4,Serbia,1160
+2024,4,2024-Q4,Kosovo,90
+2024,4,2024-Q4,Eastern Europe nfd,0
+2024,4,2024-Q4,Belarus,340
+2024,4,2024-Q4,Czechia,3780
+2024,4,2024-Q4,Estonia,1920
+2024,4,2024-Q4,Hungary,2880
+2024,4,2024-Q4,Latvia,700
+2024,4,2024-Q4,Lithuania,1550
+2024,4,2024-Q4,Poland,8720
+2024,4,2024-Q4,Russia,6470
+2024,4,2024-Q4,Slovakia,1770
+2024,4,2024-Q4,Ukraine,1900
+2024,4,2024-Q4,N Afr & Middl E nfd,0
+2024,4,2024-Q4,North Africa nfd,0
+2024,4,2024-Q4,Algeria,110
+2024,4,2024-Q4,Egypt,2220
+2024,4,2024-Q4,Libya,20
+2024,4,2024-Q4,Morocco,290
+2024,4,2024-Q4,Sudan,230
+2024,4,2024-Q4,Tunisia,120
+2024,4,2024-Q4,Western Sahara,0
+2024,4,2024-Q4,Sp North Africa,0
+2024,4,2024-Q4,South Sudan,90
+2024,4,2024-Q4,Middle East nfd,0
+2024,4,2024-Q4,Bahrain,80
+2024,4,2024-Q4,Occ Palestinian T,0
+2024,4,2024-Q4,Iran,7420
+2024,4,2024-Q4,Iraq,1490
+2024,4,2024-Q4,Israel,3920
+2024,4,2024-Q4,Jordan,950
+2024,4,2024-Q4,Kuwait,330
+2024,4,2024-Q4,Lebanon,3790
+2024,4,2024-Q4,Oman,150
+2024,4,2024-Q4,Qatar,70
+2024,4,2024-Q4,Saudi Arabia,1920
+2024,4,2024-Q4,Syria,1200
+2024,4,2024-Q4,Türkiye,3930
+2024,4,2024-Q4,Unit Arab Emir,540
+2024,4,2024-Q4,Yemen,90
+2024,4,2024-Q4,South-East Asia nfd,0
+2024,4,2024-Q4,Mainld SE Asia nfd,0
+2024,4,2024-Q4,Myanmar,1910
+2024,4,2024-Q4,Cambodia,5540
+2024,4,2024-Q4,Laos,940
+2024,4,2024-Q4,Thailand,25540
+2024,4,2024-Q4,Vietnam,50120
+2024,4,2024-Q4,M'time SE Asia nfd,0
+2024,4,2024-Q4,Brunei,1380
+2024,4,2024-Q4,Indonesia,69400
+2024,4,2024-Q4,Malaysia,73250
+2024,4,2024-Q4,Philippines,65630
+2024,4,2024-Q4,Singapore,89260
+2024,4,2024-Q4,Timor-Leste,2710
+2024,4,2024-Q4,North-East Asia nfd,0
+2024,4,2024-Q4,Chinese Asia nfd,0
+2024,4,2024-Q4,China,287470
+2024,4,2024-Q4,Hong Kong,48140
+2024,4,2024-Q4,Macau,970
+2024,4,2024-Q4,Mongolia,3850
+2024,4,2024-Q4,Taiwan,36930
+2024,4,2024-Q4,Japan & Koreas nfd,0
+2024,4,2024-Q4,Japan,118620
+2024,4,2024-Q4,"Korea, North",0
+2024,4,2024-Q4,"Korea, South",113860
+2024,4,2024-Q4,S & C Asia nfd,0
+2024,4,2024-Q4,Southern Asia nfd,0
+2024,4,2024-Q4,Bangladesh,9710
+2024,4,2024-Q4,Bhutan,2650
+2024,4,2024-Q4,India,206020
+2024,4,2024-Q4,Maldives,330
+2024,4,2024-Q4,Nepal,38890
+2024,4,2024-Q4,Pakistan,14440
+2024,4,2024-Q4,Sri Lanka,25390
+2024,4,2024-Q4,Central Asia nfd,0
+2024,4,2024-Q4,Afghanistan,4060
+2024,4,2024-Q4,Armenia,160
+2024,4,2024-Q4,Azerbaijan,130
+2024,4,2024-Q4,Georgia,100
+2024,4,2024-Q4,Kazakhstan,840
+2024,4,2024-Q4,Kyrgyzstan,110
+2024,4,2024-Q4,Tajikistan,30
+2024,4,2024-Q4,Turkmenistan,30
+2024,4,2024-Q4,Uzbekistan,410
+2024,4,2024-Q4,Americas nfd,0
+2024,4,2024-Q4,N'thern America nfd,0
+2024,4,2024-Q4,Bermuda,0
+2024,4,2024-Q4,Canada,56610
+2024,4,2024-Q4,St Pierre/Mique,0
+2024,4,2024-Q4,USA,206370
+2024,4,2024-Q4,South America nfd,0
+2024,4,2024-Q4,Argentina,6210
+2024,4,2024-Q4,Bolivia,120
+2024,4,2024-Q4,Brazil,17620
+2024,4,2024-Q4,Chile,8070
+2024,4,2024-Q4,Colombia,10070
+2024,4,2024-Q4,Ecuador,770
+2024,4,2024-Q4,Falkland Is,0
+2024,4,2024-Q4,French Guiana,0
+2024,4,2024-Q4,Guyana,20
+2024,4,2024-Q4,Paraguay,90
+2024,4,2024-Q4,Peru,2270
+2024,4,2024-Q4,Suriname,0
+2024,4,2024-Q4,Uruguay,510
+2024,4,2024-Q4,Venezuela,490
+2024,4,2024-Q4,"S America, nec",0
+2024,4,2024-Q4,Central America nfd,0
+2024,4,2024-Q4,Belize,20
+2024,4,2024-Q4,Costa Rica,250
+2024,4,2024-Q4,El Salvador,130
+2024,4,2024-Q4,Guatemala,160
+2024,4,2024-Q4,Honduras,50
+2024,4,2024-Q4,Mexico,4830
+2024,4,2024-Q4,Nicaragua,40
+2024,4,2024-Q4,Panama,130
+2024,4,2024-Q4,Caribbean nfd,0
+2024,4,2024-Q4,Anguilla,0
+2024,4,2024-Q4,Antigua/Barbuda,10
+2024,4,2024-Q4,Aruba,0
+2024,4,2024-Q4,Bahamas,40
+2024,4,2024-Q4,Barbados,40
+2024,4,2024-Q4,Cayman Islands,0
+2024,4,2024-Q4,Cuba,40
+2024,4,2024-Q4,Dominica,50
+2024,4,2024-Q4,Dominican Rep,90
+2024,4,2024-Q4,Grenada,30
+2024,4,2024-Q4,Guadeloupe,0
+2024,4,2024-Q4,Haiti,0
+2024,4,2024-Q4,Jamaica,120
+2024,4,2024-Q4,Martinique,0
+2024,4,2024-Q4,Montserrat,0
+2024,4,2024-Q4,Puerto Rico,0
+2024,4,2024-Q4,St Kitts/Nevis,50
+2024,4,2024-Q4,St Lucia,30
+2024,4,2024-Q4,St Vinc/Grenad,10
+2024,4,2024-Q4,Trinidad/Tobago,180
+2024,4,2024-Q4,Turks/Caicos Is,0
+2024,4,2024-Q4,"Virgin Is, Brit",0
+2024,4,2024-Q4,"Virgin Is, US",0
+2024,4,2024-Q4,St Barthelemy,0
+2024,4,2024-Q4,St Martin (Fr),0
+2024,4,2024-Q4,Bonaire/SE/Saba,0
+2024,4,2024-Q4,Curacao,0
+2024,4,2024-Q4,Sint Maarten Dp,0
+2024,4,2024-Q4,Sub-Saha Africa nfd,0
+2024,4,2024-Q4,Cent & W Africa nfd,0
+2024,4,2024-Q4,Benin,0
+2024,4,2024-Q4,Burkina Faso,10
+2024,4,2024-Q4,Cameroon,70
+2024,4,2024-Q4,Cabo Verde,0
+2024,4,2024-Q4,Cent Africa Rep,0
+2024,4,2024-Q4,Chad,0
+2024,4,2024-Q4,"Congo, Rep",20
+2024,4,2024-Q4,"Congo, Dem Rep",220
+2024,4,2024-Q4,Cote d'Ivoire,20
+2024,4,2024-Q4,Equator Guinea,0
+2024,4,2024-Q4,Gabon,0
+2024,4,2024-Q4,Gambia,10
+2024,4,2024-Q4,Ghana,800
+2024,4,2024-Q4,Guinea,30
+2024,4,2024-Q4,Guinea-Bissau,0
+2024,4,2024-Q4,Liberia,40
+2024,4,2024-Q4,Mali,0
+2024,4,2024-Q4,Mauritania,10
+2024,4,2024-Q4,Niger,0
+2024,4,2024-Q4,Nigeria,1870
+2024,4,2024-Q4,Sao Tome/Princ,0
+2024,4,2024-Q4,Senegal,30
+2024,4,2024-Q4,Sierra Leone,80
+2024,4,2024-Q4,Togo,10
+2024,4,2024-Q4,S & E Africa nfd,0
+2024,4,2024-Q4,Angola,0
+2024,4,2024-Q4,Botswana,270
+2024,4,2024-Q4,Burundi,90
+2024,4,2024-Q4,Comoros,0
+2024,4,2024-Q4,Djibouti,0
+2024,4,2024-Q4,Eritrea,130
+2024,4,2024-Q4,Ethiopia,510
+2024,4,2024-Q4,Kenya,2850
+2024,4,2024-Q4,Lesotho,40
+2024,4,2024-Q4,Madagascar,50
+2024,4,2024-Q4,Malawi,90
+2024,4,2024-Q4,Mauritius,3300
+2024,4,2024-Q4,Mayotte,0
+2024,4,2024-Q4,Mozambique,90
+2024,4,2024-Q4,Namibia,170
+2024,4,2024-Q4,Reunion,0
+2024,4,2024-Q4,Rwanda,100
+2024,4,2024-Q4,St Helena,0
+2024,4,2024-Q4,Seychelles,130
+2024,4,2024-Q4,Somalia,110
+2024,4,2024-Q4,South Africa,23000
+2024,4,2024-Q4,Eswatini,50
+2024,4,2024-Q4,Tanzania,240
+2024,4,2024-Q4,Uganda,270
+2024,4,2024-Q4,Zambia,540
+2024,4,2024-Q4,Zimbabwe,3030
+2024,4,2024-Q4,"S & E Afr, nec",0
+2024,4,2024-Q4,Inadequately Described,540

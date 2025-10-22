@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Australia's Arrivals, Departures and Migration: Post COVID-19</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Australia's Arrivals, Departures and Migration: Post COVID-19</h1>
+      <p class="subtitle">
+        The COVID-19 pandemic brought a historical downfall to Australia's migration.<br>
+        Explore how arrivals, departures, and visas rebounded after reopening.<br>
+        Compare different quarterly trends and differnt visa stream migrations.<br>
+        Hover over graphs areas and marks for detailed values.
+      </p>
+    </header>
+
+    <main role="region" aria-label="Visualisations">
+
+      <section class="card twocolumn" aria-labelledby="heroTitle">
+        <h2 id="heroTitle">Net Migration (2019-2023)</h2>
+        <figure>
+          <div id="migarea" aria-label="Area chart of net migration"></div>
+          <figcaption class="anno">
+            This area chart shows Australia's annual net overseas migration between 2019 and 2023.  
+            The shaded region represents net population change, with the dashed vertical line marking the late-2021 border reopening.  
+            <br><br>
+            Net migration fell from 248,000 in 2019 to -5,000 in 2020 as international movement halted during border closures.  
+            Following reopening, arrivals rebounded sharply, reaching a record 547,000 by 2023 — more than double pre-pandemic levels.  
+            <br><br>
+            The steep recovery was driven primarily by the return of international students and temporary skilled workers.
+          </figcaption>
+        </figure>
+      </section>
+      
+
+      <section class="card" aria-labelledby="mapTitle">
+        <h2 id="mapTitle">Net Arrivals by Origin (Quarterly, 2021-2024)</h2>
+        <figure>
+          <div id="map" aria-label="Choropleth map with diverging scale"></div>
+          <figcaption class="annotwocolumn">
+            This choropleth map shows quarterly net arrivals by origin from 2021 to 2024, revealing how global migration flows into and out of Australia shifted after borders reopened. Dark brown regions represent net inflows to Australia, while purple shades indicate net outflows.
+            <br><br>
+            The accompanying bar charts identify the top five origins to arrive in and depart from Australia each quarter.  
+            China and India frequently appear among the largest net outflows early in the period, whereas Australia, New Zealand, and the United Kingdom record strong net inflows once restrictions eased.
+            <br><br>
+            Overall, Australia transitioned from little overseass movement in 2021 Q1 to sustained positive inflows by 2023. Prior to borders opening, there were significant outflows from China due to many going home due to the strict border restrictions. However as borders opened, there was a surge of Australians travelling overseas, additionally there is a trend such that Australians usually travel in the 4th quarter.  
+          </figcaption>
+        </figure>
+      </section>
+      
+
+      <section class="card" aria-labelledby="arrCompTitle">
+        <h2 id="arrCompTitle">Top Overseas Arrivals by Country (2021-2024)</h2>
+        <figure>
+          <div id="stackedOrigins" aria-label="Stacked area, top arrival countries"></div>
+          <figcaption class="anno">
+            This stacked area chart visualises quarterly arrivals by country between 2021 and 2024.
+            <br><br>
+            Arrivals remained near zero through early 2021, then surged rapidly after border reopening in late 2021.  
+            Australia (citizens returning) dominated arrivals during the pandemic, while overseas arrivals from India, China, and New Zealand provided recovery through 2022-2024.
+          </figcaption>
+        </figure>
+      </section>
+      
+
+      <section class="card twocolumn" aria-labelledby="visaStreamsTitle">
+        <h2 id="visaStreamsTitle">Visa Streams by Year (2019-2023)</h2>
+        <figure>
+          <div id="grpbar" aria-label="Grouped bars of visa streams"></div>
+          <figcaption class="anno">
+            This grouped bar chart compares permanent and temporary visa streams from 2019 to 2023. 
+            Use the dropdown selector to toggle between stream types.
+            <br><br>
+            Visa numbers collapsed in 2020 as borders closed, but surged again after reopening in 2021.
+            The Skill stream grew most strongly, reaching 181,000 in 2023, however Family visas declined.
+            <br><br>
+            The overall post-pandemic mix reveals a pivot toward labour-driven migration:  
+            skill-based and temporary programs expanded rapidly to address workforce shortages, replacing family-reunion dominance seen before 2020.
+          </figcaption>
+        </figure>
+      </section>
+      
+
+      <section class="card" aria-labelledby="permChangeTitle">
+        <h2 id="permChangeTitle">Change in Visa Streams (2021-2024)</h2>
+      
+        <div class="grid-2">
+          <figure>
+            <div id="slope" aria-label="Slope chart permanent visas"></div>
+            <figcaption class="anno">
+              Permanent visa streams rebounded unevenly after 2021.
+              The Skill stream surged the most strongly by almost 80%, whilst the Family stream was the only category to decline. 
+              Smaller humanitarian and other permanent streams had small growth, reflecting steady but limited program caps.
+            </figcaption>
+          </figure>
+      
+          <figure>
+            <div id="slope2" aria-label="Slope chart temporary visas"></div>
+            <figcaption class="anno">
+              Temporary visas show a sharper recovery, whereby the Student stream expanded more than eleven times by 2023 as international education reopened, driving the overall temporary surge. 
+              Visitor, Working Holiday, and Temporary Work visas also rose, indicating recovery in tourism and labour inflows.
+            </figcaption>
+          </figure>
+        </div>
+      </section>      
+
+      <section class="card" aria-labelledby="skillCats">
+        <h2 id="skillCats">Skill-Stream Visa Categories (2019-2024)</h2>
+        <figure>
+          <div id="skillStack" aria-label="Stacked area within Skill stream"></div>
+          <figcaption class="anno">
+            This stacked area chart shows how Australia's skilled stream sub-categories evolved from 2019 to 2024.  
+            <br><br>
+            During border closures (2020-21), visa grants fell significantly across all categories, reaching a low of 8,762 in 2021. Employer sponsored and state nominated programs then led the recovery, nearly doubling total skilled visas by 2023 (17,274).
+            <br><br>
+            The rebound highlights the government's focus towards employer demand and regional sponsorships to address labour shortages post-pandemic. 
+          </figcaption>
+        </figure>
+      </section>
+      
+
+      <section class="card twocolumn bbl" aria-labelledby="bubbleTitle">
+        <h2 id="bubbleTitle">Skill Migration Growth: Pre-COVID-19 Comparison</h2>
+        <figure>
+          <div id="bubble" aria-label="Bubble plot of stream changes"></div>
+          <figcaption class="anno">
+            This bubble plot visualises annual changes in Australia's three major Skilled visa streams from 2019 to 2024, with 2019 as the base year. 
+            <br><br>
+            Each circle's size represents the absolute change in visa numbers, while colour indicates direction: 
+            deep purple tones show declines and yellow tones mark increases relative to 2019. 
+            <br><br>
+            The Skilled Independent stream suffered the greatest fall in 2022 (-28,383), reflecting border closure impacts and limited offshoring. 
+            In contrast, the State/Territory Nominated stream rebounded strongly by 2023 (+5,654), the only category to record positive growth as migration programs were expanded post-reopening. 
+            <br><br>
+            Employer Sponsored visas remain below pre-pandemic levels despite gradual recovery, suggesting low demand in the job market. 
+            <br><br>
+            Overall, the chart highlights a decrease in skilled migration between 2020-22, followed by uneven recovery across visa types.
+          </figcaption>
+        </figure>
+      </section>
+      
+
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div>Author: Trang Anh Le</div>
+      <div>Date: October 2025</div>
+      <div>Data: ABS Overseas Arrivals and Departures (abs.gov.au); Home Affairs Migration (homeaffairs.gov.au); Natural Earth (countries)</div>
+    </footer>
+  </div>
+
+  <script>
+    vegaEmbed('#migarea', 'migarea.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#map', 'chloromap.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#stackedOrigins', 'stacked.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#grpbar', 'groupedbar.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#slope','Slope.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#slope2','slope2.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#skillStack','stackedarea.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+    vegaEmbed('#bubble','bubble.vg.json', {actions:false, renderer:'canvas'}).catch(console.error);
+  </script>
+</body>
+</html>
